@@ -52,6 +52,9 @@ If you get a security warning saying that the authenticity or validity of the so
 
 * When the installation completes, restart Eclipse.
 
+Note: Check out [Installing the Eclipse Plugin](http://developer.android.com/sdk/installing/installing-adt.html) for more detail on this configuration process (or for trouble shooting).
+
+
 ## 2 Create a new project with Blank Activity
 
 ### 2.1 How to paste and generate a Project
