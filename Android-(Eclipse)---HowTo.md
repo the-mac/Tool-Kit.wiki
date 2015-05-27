@@ -35,7 +35,7 @@ To add the ADT plugin to Eclipse:
 
 * In the Add Repository dialog that appears, enter "ADT Plugin" for the Name and the following URL for the 
 
-Location:
+URL:
 
     https://dl-ssl.google.com/android/eclipse/
 
