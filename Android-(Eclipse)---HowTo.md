@@ -12,6 +12,9 @@ Note: If you have eclipse with the Android Plugin already you can skip to sectio
 
 The guide concludes with editing the Java source code from section 2 and running with the new implementation.
 
+
+
+
 ## 1 Open an Eclipse Version, and Add Android Plugin
 
 ### 1.1 Follow HowTo [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
