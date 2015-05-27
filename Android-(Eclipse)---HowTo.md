@@ -8,7 +8,9 @@ In this guide, you will be covering the following topics:
 * Open a new project and designate a name for it
 * Open an existing project from your directory list
 
-If you have eclipse with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Eclipse in action. The guide concludes with editing the Java source code from section 2 and running with the new implementation.
+Note: If you have eclipse with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Eclipse in action. 
+
+The guide concludes with editing the Java source code from section 2 and running with the new implementation.
 
 ## 1 Open an Eclipse Version, and Add Android Plugin
 
