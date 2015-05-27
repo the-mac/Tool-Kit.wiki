@@ -4,9 +4,12 @@ Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
 
 In this guide, you will be covering the following topics:
-* Set Up Eclipse Environment for Android
-* Open a new project and designate a name for it
-* Open an existing project from your directory list
+* 1. Set Up Eclipse Environment for Android
+* 2. Open a new project and designate a name for it (with Blank Activity)
+* 3. Run new implementation on Emulator
+* 4. Set up UI components by copying and pasting Java source code
+* 5. Run new implementation on Actual Device
+* 6. Set up UI components by copying and pasting xml source code
 
 Note: If you have eclipse with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Eclipse in action. 
 
