@@ -11,10 +11,7 @@ In this guide, you will be covering the following topics:
 
 Note: If you have eclipse with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Eclipse in action. 
 
-The guide concludes with editing the Java source code from section 2 and running with the new implementation.
-
-
-
+The guide concludes with running the Android sample source code from section 2 on a hardware device.
 
 ## 1 Set Up Eclipse Environment for Android
 
@@ -54,6 +51,15 @@ Note: Check out [Installing the Eclipse Plugin](http://developer.android.com/sdk
 
 
 ## 2 Import sample project from Android SDK
+
+### 2.0 Download Sample from Android 2.2 SDK
+
+The image below is a video that provides an example of how to import sample project. 
+(CTRL + Click to open video in a new window or tab).
+
+[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
+
+The steps from the video can be followed in section 2.1+
 
 ### 2.1 Open SDK Manager
 
