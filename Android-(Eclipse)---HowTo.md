@@ -1,9 +1,7 @@
-### This tutorial describes how to create your first Java application using the Eclipse IDE.
+### This tutorial describes how to create your first Android application using the Eclipse IDE.
 
 
 In this tutorial, you will be covering the following topics:
-* Download, Extract and Open Eclipse
-* Open a project by copying and pasting source code
 * Open a new project and designate a name for it
 * Refactoring a project name to a desired name
 * Deleting a project from the package explorer
@@ -13,36 +11,25 @@ In this tutorial, you will be covering the following topics:
 
 If you have eclipse already you can skip to section 2, where there is a supplementary video that shows how to use eclipse in action. The tutorial concludes with editing the Java source code from section 2 and running with the new implementation.
 
-## 1 Download, Extract and Open an Eclipse Version
+## 1 Open an Eclipse Version, and Add Android Plugin
 
-### 1.1 Choose your version of Eclipse
+### 1.1 Follow HowTo [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
 
-There is a student version of eclipse that can be downloaded [here](http://www.eclipse.org/downloads/download.php?file=/ide4edu/drops/0.1.0-20080902/eclipse-ide4edu-incubation-0.1.0-20080902-win32.win32.x86.zip). There are other of versions available from the Eclipse organization listed below (CTRL + Click to open all downloads in a new window or tab).
+### 1.2 Add Android Plugin
 
-[![Download Eclipse](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_0.png)](http://www.eclipse.org/downloads)
+To add the ADT plugin to Eclipse:
 
-The Eclipse Foundation also has a downloads page that covers all the version of eclipse for full scale development, click the image above for details.
-
-### 1.2 Extract the zip file
-
-After downloading the zip file, extract it with your archive opener (e.g., [7Zip](http://www.7-zip.org/), [WinRar](http://www.win-rar.com/download.html), etc.).
-
-![Extract Zip containing Eclipse](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_0_1.png)
-
-### 1.3 Execute the Eclipse Application
-
-Once you can execute the eclipse file, it will prompt you to to select a workspace.
-
-![Execute Eclipse](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_0_2.png)
-
-Opening Eclipse you will notice it does not need to install.
-
-
-### 1.4 Create an Eclipse workspace
-
-When selecting a workspace, keep in mind that it will hold all of your Java projects.
-
-![Create Workspace](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_0_3.png)
+* Start Eclipse, then select Help > Install New Software.
+* Click Add, in the top-right corner.
+* In the Add Repository dialog that appears, enter "ADT Plugin" for the Name and the following URL for the Location:
+    https://dl-ssl.google.com/android/eclipse/
+Note: The Android Developer Tools update site requires a secure connection. Make sure the update site URL you enter starts with HTTPS.
+Click OK.
+* In the Available Software dialog, select the checkbox next to Developer Tools and click Next.
+* In the next window, you'll see a list of the tools to be downloaded. Click Next.
+* Read and accept the license agreements, then click Finish.
+If you get a security warning saying that the authenticity or validity of the software can't be established, click OK.
+* When the installation completes, restart Eclipse.
 
 ## 2 Paste Java project
 
