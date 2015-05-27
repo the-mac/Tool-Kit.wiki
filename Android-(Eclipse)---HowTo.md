@@ -18,7 +18,7 @@ The guide concludes with editing the Java source code from section 2 and running
 
 
 
-## 1 Open an Eclipse Version and add Android Plugin
+## 1 Set Up Eclipse Environment for Android
 
 ### 1.1 Follow HowTo [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
 Note: With this guide you can learn the basics of how to work with Eclipse projects and some of its nifty features. 
