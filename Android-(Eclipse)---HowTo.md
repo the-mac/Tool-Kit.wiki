@@ -6,8 +6,8 @@ Prerequisites for this guide are HowTo:
 In this guide, you will be covering the following topics:
 * [Set Up Eclipse Environment for Android](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
 * [Import sample project from Android SDK](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#2-create-a-new-project-with-blank-activity)
-* [Run new implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
-* [Run new implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
+* [Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
+* [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
 
 Note: If you have eclipse with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Eclipse in action. 
 
@@ -53,9 +53,9 @@ If you get a security warning saying that the authenticity or validity of the so
 Note: Check out [Installing the Eclipse Plugin](http://developer.android.com/sdk/installing/installing-adt.html) for more detail on this configuration process (or for troubleshooting).
 
 
-## 2 Create a new project with Blank Activity
+## 2 Import sample project from Android SDK
 
-### 2.1 How to paste and generate a Project
+### 2.1 Open SDK Manager
 
 The image below is a video that provides an example of how to generate a Java project. 
 (CTRL + Click to open video in a new window or tab).
@@ -64,7 +64,7 @@ The image below is a video that provides an example of how to generate a Java pr
 
 The source code from the video can be copied from section 2.2
 
-### 2.2 Copy source code
+### 2.2 Select SDK Sample from Version 2.2
 
 Highlight the source code below and copy it (CTRL + C or Right Click)
 
