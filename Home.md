@@ -1,4 +1,4 @@
-Welcome to the Tool-Kit wiki!
+Welcome to the Tool-Kit wiki where you can find HowTo Guides on mobile development!
 
 ToolKit How To Guides
 ====
