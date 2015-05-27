@@ -1,15 +1,14 @@
 ### This tutorial describes how to create your first Android application using the Eclipse IDE.
 
+Some prerequisites for this guide are HowTo:
+* [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
 
-In this tutorial, you will be covering the following topics:
+In this guide, you will be covering the following topics:
+* Set Up Eclipse Environment for Android
 * Open a new project and designate a name for it
-* Refactoring a project name to a desired name
-* Deleting a project from the package explorer
 * Open an existing project from your directory list
-* Edit Source Code, then run new implementation
 
-
-If you have eclipse already you can skip to section 2, where there is a supplementary video that shows how to use eclipse in action. The tutorial concludes with editing the Java source code from section 2 and running with the new implementation.
+If you have eclipse with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Eclipse in action. The guide concludes with editing the Java source code from section 2 and running with the new implementation.
 
 ## 1 Open an Eclipse Version, and Add Android Plugin
 
@@ -20,15 +19,26 @@ If you have eclipse already you can skip to section 2, where there is a suppleme
 To add the ADT plugin to Eclipse:
 
 * Start Eclipse, then select Help > Install New Software.
+
 * Click Add, in the top-right corner.
-* In the Add Repository dialog that appears, enter "ADT Plugin" for the Name and the following URL for the Location:
+
+* In the Add Repository dialog that appears, enter "ADT Plugin" for the Name and the following URL for the 
+
+Location:
+
     https://dl-ssl.google.com/android/eclipse/
+
 Note: The Android Developer Tools update site requires a secure connection. Make sure the update site URL you enter starts with HTTPS.
 Click OK.
+
 * In the Available Software dialog, select the checkbox next to Developer Tools and click Next.
+
 * In the next window, you'll see a list of the tools to be downloaded. Click Next.
+
 * Read and accept the license agreements, then click Finish.
+
 If you get a security warning saying that the authenticity or validity of the software can't be established, click OK.
+
 * When the installation completes, restart Eclipse.
 
 ## 2 Paste Java project
