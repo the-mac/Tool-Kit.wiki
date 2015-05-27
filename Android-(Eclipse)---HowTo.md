@@ -18,7 +18,9 @@ The guide concludes with editing the Java source code from section 2 and running
 ## 1 Open an Eclipse Version and add Android Plugin
 
 ### 1.1 Follow HowTo [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
-* With this guide you can learn the basics of how to work with Eclipse projects and some of its nifty features. The most relevant section is [#1 Download, Extract and Open an Eclipse Version](https://github.com/cdm2012/Hello-World/wiki/Hello-Java#1-download-extract-and-open-an-eclipse-version) the remaining sections help to familiarize with eclipse.
+Note: With this guide you can learn the basics of how to work with Eclipse projects and some of its nifty features. 
+
+The most relevant section is [#1 Download, Extract and Open an Eclipse Version](https://github.com/cdm2012/Hello-World/wiki/Hello-Java#1-download-extract-and-open-an-eclipse-version) the remaining sections help to familiarize with eclipse.
 
 ### 1.2 Add Android Plugin
 
