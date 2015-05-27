@@ -5,7 +5,7 @@ Prerequisites for this guide are HowTo:
 
 In this guide, you will be covering the following topics:
 * [Set Up Eclipse Environment for Android](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
-* [Import sample project](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#2-create-a-new-project-with-blank-activity)
+* [Import sample project from Android SDK](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#2-create-a-new-project-with-blank-activity)
 * [Run new implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
 * [Run new implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
 
