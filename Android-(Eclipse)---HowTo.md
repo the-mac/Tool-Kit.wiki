@@ -52,7 +52,7 @@ If you get a security warning saying that the authenticity or validity of the so
 
 * When the installation completes, restart Eclipse.
 
-## 2 Paste Java project
+## 2 Create a new project with Blank Activity
 
 ### 2.1 How to paste and generate a Project
 
