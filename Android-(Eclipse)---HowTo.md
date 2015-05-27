@@ -1,6 +1,6 @@
-### This tutorial describes how to create your first Android application using the Eclipse IDE.
+## This tutorial describes how to create your first Android application using the Eclipse IDE.
 
-Some prerequisites for this guide are HowTo:
+Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
 
 In this guide, you will be covering the following topics:
@@ -13,6 +13,7 @@ If you have eclipse with the Android Plugin already you can skip to section 2, w
 ## 1 Open an Eclipse Version, and Add Android Plugin
 
 ### 1.1 Follow HowTo [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
+* With this guide you can learn the basics of how to work with Eclipse projects and some of its nifty features.
 
 ### 1.2 Add Android Plugin
 
