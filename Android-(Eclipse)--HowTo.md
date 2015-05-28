@@ -57,7 +57,7 @@ Note: Check out [Installing the Eclipse Plugin](http://developer.android.com/sdk
 The image below is a video that provides an example of how to import an Android SDK sample. 
 (CTRL + Click to open video in a new window or tab).
 
-[![Download/Import API Demos Sample](http://img.youtube.com/vi/YeG9A0RBy2I/1.jpg)](http://www.youtube.com/embed/YeG9A0RBy2I?feature=player_embedded)
+[![Download/Import API Demos Sample](http://i.ytimg.com/vi/YeG9A0RBy2I/hqdefault.jpg)](http://www.youtube.com/embed/YeG9A0RBy2I?feature=player_embedded)
 
 The steps from the video can be followed in section 2.1+
 
