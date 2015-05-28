@@ -88,11 +88,11 @@ Click "Install 1 Package" on the bottom right of SDK Manager, or "Install 2 Pack
 
 Create New Android Sample Project, under the other category
 
-![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.30.42%20PM)
+![New Android Sample Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.30.42%20PM.png)
 
 In the Wizard options select "Android Sample Project"
 
-![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectAndroidSampleProject.png)
+![Wizard options](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectAndroidSampleProject.png)
 
 Select the SDK Version 2.3 for its samples
 
