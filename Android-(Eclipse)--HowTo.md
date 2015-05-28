@@ -67,7 +67,7 @@ Click the icon on the Menu bar that resembles a Box (with an Android in it).
 
 ![Open SDK Manager](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-Then click "Deselect All" on the bottom center of SDK Manager, to only download the needed samples.
+Then click "Deselect All" on the bottom center of SDK Manager, to only download the needed content.
 
 ![Deselect All](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.18.40%20AM.png)
 
@@ -85,6 +85,14 @@ Click "Install 1 Package" on the bottom right of SDK Manager, or "Install 2 Pack
 
 
 ### 2.3 Select API Demos Sample from Version 2.3
+
+Create New Android Sample Project, under the other category
+
+![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.30.42%20PM)
+
+In the Wizard options select "Android Sample Project"
+
+![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectAndroidSampleProject.png)
 
 Select the SDK Version 2.3 for its samples
 
