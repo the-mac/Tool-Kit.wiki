@@ -32,7 +32,7 @@ To add the ADT plugin to Eclipse:
 
 URL:
 
-    https://dl-ssl.google.com/android/eclipse/
+`https://dl-ssl.google.com/android/eclipse/`
 
 Note: The Android Developer Tools update site requires a secure connection. Make sure the update site URL you enter starts with HTTPS.
 Click OK.
@@ -81,11 +81,27 @@ Select API Demos from the list of 2.3 samples
 
 ### 3.1 Defining an Android Virtual Device
 
+The ...
+
+[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
+
 ### 3.2 Starting the Emulator
+
+The ...
+
+[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
 
 ### 3.3 Run API Demos sample on Emulator
 
+The ...
+
+[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
+
 ## 4 Run sample implementation on Actual Device
+
+The ...
+
+[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
 
 ### 4.1 Enabling On-device Developer Options
 
@@ -113,3 +129,7 @@ Return to the previous screen to find Developer options at the bottom.
 Note: Check out [Using Hardware Devices](http://developer.android.com/tools/device.html#developer-device-options) for more detail on this configuration process (or for troubleshooting).
 
 ### 4.2 Run API Demos sample on Device
+
+The ...
+
+[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
