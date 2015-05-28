@@ -91,7 +91,9 @@ Select API Demos from the list of 2.3 samples
 
 ![Select API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectSample.png)
 
-### 2.4 Finally, there is a small bug in the Android XML file progressbar_2.xml that needs to be fixed.
+### 2.4 Fix Bug in Android SDK Sample
+
+Finally, there is a small bug in the Android XML file progressbar_2.xml that needs to be fixed.
 
 ![Bug From Android SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.20%20PM.png)
 
