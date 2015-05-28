@@ -81,6 +81,8 @@ Click "Install 1 Package" on the bottom right of SDK Manager.
 
 ![Install 1 Package](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.16.07%20AM.png)
 
+Note: If you do not have "Android 2.3.3 (API 10)" SDK you will need it as well for the sample to work.
+
 ### 2.3 Select API Demos Sample from Version 2.3
 
 Select the SDK Version 2.3 for its samples
