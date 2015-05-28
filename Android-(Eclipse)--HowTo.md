@@ -113,28 +113,29 @@ Now that you have a project, you can now run your application. To start the Java
        This program creates a yard to a specific size...
        The area of the yard is 0.0
 
-## 3 Create Java project
+## 3 Run sample implementation on Emulator
 
-### 3.1 Select Java Project
+### 3.1 ...
 
-Select File → New → Java Project and create the Java project "LawnCare". The follow the example below.
 
-![Create Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_1_1.png)
 
-### 3.2 Completed Project
+## 4 Run sample implementation on Actual Device
 
-After clicking "Finish", you will have the following project structure.
+### 4.1 Enabling On-device Developer Options
 
-![Completed Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_1_2.png)
+Android-powered devices have a host of developer options that you can access on the phone, which let you:
 
-## 4 Rename (Refactor) Project
+* Enable debugging over USB.
 
-### 4.1 Find the project that is to be renamed
+* Quickly capture bug reports onto the device.
 
-Right Click on the project's name. Then select Refactor → Rename
+* Show CPU usage on screen.
 
-![Refactor Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_1_2.png)
+* Draw debugging information on screen such as layout bounds, updates on GPU views and hardware layers, and other information.
 
+* Plus many more options to simulate app stresses or enable debugging options.
+
+* To access these settings, open the Developer options in the system Settings. On Android 4.2 and higher, the Developer options screen is hidden by default. To make it visible, go to Settings > About phone and tap Build number seven times. Return to the previous screen to find Developer options at the bottom.
 
 ### 4.2 Rename the Project
 
