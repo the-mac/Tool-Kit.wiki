@@ -121,13 +121,21 @@ The image below links to a video that provides an example of how to run an Andro
 
 [![Run API Demos](http://img.youtube.com/vi/7YkEVkkWJ_w/0.jpg)](http://www.youtube.com/embed/7YkEVkkWJ_w?feature=player_embedded)
 
-### 3.1 Starting the Emulator
+The steps from the video can be followed in section 3.1+
+
+### 3.1 Create the Emulator
 
 The ...
 
-[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
+![Create the Emulator]()
 
-### 3.2 Run API Demos sample on Emulator
+### 3.2 Starting the Emulator
+
+The ...
+
+![Starting the Emulator]()
+
+### 3.3 Run API Demos sample on Emulator
 
 The ...
 
