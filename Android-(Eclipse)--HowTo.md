@@ -63,11 +63,25 @@ The steps from the video can be followed in section 2.1+
 
 ### 2.1 Open SDK Manager
 
-The ...
+Click the icon on the Menu bar that resembles a Box (with an Android in it).
+
+![Open SDK Manager](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+
+Then click "Deselect All" on the bottom center of SDK Manager, to only download the needed samples.
+
+![Deselect All](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.09.20%20AM.png)
+
+### 2.2 Download Samples from Android Version 2.3
+
+The SDK Manager will open and you can then select "Samples For SDK" under "Android 2.3.3 (API 10)".
+
+![Select Samples](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.09.20%20AM.png)
+
+Click "Install 1 Package" on the bottom right of SDK Manager.
 
 [![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
 
-### 2.2 Select API Demos Sample from Version 2.3
+### 2.3 Select API Demos Sample from Version 2.3
 
 Select the SDK Version 2.3 for its samples
 
