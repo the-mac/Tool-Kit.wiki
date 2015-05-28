@@ -91,6 +91,15 @@ Select API Demos from the list of 2.3 samples
 
 ![Select API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectSample.png)
 
+### 2.4 Finally, there is a small bug in the Android XML file progressbar_2.xml that needs to be fixed.
+
+![Bug From Android SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.20%20PM.png)
+
+To fix this bug you can simply replace all instances of "+android:" with "+" within progressbar_2.xml.
+
+![Bug Fix For API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.36%20PM.png)
+
+
 ## 3 Run sample implementation on Emulator
 
 ### 3.1 Defining an Android Virtual Device
