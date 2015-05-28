@@ -4,10 +4,10 @@ Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
 
 In this guide, you will be covering the following topics:
-* [Set Up Eclipse Environment for Android](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
-* [Import sample project from Android SDK](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#2-import-sample-project-from-android-sdk)
-* [Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
-* [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)---HowTo#1-set-up-eclipse-environment-for-android)
+* [Set Up Eclipse Environment for Android](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
+* [Import sample project from Android SDK](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#2-import-api-demos-sample-project-from-android-sdk)
+* [Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator)
+* [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 
 Note: If you have eclipse with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Eclipse in action. 
 
