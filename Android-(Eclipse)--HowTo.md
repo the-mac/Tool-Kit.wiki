@@ -69,7 +69,7 @@ Click the icon on the Menu bar that resembles a Box (with an Android in it).
 
 Then click "Deselect All" on the bottom center of SDK Manager, to only download the needed samples.
 
-![Deselect All](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.09.20%20AM.png)
+![Deselect All](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.18.40%20AM.png)
 
 ### 2.2 Download Samples from Android Version 2.3
 
@@ -79,7 +79,7 @@ The SDK Manager will open and you can then select "Samples For SDK" under "Andro
 
 Click "Install 1 Package" on the bottom right of SDK Manager.
 
-[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
+![Install 1 Package](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.16.07%20AM.png)
 
 ### 2.3 Select API Demos Sample from Version 2.3
 
