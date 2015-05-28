@@ -57,7 +57,9 @@ Note: Check out [Installing the Eclipse Plugin](http://developer.android.com/sdk
 The image below is a video that provides an example of how to import an Android SDK sample. 
 (CTRL + Click to open video in a new window or tab).
 
-[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=nvyoT2jpFTE
+" target="_blank"><img src="http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg" 
+alt="MAC Guide - Import API Demos Sample" width="240" height="180" border="10" /></a>
 
 The steps from the video can be followed in section 2.1+
 
