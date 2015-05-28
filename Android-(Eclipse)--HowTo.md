@@ -54,7 +54,7 @@ Note: Check out [Installing the Eclipse Plugin](http://developer.android.com/sdk
 
 ### 2.0 Download API Demos Sample from Android 2.3 SDK
 
-The image below is a video that provides an example of how to import an Android SDK sample. 
+The image below links to a video that provides an example of how to import an Android SDK sample. 
 (CTRL + Click to open video in a new window or tab).
 
 [![Download/Import API Demos Sample](http://i.ytimg.com/vi/YeG9A0RBy2I/hqdefault.jpg)](http://www.youtube.com/embed/YeG9A0RBy2I?feature=player_embedded)
@@ -115,19 +115,19 @@ To fix this bug you can simply replace all instances of "+android:" with "+" wit
 
 ## 3 Run sample implementation on Emulator
 
-### 3.1 Defining an Android Virtual Device
+### 3.0 Run API Demos Sample from Android 2.3 SDK on Emulator
+
+The image below links to a video that provides an example of how to run an Android SDK sample. (CTRL + Click to open video in a new window or tab).
+
+[![Run API Demos](http://img.youtube.com/vi/7YkEVkkWJ_w/0.jpg)](http://www.youtube.com/embed/7YkEVkkWJ_w?feature=player_embedded)
+
+### 3.1 Starting the Emulator
 
 The ...
 
 [![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
 
-### 3.2 Starting the Emulator
-
-The ...
-
-[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
-
-### 3.3 Run API Demos sample on Emulator
+### 3.2 Run API Demos sample on Emulator
 
 The ...
 
