@@ -201,37 +201,34 @@ The API Demos Application running on the emulator will look as follows:
 
 ## 4 Run sample implementation on Actual Device
 
-The ...
-
-[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
-
-
 
 ### 4.1 Enabling On-device Developer Options
 
-Android-powered devices have a host of developer options that you can access on the phone, which let you:
+To access Developer settings, open the Developer options in the system Settings. On Android 4.2 and higher, the Developer options screen is hidden by default. 
 
-* Enable debugging over USB.
+To enable it, you can go to System Settings (where you can set date and time settings).
 
-* Quickly capture bug reports onto the device.
+* Scroll to the bottom and click on "About phone".
 
-* Show CPU usage on screen.
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.50.01%20PM.png)
 
-* Draw debugging information on screen such as layout bounds, updates on GPU views and hardware layers, and other information.
+About Phone
 
-* Plus many more options to simulate app stresses or enable debugging options.
+* In the list displayed, find the heading called "Build number". It is usually at the bottom of the list.
 
-To access these settings, open the Developer options in the system Settings. On Android 4.2 and higher, the Developer options screen is hidden by default. 
+![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.50.01%20PM.png)
 
-To make it visible:
-* 1 Go to Settings 
-* 2 Then to "About phone"
-* 3 The tap Build number seven times
+Build Number
 
-Return to the previous screen to find Developer options at the bottom.
+* Tap on the "Build number" seven times (sounds funny, I know).
+
+![Developer options](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.50.01%20PM.png)
+
+Developer options is now turned on. You will find it in the Settings (the previous menu) usually right above "About phone".
+
+After returning to the previous screen to find Developer options at the bottom, enter "Developer Options" and Enable debugging over USB.
 
 Note: Check out [Using Hardware Devices](http://developer.android.com/tools/device.html#developer-device-options) for more detail on this configuration process (or for troubleshooting).
-
 
 
 ### 4.2 Run API Demos sample on Device
