@@ -210,19 +210,19 @@ To enable it, you can go to System Settings (where you can set date and time set
 
 * Scroll to the bottom and click on "About phone".
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.50.01%20PM.png)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
 
 About Phone
 
 * In the list displayed, find the heading called "Build number". It is usually at the bottom of the list.
 
-![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.50.01%20PM.png)
+![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/build-number.jpg)
 
 Build Number
 
 * Tap on the "Build number" seven times (sounds funny, I know).
 
-![Developer options](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.50.01%20PM.png)
+![Developer options](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/developer-options.jpg)
 
 Developer options is now turned on. You will find it in the Settings (the previous menu) usually right above "About phone".
 
@@ -233,6 +233,12 @@ Note: Check out [Using Hardware Devices](http://developer.android.com/tools/devi
 
 ### 4.2 Run API Demos sample on Device
 
-The ...
+The device is now ready for the API Demos App, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
 
-[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
+![Run API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.49.13%20PM.png)
+
+Now Right Click project for "Context Menu" -> "Run As" -> "Android Application"
+
+The API Demos Application running on the device will look as follows:
+
+![Running on Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screenshot_2015-05-28-23-22-03.png)
