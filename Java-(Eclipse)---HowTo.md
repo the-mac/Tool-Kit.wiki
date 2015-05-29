@@ -1,4 +1,4 @@
-### This tutorial describes how to create your first Java application using the Eclipse IDE.
+### This MAC Guide describes how to create your first Java application using the Eclipse IDE.
 
 
 In this tutorial, you will be covering the following topics:
