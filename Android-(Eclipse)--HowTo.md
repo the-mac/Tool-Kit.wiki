@@ -163,10 +163,11 @@ You will now see the "Create new Android Virtual Device (AVD)".
 ![Create new Android Virtual Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.44.52%20PM.png)
 
 
-You will then fill in details for the AVD.
+You will then fill in details for the AVD, please take note of the defaults used in example.
 
 ![Android Virtual Device Details](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.04%20PM.png)
 
+Once the details are fill intot he device, you can then start the device.
 
 ### 3.2 Starting the Emulator
 
