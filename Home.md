@@ -2,7 +2,7 @@ Welcome to the Tool-Kit wiki where you can find HowTo Guides on mobile developme
 
 ToolKit How To Guides
 ====
-Here you will find guides such as How-To:
+Here you will find beginner guides such as How-To:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---HowTo)
 * [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
 * Build an Android Application (in Android Studio)
