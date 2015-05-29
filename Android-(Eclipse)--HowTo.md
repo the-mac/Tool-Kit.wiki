@@ -13,12 +13,18 @@ Note: If you have eclipse with the Android Plugin already you can skip to sectio
 
 The guide concludes with running the Android sample source code from section 2 on a hardware device.
 
+
+
 ## 1 Set Up Eclipse Environment for Android
+
+
 
 ### 1.1 Follow HowTo [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
 Note: With this guide you can learn the basics of how to work with Eclipse projects and some of its nifty features. 
 
 The most relevant section is [#1 Download, Extract and Open an Eclipse Version](https://github.com/cdm2012/Hello-World/wiki/Hello-Java#1-download-extract-and-open-an-eclipse-version), and the remaining sections help to familiarize with eclipse.
+
+
 
 ### 1.2 Add Android Plugin
 
@@ -50,7 +56,10 @@ If you get a security warning saying that the authenticity or validity of the so
 Note: Check out [Installing the Eclipse Plugin](http://developer.android.com/sdk/installing/installing-adt.html) for more detail on this configuration process (or for troubleshooting).
 
 
+
 ## 2 Import API Demos Sample project from Android SDK
+
+
 
 ### 2.0 Download API Demos Sample from Android 2.3 SDK
 
@@ -61,6 +70,8 @@ The image below links to a video that provides an example of how to import an An
 
 The steps from the video can be followed in section 2.1+
 
+
+
 ### 2.1 Open SDK Manager
 
 Click the icon on the Menu bar that resembles a Box (with an Android in it).
@@ -70,6 +81,8 @@ Click the icon on the Menu bar that resembles a Box (with an Android in it).
 Then click "Deselect All" on the bottom center of SDK Manager, to only download the needed content.
 
 ![Deselect All](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.18.40%20AM.png)
+
+
 
 ### 2.2 Download Samples from Android Version 2.3
 
@@ -82,6 +95,7 @@ Note: If you do not have "Android 2.3.3 (API 10)", "SDK Platform" you will need 
 Click "Install 1 Package" on the bottom right of SDK Manager, or "Install 2 Packages" if adding "SDK Platform".
 
 ![Install 1 Package](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.16.07%20AM.png)
+
 
 
 ### 2.3 Select API Demos Sample from Version 2.3
@@ -102,6 +116,8 @@ Select API Demos from the list of 2.3 samples
 
 ![Select API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectSample.png)
 
+
+
 ### 2.4 Fix Bug in Android SDK Sample
 
 Finally, there is a small bug in the Android XML file progressbar_2.xml that needs to be fixed.
@@ -113,7 +129,10 @@ To fix this bug you can simply replace all instances of "+android:" with "+" wit
 ![Bug Fix For API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.36%20PM.png)
 
 
+
 ## 3 Run sample implementation on Emulator
+
+
 
 ### 3.0 Run API Demos Sample from Android 2.3 SDK on Emulator
 
@@ -123,21 +142,34 @@ The image below links to a video that provides an example of how to run an Andro
 
 The steps from the video can be followed in section 3.1+
 
+
+
 ### 3.1 Create the Emulator
 
 Click the icon on the Menu bar that resembles a phone (with an Android inside of it).
 
 ![Create the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.45.51%20PM.png)
 
-### 3.2 Starting the Emulator
-
 The AVD Manager will open and you can then select "Create" on the top right of dialog.
 
-Note: If you do not have "Android 2.3.3 (API 10)", "SDK Platform" you will need it for the emulator to run the sample.
+![Create](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.46.18%20PM.png)
+
+Note: If you do not have "Android 2.3.3 (API 10)" or higher, "SDK Platform" you will need it for the emulator to run the sample.
+
+
+
+You will now see the "Create new Android Virtual Device (AVD)".
+
+![Create new Android Virtual Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.44.52%20PM.png)
+
+
+### 3.2 Starting the Emulator
 
 ![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.09.20%20AM.png)
 
 ![Starting the Emulator]()
+
+
 
 ### 3.3 Run API Demos sample on Emulator
 
@@ -145,11 +177,15 @@ The ...
 
 [![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
 
+
+
 ## 4 Run sample implementation on Actual Device
 
 The ...
 
 [![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
+
+
 
 ### 4.1 Enabling On-device Developer Options
 
@@ -175,6 +211,8 @@ To make it visible:
 Return to the previous screen to find Developer options at the bottom.
 
 Note: Check out [Using Hardware Devices](http://developer.android.com/tools/device.html#developer-device-options) for more detail on this configuration process (or for troubleshooting).
+
+
 
 ### 4.2 Run API Demos sample on Device
 
