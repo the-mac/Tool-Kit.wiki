@@ -1,4 +1,4 @@
-## This tutorial describes how to run your first Android application using the Eclipse IDE.
+## This MAC Guide describes how to run your first Android application using the Eclipse IDE.
 
 Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
