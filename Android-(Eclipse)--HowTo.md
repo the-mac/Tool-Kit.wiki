@@ -175,7 +175,9 @@ After selecting the emulator that you created, click the Start button on the rig
 
 ![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.26%20PM.png)
 
-![Starting the Emulator]()
+There will be another dialog titled Launch Options to show, but you can simply press "Launch".
+
+![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.52%20PM.png)
 
 
 
