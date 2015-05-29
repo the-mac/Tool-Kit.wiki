@@ -167,11 +167,13 @@ You will then fill in details for the AVD, please take note of the defaults used
 
 ![Android Virtual Device Details](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.04%20PM.png)
 
-Once the details are fill intot he device, you can then start the device.
+Once the details are fill into the device, you can then start the emulator.
 
 ### 3.2 Starting the Emulator
 
-![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.09.20%20AM.png)
+After selecting the emulator that you created, click the Start button on the right hand side of the AVD Manager.  
+
+![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.26%20PM.png)
 
 ![Starting the Emulator]()
 
