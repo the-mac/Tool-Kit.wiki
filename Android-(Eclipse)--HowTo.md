@@ -175,11 +175,15 @@ After selecting the emulator that you created, click the Start button on the rig
 
 ![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.26%20PM.png)
 
-There will be another dialog titled Launch Options to show, but you can simply press "Launch".
+There will be another dialog titled "Launch Options" that will show, but you can simply press "Launch" to start the emulator.
 
-![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.52%20PM.png)
+![Launch the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.52%20PM.png)
 
+The Emulator will launch and load (for the next minute roughly).
 
+![Loading Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.48.22%20PM.png)
+
+ 
 
 ### 3.3 Run API Demos sample on Emulator
 
