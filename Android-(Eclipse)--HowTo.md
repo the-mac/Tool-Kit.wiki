@@ -66,7 +66,7 @@ Note: Check out [Installing the Eclipse Plugin](http://developer.android.com/sdk
 The image below links to a video that provides an example of how to import an Android SDK sample. 
 (CTRL + Click to open video in a new window or tab).
 
-[![Download/Import API Demos Sample](http://share.gifyoutube.com/v9Dgaa.gif)](http://www.youtube.com/embed/YeG9A0RBy2I?feature=player_embedded)
+[![Download/Import API Demos Sample](http://share.gifyoutube.com/Ke0qrp.gif)](http://www.youtube.com/embed/YeG9A0RBy2I?feature=player_embedded)
 
 The steps from the video can be followed in section 2.1+
 
@@ -138,7 +138,7 @@ To fix this bug you can simply replace all instances of "+android:" with "+" wit
 
 The image below links to a video that provides an example of how to run an Android SDK sample. (CTRL + Click to open video in a new window or tab).
 
-[![Run API Demos](http://share.gifyoutube.com/Ke0qrp.gif)](http://www.youtube.com/embed/7YkEVkkWJ_w?feature=player_embedded)
+[![Run API Demos](http://share.gifyoutube.com/v9Dgaa.gif)](http://www.youtube.com/embed/7YkEVkkWJ_w?feature=player_embedded)
 
 The steps from the video can be followed in section 3.1+
 
