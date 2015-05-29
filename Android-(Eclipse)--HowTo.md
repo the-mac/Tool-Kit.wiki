@@ -187,9 +187,11 @@ The Emulator will launch and load (for the next minute roughly).
 
 ### 3.3 Run API Demos sample on Emulator
 
-The ...
+The emulator is now ready for the API Demos App, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
 
-[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
+![Run API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.49.13%20PM.png)
+
+Now Right Click project for "Context Menu" -> "Run As" -> "Android Application"
 
 
 
