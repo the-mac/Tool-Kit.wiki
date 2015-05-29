@@ -125,13 +125,17 @@ The steps from the video can be followed in section 3.1+
 
 ### 3.1 Create the Emulator
 
-The ...
+Click the icon on the Menu bar that resembles a phone (with an Android inside of it).
 
-![Create the Emulator]()
+![Create the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.45.51%20PM.png)
 
 ### 3.2 Starting the Emulator
 
-The ...
+The AVD Manager will open and you can then select "Create" on the top right of dialog.
+
+Note: If you do not have "Android 2.3.3 (API 10)", "SDK Platform" you will need it for the emulator to run the sample.
+
+![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.09.20%20AM.png)
 
 ![Starting the Emulator]()
 
