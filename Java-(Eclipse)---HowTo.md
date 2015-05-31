@@ -17,7 +17,7 @@ If you have eclipse already you can skip to section 2, where there is a suppleme
 
 ### 1.1 Choose your version of Eclipse
 
-There is a student version of eclipse that can be downloaded [here](http://www.eclipse.org/downloads/download.php?file=/ide4edu/drops/0.1.0-20080902/eclipse-ide4edu-incubation-0.1.0-20080902-win32.win32.x86.zip). There are other of versions available from the Eclipse organization listed below (CTRL + Click to open all downloads in a new window or tab).
+There is a student version of eclipse that can be downloaded [here](http://www.eclipse.org/downloads/download.php?file=/ide4edu/drops/0.1.0-20080902/eclipse-ide4edu-incubation-0.1.0-20080902-win32.win32.x86.zip). There are many other versions available from the Eclipse organization listed below (CTRL + Click to open all downloads in a new window or tab).
 
 [![Download Eclipse](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_0.png)](http://www.eclipse.org/downloads)
 
