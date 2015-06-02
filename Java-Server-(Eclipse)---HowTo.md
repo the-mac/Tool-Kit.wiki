@@ -13,7 +13,8 @@ In this guide, you will be covering the following topics:
 
 Highlight the source code below and copy it (CTRL/CMD + C or Right Click)
 
-       	import java.io.BufferedReader;
+
+	import java.io.BufferedReader;
 	import java.io.DataOutputStream;
 	import java.io.IOException;
 	import java.io.InputStreamReader;
@@ -72,6 +73,7 @@ Highlight the source code below and copy it (CTRL/CMD + C or Right Click)
 			}
 		}
 	}
+	
 See more on the main method at [Oracle's Getting Started Guide](http://docs.oracle.com/javase/tutorial/getStarted/application/index.html).
 
 ### 1.2 Paste the source code
