@@ -1,7 +1,8 @@
-## This MAC Guide describes how to run your first Android application using the Eclipse IDE.
+## This MAC Guide describes how to run your an Android Network application using the Eclipse IDE.
 
 Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
+* [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
 
 In this guide, you will be covering the following topics:
 * [Set Up Eclipse Environment for Android](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
