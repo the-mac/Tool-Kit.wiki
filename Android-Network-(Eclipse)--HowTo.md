@@ -9,8 +9,8 @@ In this guide, you will be covering the following topics:
 * [Create an Android Project](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
 * [Running the project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#2-import-api-demos-sample-project-from-android-sdk)
 * [Setting up the User Interface for Button Clicks and Text Input](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator)
-* [Setting up the Client application for connecting to a Java Server](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 * [Setting the application up to run on an actual Android device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
+* [Setting up the Client application for connecting to a Java Server](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 
 Note: If you have eclipse with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Eclipse in action. 
 
