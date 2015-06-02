@@ -1,11 +1,12 @@
-### This MAC Guide describes how to create your first Java application using the Eclipse IDE.
+### This MAC Guide describes how to create your first Java Server application using the Eclipse IDE.
 
 Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
 
 In this guide, you will be covering the following topics:
-* [Creating a project by copying and pasting source code](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
-* [Running the Server implementation](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
+* [Creating a project by copying and pasting source code](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo#1-creating-server-project-by-copying-and-pasting-source-code)
+* [Starting the Server implementation](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
+* [Connecting the Client Application (As a Mobile Developer)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo#3-connecting-the-client-application-as-a-mobile-developer)
 
 ## 1 Creating Server project by copying and pasting source code
 
@@ -88,7 +89,7 @@ Your project is now generated for you in the package explorer, with the followin
 
 ![First Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_1_1.png)
 
-## 2 Run the Server project
+## 2 Starting the Server implementation
 
 Now that you have a project, you can run your Server application. To start the Java Server Application, select your project by right clicking on it, Then select Run-As-> Java Application . You should get the following result:
 
