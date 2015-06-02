@@ -5,7 +5,7 @@ Prerequisites for this guide are HowTo:
 
 In this guide, you will be covering the following topics:
 * [Creating a project by copying and pasting source code](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo#1-creating-server-project-by-copying-and-pasting-source-code)
-* [Starting the Server implementation](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
+* [Starting the Server implementation](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo#2-starting-the-server-implementation)
 * [Connecting the Client Application (As a Mobile Developer)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo#3-connecting-the-client-application-as-a-mobile-developer)
 
 ## 1 Creating Server project by copying and pasting source code
