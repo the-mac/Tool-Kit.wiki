@@ -38,7 +38,7 @@ Press "Finish", and this then creates the following directory structure.
 Note: While "res" contains structured values which are known to the Android platform the directory "assets" can be used to store any kind of data. In Java you can access this data via the AssetsManager and the method getAssets().
 
 ## 2 Run the template project on an emulator
-### 1.1 Follow HowTo [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
+### 2.1 Follow HowTo [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
 Note: With this guide you can learn the basics of how to work with Android Eclipse projects and some of its nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
@@ -59,7 +59,7 @@ Now select the Palette “Layouts” section and drag 2 “Linear Layout (Horizo
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
 
-### 1.3 Open XML Values File
+### 3.2 Open XML Values File
 Android allows you to create attributes for all types of resources, (e.g. for strings and / or colors). These attributes can be used in your UI definition via XML or in your Java source code.
 
 Select the file "res/values/strings.xml" and once opened you can press "Add" under the Design tab.
@@ -109,7 +109,7 @@ Switch to the XML representation and validate the values.
 	
 	</resources>
 	
-### 1.4 Add UI Elements
+### 3.3 Add UI Elements
 Select "res/layout/main.xml" and open the Android editor via a double-click. This editor allows you to create the UI via drag and drop or via the XML source code. You can switch between both representations via the tabs at the bottom of the editor. For changing the position and grouping elements you can use the outline view.
 
 The following shows a screenshot of the Palette view from which you can drag and drop new UI elements into your layout. Please note that the "Palette" view changes frequently so your view might be a bit different.
@@ -176,7 +176,7 @@ Switch to the "main.xml" view and verify that your XML looks like the following.
 	</LinearLayout>
 	
 
-### 1.5 Edit UI properties
+### 3.4 Edit UI properties
 If you select a UI element you can change its properties via the properties view. Most of the properties can be changed via the right mouse menu. You can also edit properties of fields directly in XML. Typically you change properties directly in the XML file as this is much faster. But the right mouse functionality is nice if you are searching for a certain property.
 
 We will change the intial text for the ToggleButton to the connected string.xml connected resource. Right click on the ToggleButton view and select the Edit Text option, then set textOff as the connected string resource. Then set textOn as the disconnected string resource. We have now set the ToggleButton responses to connected and disconnected when clicking that button.
@@ -251,6 +251,13 @@ From now on I assume you are able to use the properties menu on the UI elements.
 	
 	</LinearLayout>
 	
+## 4 Run the Front End project on an emulator
+### 4.1 Restart the Android Application
+The most relevant prerequisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+
+Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the following result:
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
 ## 2 Import API Demos Sample project from Android SDK
 
