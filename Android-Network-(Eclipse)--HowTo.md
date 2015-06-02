@@ -67,7 +67,37 @@ Right-click on the text object “Hello World, AClientActivity!” in the Graphi
 
 Note: String attributes can translate the application, by changing the region of the phone.
 
+Table 1. String Attributes
 
+Name	Value
+send_prompt	Enter your message then press the send button
+ip_address	IP Address
+message_prompt	Say something...
+device_ip	Device\'s IP Address:
+server_ip	Server\'s IP Address:
+connnected	Connected
+disconnnected	Disconnected
+send	Send
+
+Switch to the XML representation and validate the values.
+
+	<?xml version="1.0" encoding="utf-8"?>
+	<resources>
+	
+	    <string name="hello">Hello World, AClientActivity!</string>
+	    <string name="app_name">AClient</string>
+	    <string name="connect_prompt">Start the client by pressing the connect button</string>
+	    <string name="send_prompt">Enter your message and press the send button</string>
+	    <string name="ip_address">IP Address</string>
+	    <string name="message_prompt">Say something...</string>
+	    <string name="device_ip">Device\'s IP Address: </string>
+	    <string name="server_ip">Server\'s IP Address: </string>
+	    <string name="connected">Connect</string>
+	    <string name="disconnected">Disconnect</string>
+	    <string name="send">Send</string>
+	
+	</resources>
+	
 ## 2 Import API Demos Sample project from Android SDK
 
 
