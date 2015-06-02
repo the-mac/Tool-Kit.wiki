@@ -7,31 +7,71 @@ In this guide, you will be covering the following topics:
 * [Creating a project by copying and pasting source code](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
 * [Running the Server implementation](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
 
-## 1 Paste Java project
+## 1 Creating Server project by copying and pasting source code
 
 ### 1.1 Copy source code
 
-Highlight the source code below and copy it (CTRL + C or Right Click)
+Highlight the source code below and copy it (CTRL/CMD + C or Right Click)
 
-       public class LawnMower {
-
-           /**
-            * The main method is the entry point to Java programs.
-            * @param args The arguments sent in from the command line
-            */
-           public static void main(String[] args) {
-               System.out.println("This program creates a yard to a specific size...");
-    
-               // create (length, width & area) variables for the yard and house 
-               double yardLength = 0.0, yardWidth = 0.0, yardArea = 0.0;
-        
-               // yardArea and houseArea calculations will be made here
-               yardArea = (yardWidth * yardLength);
-        
-               // formatting for theses values will be output here
-               System.out.println("\nThe area of the yard is " + yardArea);
-           }
-       }
+       	import java.io.BufferedReader;
+	import java.io.DataOutputStream;
+	import java.io.IOException;
+	import java.io.InputStreamReader;
+	import java.net.InetAddress;
+	import java.net.ServerSocket;
+	import java.net.Socket;
+	import java.net.UnknownHostException;
+	
+	public class Server {
+	
+		private static String SERVERIP;
+	
+		/**
+		 * @param args
+		 * @throws IOException
+		 */
+	
+		public static void main(String[] args) throws IOException {
+			String clientSentence;
+			String capitalizedSentence;
+	
+			ServerSocket welcomeSocket = new ServerSocket(8888);
+			SERVERIP = getLocalIpAddress();
+	
+			System.out.println("Server started and waiting for client connection!\n");
+			System.out.println("Listening on IP: " + SERVERIP + "\n\n");
+	
+			while (true) {
+				Socket connectionSocket = welcomeSocket.accept();
+				String ip = connectionSocket.getInetAddress().toString().substring(1);
+				System.out.println("Connected to "+ip+", and waiting for client input!\n");
+	
+				BufferedReader inFromClient = new BufferedReader(
+						new InputStreamReader(connectionSocket.getInputStream()));
+	
+				DataOutputStream outToClient = new DataOutputStream(connectionSocket.getOutputStream());
+	
+				clientSentence = inFromClient.readLine();
+				System.out.println("In from client (" + ip + "): " + clientSentence);
+	
+				if (clientSentence != null) {
+					capitalizedSentence = clientSentence.toUpperCase() + '\n';
+					System.out.println("Out to client (" + ip + "): " + capitalizedSentence);
+					outToClient.writeBytes(capitalizedSentence + "\n");
+				}
+	
+			}
+		}
+	
+		private static String getLocalIpAddress() {
+			try {
+				return InetAddress.getLocalHost().getHostAddress().toString();
+			} catch (UnknownHostException e) {
+	
+				return null;
+			}
+		}
+	}
 See more on the main method at [Oracle's Getting Started Guide](http://docs.oracle.com/javase/tutorial/getStarted/application/index.html).
 
 ### 1.2 Paste the source code
