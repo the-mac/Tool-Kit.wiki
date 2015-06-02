@@ -1,4 +1,4 @@
-### This MAC Guide describes how to create your first Java Server application using the Eclipse IDE.
+### This MAC Guide describes how to create a Java TCP Server application using the Eclipse IDE.
 
 Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
