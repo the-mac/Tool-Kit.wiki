@@ -37,8 +37,19 @@ Press "Finish", and this then creates the following directory structure.
 
 Note: While "res" contains structured values which are known to the Android platform the directory "assets" can be used to store any kind of data. In Java you can access this data via the AssetsManager and the method getAssets().
 
-### 1.2 Open XML Layout File
+## 2 Run the template project on an emulator
+### 1.1 Follow HowTo [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
+Note: With this guide you can learn the basics of how to work with Android Eclipse projects and some of its nifty features. 
 
+The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+
+Once you have a working emulator, to start the Android Application, select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the following result.
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+
+## 3 Set up the Front End (User Interface for Button Clicks and Text Input)
+
+### 3.1 Open XML Layout File
 The Android SDK allows to define certain artifacts, e.g. strings and UI's, in two ways, via a rich editor and directly via XML. The following description tries to use the rich UI but for validation lists also the XML. You can switch between both things by clicking on the tab on the lower part of the screen. For example in the Package Explorer select "res/layout/main.xml".
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
