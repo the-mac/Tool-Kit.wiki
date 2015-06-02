@@ -90,19 +90,19 @@ Your project is now generated for you in the package explorer, with the followin
 
 ## 2 Run the Server project
 
-Now that you have a project, you can now run your Server application. To start the Java Server Application, select your project by right clicking on it, Then select Run-As-> Java Application . You should get the following result:
+Now that you have a project, you can run your Server application. To start the Java Server Application, select your project by right clicking on it, Then select Run-As-> Java Application . You should get the following result:
 
        Server started and waiting for client connection!
 
        Listening on IP: 10.0.0.6
 
-Note: The second line that contains the Server IP Address will be based upon your own Wifi Server configuration.
+Note: The second line that contains the Server IP Address will be dependent upon your own Wifi configuration.
 
 ## 3 Connecting the Client Application (As a Mobile Developer)
 		
 ### 3.1 Connect the Client Project
 
-Once you connect your Client Application, you will be presented with the IP Address of the client and a "waiting for client input" message. The result would as follows:
+Once you connect your completed Client Application, you will be presented with the IP Address of the client and a "waiting for client input" message. The result would look as follows:
 
        Server started and waiting for client connection!
 
@@ -112,7 +112,7 @@ Once you connect your Client Application, you will be presented with the IP Addr
 
 ### 3.2 Send a Message from Client App
 
-The final result would as follows:
+The final result would look as follows:
 
        Server started and waiting for client connection!
 
