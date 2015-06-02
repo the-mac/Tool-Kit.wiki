@@ -84,28 +84,42 @@ Paste the source code by right clicking in the Package Explorer and pasting the 
 
 ### 1.3 Server project created
 
-Your project is now generated for you in the package explorer, with the following project structure. The only difference from the [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To) MAC Guide is that the file name is now Server.java.
+Your project is now generated for you in the package explorer, with the following project structure. The only difference from the [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To) MAC Guide, is that the file name is now Server.java.
 
 ![First Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_1_1.png)
 
 ## 2 Run the Server project
 
-Now that you have a project, you can now run your Server application. To start the Java Application, select your project by right click on it, Then select Run-As-> Java Application . You should get the following result:
+Now that you have a project, you can now run your Server application. To start the Java Server Application, select your project by right clicking on it, Then select Run-As-> Java Application . You should get the following result:
 
-       This program creates a yard to a specific size...
-       The area of the yard is 0.0
+       Server started and waiting for client connection!
 
-## 3 Running the Client Application (As an Android/iOS Programmer)
+       Listening on IP: 10.0.0.6
 
-### 3.1 Edit the Source Code
+Note: The second line that contains the Server IP Address will be based upon your own Wifi Server configuration.
 
-Adding the following changes to the existing source code and you will get an output showing a Yard Area.
+## 3 Connecting the Client Application (As a Mobile Developer)
+		
+### 3.1 Connect the Client Project
 
-       double yardLength = 10.0, yardWidth = 10.0, yardArea = 0.0;
-			
-### 3.2 Run the Client Project
+Once you connect your Client Application, you will be presented with the IP Address of the client and a "waiting for client input" message. The result would as follows:
 
-To start the Java Application, select your project by right click on it, Then select Run-As-> Java Application . You should get the following result:
+       Server started and waiting for client connection!
 
-       This program creates a yard to a specific size...
-       The area of the yard is 100.0
+       Listening on IP: 10.0.0.6
+
+       Connected to 10.0.0.3, and waiting for client input!
+
+### 3.2 Send a Message from Client App
+
+The final result would as follows:
+
+       Server started and waiting for client connection!
+
+       Listening on IP: 10.0.0.6
+
+       Connected to 10.0.0.3, and waiting for client input!
+
+       In from client (10.0.0.3): my input
+       Out to client (10.0.0.3): MY INPUT
+	
