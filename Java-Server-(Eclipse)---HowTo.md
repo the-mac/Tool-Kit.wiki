@@ -1,4 +1,5 @@
 ### This MAC Guide describes how to create your first Java Server application using the Eclipse IDE.
+This guide is directly related to the [Build an Android Network Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo), in that it is needed to complete this guide.
 
 Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
