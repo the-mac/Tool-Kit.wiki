@@ -259,11 +259,9 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-## 2 Import API Demos Sample project from Android SDK
+## 5 Complete Front/Back End (Application State and Network Calls)
 
-
-
-### 2.0 Download API Demos Sample from Android 2.3 SDK
+### 5.1 Set up all views for the application
 
 The image below links to a video that provides an example of how to import an Android SDK sample. 
 (CTRL + Click to open video in a new window or tab).
@@ -272,19 +270,69 @@ The image below links to a video that provides an example of how to import an An
 
 The steps from the video can be followed in section 2.1+
 
+### 5.2 Add Button listener to application (through source code)
+
+The highlighted portions below allow button interaction.
+
+	
+	package android.client;
+	
+	import android.app.Activity;
+	import android.os.Bundle;
+	import android.view.View;
+	import android.view.View.OnClickListener;
+	import android.widget.Button;
+	import android.widget.EditText;
+	import android.widget.TextView;
+	import android.widget.Toast;
+	import android.widget.ToggleButton;
+	
+	public class AClientActivity extends Activity implements [OnClickListener](#){
+	   
+	    // Used to reference UI elements of main.xml
+	    private TextView text;
+	    private EditText msgBox;
+	    private EditText ipBox;
+	    private ToggleButton connect;
+	    private Button send;
+	   
+	    /** Create all UI Elements and reference them locally.*/
+	    private void setUpAllViews(int layout)
+	    {
+	        // layout serves as the reference id for main.xml
+	        setContentView(layout);
+	       
+	        text = (TextView) findViewById(R.id.text);
+	        msgBox = (EditText) findViewById(R.id.msgBox);
+	        ipBox =  (EditText) findViewById(R.id.ipBox);
+	       
+	        connect = (ToggleButton) findViewById(R.id.connect);
+	        send = (Button) findViewById(R.id.send);
+	       
+	        connect.setOnClickListener(this);
+	    }
+	   
+	    /** Called when the activity is first created. */
+	    @Override
+	    public void onCreate(Bundle savedInstanceState) {
+	        super.onCreate(savedInstanceState);
+	        setUpAllViews(R.layout.main);
+	    }
+	
+	    /** Manages all button clicks from the screen */
+	    @Override
+	    public void onClick(View v) {
+	        Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
+	    }
+	}
 
 
-### 2.1 Open SDK Manager
+### 5.3 Restart the Android Application
+The most relevant prerequisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
-Click the icon on the Menu bar that resembles a Box (with an Android in it).
+Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. With the new changes you can you can now input an IP Address. The Android Application will now allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up). You should get the result in following image:
 
-![Open SDK Manager](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
-
-Then click "Deselect All" on the bottom center of SDK Manager, to only download the needed content.
-
-![Deselect All](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.18.40%20AM.png)
-
-
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
 ### 2.2 Download Samples from Android Version 2.3
 
