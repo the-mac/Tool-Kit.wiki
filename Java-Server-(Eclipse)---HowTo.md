@@ -2,9 +2,9 @@
 
 Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
-* An Android or iOS implementation of a Client App
-** [Build an Android Network Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
-** [Build an iOS Network Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
+An Android or iOS implementation of a Client App
+* [Build an Android Network Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
+* [Build an iOS Network Application (in Xcode)](#)
 
 In this guide, you will be covering the following topics:
 * [Creating a project by copying and pasting source code](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo#1-creating-server-project-by-copying-and-pasting-source-code)
