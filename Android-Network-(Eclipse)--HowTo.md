@@ -1,5 +1,5 @@
 ## This MAC Guide describes how to run an Android Network application using the Eclipse IDE.
-The version of android used in this guide is 2.3.3 (Gingerbread to simplify Network calls), and is displayed (in screenshots) using an older version of Eclipse and the Android Plugin. The Server that the Android Client application will connect to will be written in plain Java.
+The version of android used in this guide is 2.3.3 (Gingerbread to simplify Network calls), and is displayed (in screenshots) using Eclipse (Indigo) and an older version of the Android Plugin. The Server that the Android Client application will connect to will be written in plain Java.
 
 Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
@@ -7,9 +7,11 @@ Prerequisites for this guide are HowTo:
 
 In this guide, you will be covering the following topics:
 * [Create an Android Project](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
-* [Running the project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#2-import-api-demos-sample-project-from-android-sdk)
-* [Setting up the User Interface for Button Clicks and Text Input](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator)
-* [Setting the application up to run on an actual Android device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
+* [Running the template project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#2-import-api-demos-sample-project-from-android-sdk)
+* [Setting up the Front End (User Interface for Button Clicks and Text Input)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator)
+* [Running the Front End project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#2-import-api-demos-sample-project-from-android-sdk)
+* [Setting up the Back End (Network Calls and Application State)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator)
+* [Running the project's Front/Back End on an actual Android device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 * [Setting up the Client application for connecting to a Java Server](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 
 Note: If you have eclipse with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Eclipse in action. 
