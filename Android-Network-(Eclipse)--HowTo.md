@@ -14,52 +14,58 @@ In this guide, you will be covering the following topics:
 * [Running the project's Front/Back End on an actual Android device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 * [Setting up the Client application for connecting to a Java Server](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 
-Note: If you have eclipse with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Eclipse in action. 
+The guide concludes with an Android Client that connects to the Java Server's TCP connection (ServerSocket).
 
-The guide concludes with running the Android sample source code from section 2 on a hardware device.
+## 1 Set Up Android Project
+
+### 1.1 Create an Android Project
+Select File → New → Other → Android → Android Project and create the Android project "AClient", by entering the name in the box labeled Project Name: 
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+
+Then select the SDK Version of choice that you have available.
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+
+Click Next to move on to the Application Info dialog, and make needed changes.
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+
+Press "Finish", and this then creates the following directory structure.
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+
+Note: While "res" contains structured values which are known to the Android platform the directory "assets" can be used to store any kind of data. In Java you can access this data via the AssetsManager and the method getAssets().
+
+### 1.2 Open XML Layout File
+
+The Android SDK allows to define certain artifacts, e.g. strings and UI's, in two ways, via a rich editor and directly via XML. The following description tries to use the rich UI but for validation lists also the XML. You can switch between both things by clicking on the tab on the lower part of the screen. For example in the Package Explorer select "res/layout/main.xml".
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+
+Now select the Palette “Layouts” section and drag 2 “Linear Layout (Horizontal)” objects onto the existing Linear Layout (above the TextView). Verify there are two LinearLayout views are there by selecting the main.xml tab at the bottom. The file will look as follows:
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
 
+### 1.3 Open XML Values File
+Android allows you to create attributes for all types of resources, (e.g. for strings and / or colors). These attributes can be used in your UI definition via XML or in your Java source code.
 
-## 1 Set Up Eclipse Environment for Android
+Select the file "res/values/strings.xml" and once opened you can press "Add" under the Design tab.
 
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
+Select "String" and enter "connect_prompt" as the name and "Start the client pressing the connect button" as the value.
 
-### 1.1 Follow HowTo [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
-Note: With this guide you can learn the basics of how to work with Eclipse projects and some of its nifty features. 
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-The most relevant section is [#1 Download, Extract and Open an Eclipse Version](https://github.com/cdm2012/Hello-World/wiki/Hello-Java#1-download-extract-and-open-an-eclipse-version), and the remaining sections help to familiarize with eclipse.
+Now you can add the following "String" attributes to the string resources.
 
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
+Right-click on the text object “Hello World, AClientActivity!” in the Graphical Layout. Select Edit on the context menu to change the text to the connect_prompt string resource.
 
-### 1.2 Add Android Plugin
-
-To add the ADT plugin to Eclipse:
-
-* Start Eclipse, then select Help > Install New Software.
-
-* Click Add, in the top-right corner.
-
-* In the Add Repository dialog that appears, enter "ADT Plugin" for the Name and the following URL for the 
-
-URL:
-
-`https://dl-ssl.google.com/android/eclipse/`
-
-Note: The Android Developer Tools update site requires a secure connection. Make sure the update site URL you enter starts with HTTPS.
-Click OK.
-
-* In the Available Software dialog, select the checkbox next to Developer Tools and click Next.
-
-* In the next window, you'll see a list of the tools to be downloaded. Click Next.
-
-* Read and accept the license agreements, then click Finish.
-
-If you get a security warning saying that the authenticity or validity of the software can't be established, click OK.
-
-* When the installation completes, restart Eclipse.
-
-Note: Check out [Installing the Eclipse Plugin](http://developer.android.com/sdk/installing/installing-adt.html) for more detail on this configuration process (or for troubleshooting).
-
+Note: String attributes can translate the application, by changing the region of the phone.
 
 
 ## 2 Import API Demos Sample project from Android SDK
