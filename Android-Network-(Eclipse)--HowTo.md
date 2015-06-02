@@ -287,7 +287,7 @@ The highlighted portions below allow button interaction.
 	import android.widget.Toast;
 	import android.widget.ToggleButton;
 	
-	public class AClientActivity extends Activity implements [OnClickListener](#){
+	public class AClientActivity extends Activity **implements OnClickListener**{
 	   
 	    // Used to reference UI elements of main.xml
 	    private TextView text;
