@@ -76,15 +76,15 @@ Highlight the source code below and copy it (CTRL/CMD + C or Right Click)
 	
 See more on the main method at [Oracle's Getting Started Guide](http://docs.oracle.com/javase/tutorial/getStarted/application/index.html).
 
-### 1.2 Paste the source code
+### 1.2 Paste the Server source code
 
 Paste the source code by right clicking in the Package Explorer and pasting the copied content.
 
 ![Paste Source](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_1.png)
 
-### 1.3 First project created
+### 1.3 Server project created
 
-Your project is now generated for you in the package explorer, with the following project structure.
+Your project is now generated for you in the package explorer, with the following project structure. The only difference from the [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To) MAC Guide is that the file name is now Server.java.
 
 ![First Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_1_1.png)
 
