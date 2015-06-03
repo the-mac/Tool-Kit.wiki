@@ -62,7 +62,7 @@ Note: There will be an error with the line containing "setContentView(R.layout.m
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateAndroidXMLFile.png)
 
-Select LinearLayout as the type of layout file to create.
+Select LinearLayout as the type of layout file to create, and name the file main.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateAndroidXMLFile2.png)
 
