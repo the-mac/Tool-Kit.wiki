@@ -97,13 +97,9 @@ Now select the Palette “Layouts” section and drag 2 “Linear Layout (Horizo
 ### 3.2 Open XML Values File
 Android allows you to create attributes for all types of resources such as strings, colors and more. These attributes can be used throughout your UI definitions via XML or in Java source code.
 
-Select the file "res/values/strings.xml".
+Select the file "res/values/strings.xml" and once you have opened strings.xml you can press "Add" under the Design tab.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_3.png)
-
-Once you have opened strings.xml you can press "Add" under the Design tab.
-
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_7.png)
 
 Select "String" and enter "connect_prompt" as the name and "Start the client by pressing the connect button" as the value.
 
