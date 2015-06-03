@@ -334,19 +334,126 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-### 2.2 Download Samples from Android Version 2.3
+### 5.4 Add Button listener to application (through xml code)
 
-The SDK Manager will open and you can then select "Samples For SDK" under "Android 2.3.3 (API 10)".
+Here is where you can do the same as Section 3.2, but with one line of code in the main.xml file.
+	
+	package android.client;
+	
+	import android.app.Activity;
+	import android.os.Bundle;
+	import android.view.View;
+	import android.widget.Button;
+	import android.widget.EditText;
+	import android.widget.TextView;
+	import android.widget.Toast;
+	import android.widget.ToggleButton;
+	
+	public class AClientActivity extends Activity{
+	   
+	    // Used to reference UI elements of main.xml
+	    private TextView text;
+	    private EditText msgBox;
+	    private EditText ipBox;
+	    private ToggleButton connect;
+	    private Button send;
+	   
+	    /** Create all UI Elements and reference them locally.*/
+	    private void setUpAllViews(int layout)
+	    {
+	        // layout serves as the reference id for main.xml
+	        setContentView(layout);
+	       
+	        text = (TextView) findViewById(R.id.text);
+	        msgBox = (EditText) findViewById(R.id.msgBox);
+	        ipBox =  (EditText) findViewById(R.id.ipBox);
+	       
+	        connect = (ToggleButton) findViewById(R.id.connect);
+	        send = (Button) findViewById(R.id.send);
+	       
+	    }
+	   
+	    /** Called when the activity is first created. */
+	    @Override
+	    public void onCreate(Bundle savedInstanceState) {
+	        super.onCreate(savedInstanceState);
+	        setUpAllViews(R.layout.main);
+	    }
+	
+	    /** Manages all button clicks from the screen */
+	    @Override
+	    public void onClick(View v) {
+	        Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
+	    }
+	}
 
-Note: If you do not have "Android 2.3.3 (API 10)", "SDK Platform" you will need it as well for the sample to work.
+In the case of the onClick method in AClientActivity, using the main.xml file to reference it you minimize the code from three lines in AClientActivity to one line in main.xml.
 
 ![Select Samples](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.09.20%20AM.png)
 
-Click "Install 1 Package" on the bottom right of SDK Manager, or "Install 2 Packages" if adding "SDK Platform".
+Here is main.xml file with the addition of the onClick property:
 
-![Install 1 Package](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.16.07%20AM.png)
-
-
+	
+	<?xml version="1.0" encoding="utf-8"?>
+	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	    android:layout_width="match_parent"
+	    android:layout_height="match_parent"
+	    android:orientation="vertical" >
+	
+	    <LinearLayout
+	        android:id="@+id/linearLayout1"
+	        android:layout_width="match_parent"
+	        android:layout_height="wrap_content"
+	        android:orientation="horizontal" >
+	
+	        <EditText
+	            android:id="@+id/ipBox"
+	            android:layout_width="fill_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_weight="1"
+	            android:hint="@string/ip_address" >
+	
+	            <requestFocus />
+	        </EditText>
+	
+	        <ToggleButton
+	            android:id="@+id/connect"
+	            android:onClick="onClick"
+	            android:layout_width="fill_parent"
+	            android:layout_height="match_parent"
+	            android:layout_weight="1"
+	            android:textOn="@string/disconnected"
+	            android:textOff="@string/connected" />
+	    </LinearLayout>
+	
+	    <LinearLayout
+	        android:id="@+id/linearLayout2"
+	        android:layout_width="match_parent"
+	        android:layout_height="wrap_content" >
+	
+	        <EditText
+	            android:id="@+id/msgBox"
+	            android:layout_width="fill_parent"
+	            android:layout_height="wrap_content"
+	            android:enabled="false"
+	            android:layout_weight="1" />
+	
+	        <Button
+	            android:id="@+id/send"
+	            android:layout_width="fill_parent"
+	            android:layout_height="wrap_content"
+	            android:enabled="false"
+	            android:layout_weight="1"
+	            android:text="@string/send" />
+	    </LinearLayout>
+	   
+	    <TextView
+	        android:id="@+id/text"
+	        android:layout_width="fill_parent"
+	        android:layout_height="wrap_content"
+	        android:text="@string/connect_prompt" />
+	
+	</LinearLayout>
 
 ### 2.3 Select API Demos Sample from Version 2.3
 
