@@ -9,10 +9,20 @@ Here you will find beginner guides such as How-To:
 * Build an Objective-C Application (in Xcode)
 * Build an iOS (Swift) Application (in Xcode)
 
-Advanced ToolKit How To Guides
+Mid-Level ToolKit How To Guides
 ====
 Here you will find advanced guides such as How-To:
 * [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 * [Build an Android Network Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
 * Build an iOS (Objective-C) Network Application (in Xcode)
 * Build an iOS (Swift) Network Application (in Xcode)
+
+Advanced ToolKit How To Guides
+====
+Here you will find advanced guides such as How-To:
+* [Build a PHP Server API (in Eclipse)](#)
+* [Build an Android PHP API Client (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
+* Build an iOS (Swift) PHP API Client (in Xcode)
+* Set Up Google Maps API Account
+* Build an Android Google Maps API Client (in Studio)
+* Build an iOS (Swift) Google Maps API Client (in Xcode)
