@@ -695,15 +695,15 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 	    setText(appendText, sentence);
 	}
 
-### 6.6 Android Application Network Permissions
+## 7 Run Client application with Wifi Server
+
+### 7.1 Android Application Network Permissions
 The following two lines need to be added to the Android Manifest (as children to the manifest tag) in order to acquire Wifi config states and any network (Wifi or otherwise).
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 
-## 7 Run Client application with Wifi Server
-
-### 7.1 Follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
+### 7.2 Follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
 Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features. The Server is also written in java source, but runs on a regular Virtual Machine (JVM). This implementation has the following functionalities:  
 
@@ -712,12 +712,12 @@ Note: With this guide you can learn the basics of how to run Java TCP Server pro
 * Retrieves the socket's input/output streams and opens a reader/writer on them.
 * Communicates using the I/O Streams via client by reading/writing from/to socket.
 
-### 7.2 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
+### 7.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 Note: With this guide you can learn the basics of how to run Android Eclipse projects and some other nifty features.
 
 The most relevant section is [#4.2 Run API Demos sample on Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#42-run-api-demos-sample-on-device), and the remaining sections help to familiarize with android and eclipse.
 
-### 7.3 Run Client application on Device
+### 7.4 Run Client application on Device
 
 The Client App is ready for a device, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
 
