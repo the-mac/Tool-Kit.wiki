@@ -19,11 +19,11 @@ The guide concludes with an Android Client that connects to a Java Server's TCP 
 ## 1 Set Up Android Project
 
 ### 1.1 Create an Android Project
-Select File → New → Other → Android → Android Project and create the Android project "AndroidClient", by entering the name in the box labeled Project Name: 
+Select File → New → Other → Android → Android Project and create the Android project, by entering the name "AndroidEclipseClient" in the box labeled Project Name:
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-Then select the SDK Version of choice that you have available.
+Then select SDK Version 2.3.3.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
@@ -71,19 +71,21 @@ This file is created in the "res/layout/" folder of the Android project.
 Note: While "res" contains structured values which are known to the Android platform (can be referenced using the generated R.layout.*) the directory "assets" can be used to store any kind of data. In Java you can access the assets folder data via the AssetsManager using the method getAssets().
 
 ## 2 Run the template project on an emulator
+
 ### 2.1 Follow HowTo [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
-Note: With this guide you can learn the basics of how to work with Android Eclipse projects and some of its nifty features. 
 
-The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+Note: With this guide you can learn the basics of how to work with Android Eclipse projects and some of Eclipse's nifty features. 
 
-Once you have a working emulator, to start the Android Application, select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the following result.
+The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with Android projects in Eclipse.
+
+Once you have a working emulator, you can start the Android Application. First select your project, or right click on it, then select Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the following result.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
 ## 3 Set up the Front End (UI Configuration)
 
 ### 3.1 Open XML Layout File
-The Android SDK allows to define certain artifacts, e.g. strings and UI's, in two ways, via a rich editor and directly via XML. The following description tries to use the rich UI but for validation lists also the XML. You can switch between both things by clicking on the tab on the lower part of the screen. For example in the Package Explorer select "res/layout/main.xml".
+The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
@@ -93,23 +95,21 @@ Now select the Palette “Layouts” section and drag 2 “Linear Layout (Horizo
 
 
 ### 3.2 Open XML Values File
-Android allows you to create attributes for all types of resources, (e.g. for strings and / or colors). These attributes can be used in your UI definition via XML or in your Java source code.
+Android allows you to create attributes for all types of resources such as strings, colors and more. These attributes can be used throughout your UI definitions via XML or in Java source code.
 
 Select the file "res/values/strings.xml" and once opened you can press "Add" under the Design tab.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-Select "String" and enter "connect_prompt" as the name and "Start the client pressing the connect button" as the value.
-
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
-
-Now you can add the following "String" attributes to the string resources.
+Select "String" and enter "connect_prompt" as the name and "Start the client by pressing the connect button" as the value.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
 Right-click on the text object “Hello World, NetworkClient!” in the Graphical Layout. Select Edit on the context menu to change the text to the connect_prompt string resource.
 
-Note: String attributes can translate the application, by changing the region of the phone.
+Now you can add the following "String" attributes to the string resources.
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
 #### Table 1. String Attributes
 Name  | Value
@@ -122,6 +122,8 @@ server_ip	 | Server\'s IP Address:
 connnected	 | Connected
 disconnnected	 | Disconnected
 send	 | Send
+
+Note: String attributes can be translated and placed in the application, and by simply changing the region of the phone the language changes to to your prepared translations.
 
 Switch to the XML representation and validate the values.
 
@@ -143,9 +145,9 @@ Switch to the XML representation and validate the values.
 	</resources>
 	
 ### 3.3 Add UI Elements
-Select "res/layout/main.xml" and open the Android editor via a double-click. This editor allows you to create the UI via drag and drop or via the XML source code. You can switch between both representations via the tabs at the bottom of the editor. For changing the position and grouping elements you can use the outline view.
+Select "res/layout/main.xml" and open the Android editor via a double-click. This editor allows you to create the UI via drag and drop or via the XML source code. You can switch between both representations via the tabs at the bottom of the editor. For changing the position and grouping elements you can use the outline view as well.
 
-The following shows a screenshot of the Palette view from which you can drag and drop new UI elements into your layout. Please note that the "Palette" view changes frequently so your view might be a bit different.
+The following shows a screenshot of the Palette view from which you can drag and drop new UI elements into your layout. Please note that the "Palette" view changes frequently so your view of it might be a bit different.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
@@ -210,15 +212,15 @@ Switch to the "main.xml" view and verify that your XML looks like the following.
 	
 
 ### 3.4 Edit UI properties
-If you select a UI element you can change its properties via the properties view. Most of the properties can be changed via the right mouse menu. You can also edit properties of fields directly in XML. Typically you change properties directly in the XML file as this is much faster. But the right mouse functionality is nice if you are searching for a certain property.
+If you select a UI element you can change its properties via the properties view. Most of the properties can be changed via the right mouse menu. You can also edit properties of fields directly in XML. Typically you change properties directly in the XML file as this is much faster. But the right mouse functionality is nice if you are searching for a specific property.
 
-We will change the intial text for the ToggleButton to the connected string.xml connected resource. Right click on the ToggleButton view and select the Edit Text option, then set textOff as the connected string resource. Then set textOn as the disconnected string resource. We have now set the ToggleButton responses to connected and disconnected when clicking that button.
+We will change the initial text for the ToggleButton to the connected string.xml connect resource. Right click on the ToggleButton view and select the Edit Text option, then set textOff as the connect string resource. Then set textOn as the disconnect string resource. We have now set the ToggleButton states to connect and disconnect when clicking the toggle button.
 
 Now use the right mouse click on the first EditText object to assign the "ip_address" string attribute to its "Edit Hint" property. After clicking the view you will be presented with the string resource options, select the ip_address resources through the context menu.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-Now set the "send" string attribute to the second Button view.
+Now set the "send" string attribute to the second Button.
 
 From now on I assume you are able to use the properties menu on the UI elements. You can either edit the XML file or modify the properties via right mouse click.
 
@@ -285,8 +287,9 @@ From now on I assume you are able to use the properties menu on the UI elements.
 	</LinearLayout>
 	
 ## 4 Run the Front End project on an emulator
+
 ### 4.1 Restart the Android Application
-The most relevant prerequisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+The most relevant pre-requisite you will need here is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
 Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the following result:
 
@@ -296,7 +299,7 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 ### 5.1 Set up all views for the application
 
-Using the setUpAllViews method allows for modularity, and assignment of all the UI object references. The UI objects are the same as the views that were drug onto the main.xml file (e.g., TextView, EditText, and ToggleButton).
+Using the setUpAllViews method allows for the assignment of all the UI object references in one place. The UI objects can be mapped to the views that were drug onto the main.xml file (e.g., TextView, EditText, ToggleButton and more).
 	
 	package android.client;
 	
@@ -344,7 +347,7 @@ Using the setUpAllViews method allows for modularity, and assignment of all the 
 
 ### 5.2 Add Button listener to application (through Java code)
 
-The highlighted portions below allow button interaction.
+The "implements OnClickListener", "connect.setOnClickListener" and "public void onClick" portions below allow for button interaction.
 
 	
 	package android.client;
@@ -400,15 +403,15 @@ The highlighted portions below allow button interaction.
 
 
 ### 5.3 Restart the Android Application
-The most relevant prerequisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+The most relevant pre-requisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
-Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. With the new changes you can now input an IP Address. The Android Application will now allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up). You should get the result in following image:
+Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. With the new changes you can now input anythting you like into the ipBox EditText. The Android Application will now allow you to click on the Connect Button and show the contents of the ipBox as a Toast (Pop-Up). You should get the result in following image:
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
 ### 5.4 Add Button listener to application (through xml code)
 
-Here is where you can do the same as Section 5.2, but with one line of code in the main.xml file.
+Here is where you can do the same as Section 5.2, but with one added line of code in the main.xml file and no reference to an OnClickListener in Java code.
 	
 	package android.client;
 	
@@ -459,7 +462,7 @@ Here is where you can do the same as Section 5.2, but with one line of code in t
 	    }
 	}
 
-In the case of the onClick method in NetworkClient, using the main.xml file to reference it you minimize the code from three lines in NetworkClient to one line in main.xml.
+In the case of the onClick method in NetworkClient, using the main.xml file to reference it you minimize the code from three added lines in NetworkClient to one added line in main.xml.
 
 Here is main.xml file with the addition of the onClick property on the "connect" ToggleButton:
 	
@@ -525,17 +528,17 @@ Here is main.xml file with the addition of the onClick property on the "connect"
 	</LinearLayout>
 
 ### 5.5 Restart the Android Application
-The most relevant prerequisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+The most relevant pre-requisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
 Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the result in the following image:
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-With the new changes you can you can now input an IP Address. The Android Application will now allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up). 
+Again, the Android Application will allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up).
+
 ### 5.6 Completing the view states management for the application
 
-Adding the following two methods enhances your application, resulting in a more organized interaction of the views (or allow more control of app UI states).
-
+Adding the following two methods enhances your application, resulting in more control of app UI states (and cleaner code for beginner Android Developers to use).
 
      /** References all views that have text changes (e.g, text.setText("some text")).
      * @param view the id for the view to be changed
@@ -570,7 +573,7 @@ Adding the following two methods enhances your application, resulting in a more 
      }
      
 
-Upon completion of the UI design, set the msgBox EditText and send Button enabled properties to false. This eliminates the possibility of errors when not connected.
+Upon completion of the UI design, you need to set the msgBox EditText and send Button enabled properties to false. This allows the sending of a message when connected, but excludes errors of when not connected.
 
 ![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectBuildTarget.png)
 
@@ -594,7 +597,7 @@ The WifiManager object retrieves the IP Address for the current Wifi connection.
 	
 ### 6.2 Set up I/O Streams
 
-The Input and Output streams area needed to send the data to the Server.
+The Input and Output set up method needed to send data to the Server.
 
     private void setUpIOStreams() throws IOException
     {
@@ -613,7 +616,7 @@ The Input and Output streams area needed to send the data to the Server.
     
 ### 6.3 Enable the socket connection
 
-This serves as an on switch to the server connection. Methods setText and setValues used here create the connect state.
+This serves as an on switch to the server connection. The methods setText and setValues are used here to set up the application's connected state.
 
 	private void enableConnection()
 	{
@@ -640,7 +643,7 @@ This serves as an on switch to the server connection. Methods setText and setVal
 	
 ### 6.4 Disable the socket connection
 
-This serves as an off switch to the server connection.
+This serves as an off switch to the server connection. The methods setText and setValues are used here to set up the application's disconnected state.
 	
 	private void disableConnection()
 	{
@@ -669,7 +672,7 @@ This serves as an off switch to the server connection.
 
 ### 6.5 Send the data over the Socket connection
 
-The DataOutputStream object (outToServer) sends messages. The BufferedReader object (inFromServer) reads in a line from the server connection.
+The DataOutputStream object (outToServer) sends messages. The BufferedReader object (inFromServer) reads in a line from the server connection. The methods setText and setValues are used here to set up the application's sending state, which resets to the disconnected state if the app is not able to send.
 	
 	private void sendDataOverConnection()
 	{
@@ -706,7 +709,7 @@ The following two lines need to be added to the Android Manifest (as children to
 
 ### 7.2 Follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
-Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features. The Server is also written in java source, but runs on a regular Virtual Machine (JVM). This implementation has the following functionalities:  
+Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features. The Server is also written in Java source, but runs on a regular Virtual Machine (JVM) instead of Android's Dalvik Virtual Machine. This implementation has the following functionalities:  
 
 * Initializes the ServerSocket on port 8888, and retrieves the Server's IP Address.
 * Calls the accept() method and waits for the client to connect to the socket.
