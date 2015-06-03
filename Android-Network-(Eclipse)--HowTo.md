@@ -696,7 +696,7 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 	}
 
 ### 6.6 Android Application Network Permissions
-The following two lines need to be added to the Android Manifest (as children to the manifest tag) in order to acquire Wifi config states and any network (over Wifi or otherwise).
+The following two lines need to be added to the Android Manifest (as children to the manifest tag) in order to acquire Wifi config states and any network (Wifi or otherwise).
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
