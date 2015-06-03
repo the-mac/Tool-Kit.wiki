@@ -93,7 +93,7 @@ Select "String" from the Resource options.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_6.png)
 
-Then enter "connect_prompt" as the name and "Start the client by pressing the connect button" as the value.
+Then enter "connect_prompt" as the name and "Start the client by pressing the connect button" as the value (for your new string).
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_7.png)
 
