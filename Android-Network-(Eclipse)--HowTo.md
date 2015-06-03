@@ -700,7 +700,9 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 
 ### 6.6 Set Up onClick State Management
 
-The following method allows the user to manage the UI/Connection states for the NetworkClient. When the user clicks the connect button it toggles between the enableConnection and disableConnection methods, and when the user is able to send a message it calls to the sendDataOverConnection method.
+The following method allows the user to manage the UI/Connection states for the NetworkClient.
+
+When the user clicks the connect button it toggles between the enableConnection and disableConnection methods, and when the user is able to send a message it calls to the sendDataOverConnection method.
 	
 
     public void onClick(View v)
