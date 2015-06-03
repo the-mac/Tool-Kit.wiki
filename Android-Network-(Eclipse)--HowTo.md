@@ -530,31 +530,91 @@ The Input and Output streams area needed to send the data to the Server.
                 client.getInputStream()));
     }
     
+### 6.3 Enable the socket connection
 
-### 3.1 Create the Emulator
+This serves as an on switch to the server connection. Methods setText and setValues used here create the initial state of the application.
 
-Click the icon on the Menu bar that resembles a phone (with an Android inside of it).
+	private void enableConnection()
+	{
+	    try {
+	        setUpIOStreams();
+	        String ip = client.getInetAddress().toString();
+	       
+	        setText(R.id.text,"Device's IP Address: " + ipAddress);
+	        setText(appendText,"Server's IP Address: " + ip.substring(1));
+	        setText(msgBoxHint, "Say something...");
+	        setText(appendText, "Enter your message then press the send button");
+	       
+	        setValues(R.id.connect,true);
+	        setValues(R.id.send,true);
+	        setValues(R.id.ipBox,false);
+	        setValues(R.id.msgBox,true);
+	    } catch (IOException e) {
+	
+	        setValues(R.id.connect,false);
+	        Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
+	    }
+	   
+	}
+	
+### 6.4 Disable the socket connection
 
-![Create the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.45.51%20PM.png)
+This serves as an off switch to the server connection.
+	
+	private void disableConnection()
+	{
+	    if(client != null)
+	    {
+	        try {
+	            client.close();
+	        } catch (IOException e) {
+	            Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
+	        }
+	       
+	        setText(R.id.text,"Press the connect button to start the client");
+	        setText(R.id.msgBox,"");
+	        setText(msgBoxHint,"");
+	       
+	        setValues(R.id.connect,false);
+	        setValues(R.id.ipBox,true);
+	        setValues(R.id.msgBox,false);
+	        setValues(R.id.send,false);
+	    }   
+	    else
+	    {
+	        setValues(R.id.connect,false);
+	    }
+	}
 
-The AVD Manager will open and you can then select "Create" on the top right of dialog.
+### 6.5 Send the data over the Socket connection
 
-![Create](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.46.18%20PM.png)
+The DataOutputStream object (outToServer) sends messages. The BufferedReader object (inFromServer) reads in a line from the server connection.
+	
+	private void sendDataOverConnection()
+	{
+	    String sentence = msgBox.getText().toString() + "\n";
+	    setText(R.id.msgBox, "");
+	    try {
+	        if(client.isClosed()) setUpIOStreams();
+	       
+	        outToServer.writeBytes(sentence);
+	        String modifiedSentence = inFromServer.readLine();
+	
+	        sentence = ("OUT TO SERVER: " + sentence);
+	        sentence += "\n" +("IN FROM SERVER: " + modifiedSentence);
+	        client.close();
+	
+	    } catch (IOException e) {
+	        Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
+	
+	        setValues(R.id.ipBox,true);
+	        setValues(R.id.connect,false);
+	        setValues(R.id.send,false);
+	        setValues(R.id.msgBox,false);
+	    }
+	    setText(appendText, sentence);
+	}
 
-Note: If you do not have "Android 2.3.3 (API 10)" or higher, "SDK Platform" you will need it for the emulator to run the sample.
-
-
-
-You will now see the "Create new Android Virtual Device (AVD)".
-
-![Create new Android Virtual Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.44.52%20PM.png)
-
-
-You will then fill in details for the AVD, please take note of the defaults used in example.
-
-![Android Virtual Device Details](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.04%20PM.png)
-
-Once the details are fill into the device, you can then start the emulator.
 
 ### 3.2 Starting the Emulator
 
