@@ -8,11 +8,11 @@ Prerequisites for this guide are HowTo:
 In this guide, you will be covering the following topics:
 * [Set Up Android Project](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
 * [Run the template project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#2-import-api-demos-sample-project-from-android-sdk)
-* [Set up the Front End (User Interface for Button Clicks and Text Input)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator)
-* [Run the Front End project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#2-import-api-demos-sample-project-from-android-sdk)
-* [Set up the Back End (Network Calls and Application State)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator)
-* [Run the project's Front/Back End on an actual Android device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
-* [Set up the Client application for connecting to a Java Server](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
+* [Set up the Front End (UI Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#3-set-up-the-front-end-ui-configuration)
+* [Run the Front End project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#4-run-the-front-end-project-on-an-emulator)
+* [Complete Front End (Control View States)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#5-complete-front-end-control-view-states)
+* [Complete Back End (Network Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#6-complete-back-end-network-configuration)
+* [Run Client application with Wifi Server](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#7-run-client-application-with-wifi-server)
 
 The guide concludes with an Android Client that connects to the Java Server's TCP connection (ServerSocket).
 
@@ -402,13 +402,13 @@ The highlighted portions below allow button interaction.
 ### 5.3 Restart the Android Application
 The most relevant prerequisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
-Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. With the new changes you can you can now input an IP Address. The Android Application will now allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up). You should get the result in following image:
+Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. With the new changes you can now input an IP Address. The Android Application will now allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up). You should get the result in following image:
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
 ### 5.4 Add Button listener to application (through xml code)
 
-Here is where you can do the same as Section 3.2, but with one line of code in the main.xml file.
+Here is where you can do the same as Section 5.2, but with one line of code in the main.xml file.
 	
 	package android.client;
 	
@@ -527,13 +527,14 @@ Here is main.xml file with the addition of the onClick property on the "connect"
 ### 5.5 Restart the Android Application
 The most relevant prerequisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
-Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. With the new changes you can you can now input an IP Address. The Android Application will now allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up). You should get the result in following image:
+Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the result in the following image:
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
+With the new changes you can you can now input an IP Address. The Android Application will now allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up). 
 ### 5.6 Completing the view states management for the application
 
-Adding the following two methods enhances your application, resulting in organized interaction of the views.
+Adding the following two methods enhances your application, resulting in a more organized interaction of the views (or allow more control of app UI states).
 
 
      /** References all views that have text changes (e.g, text.setText("some text")).
@@ -569,7 +570,7 @@ Adding the following two methods enhances your application, resulting in organiz
      }
      
 
-Upon completion of the UI design, set the msgBox EditText and send Button enabled properties to false. This eliminates the possibilities of errors when not connected.
+Upon completion of the UI design, set the msgBox EditText and send Button enabled properties to false. This eliminates the possibility of errors when not connected.
 
 ![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectBuildTarget.png)
 
@@ -612,7 +613,7 @@ The Input and Output streams area needed to send the data to the Server.
     
 ### 6.3 Enable the socket connection
 
-This serves as an on switch to the server connection. Methods setText and setValues used here create the initial state of the application.
+This serves as an on switch to the server connection. Methods setText and setValues used here create the connect state.
 
 	private void enableConnection()
 	{
