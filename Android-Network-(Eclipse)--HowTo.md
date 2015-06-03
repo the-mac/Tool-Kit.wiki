@@ -629,7 +629,8 @@ The Server is also written in java source, but runs on a regular Virtual Machine
 
 To set up and start the Server follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
-Note: With this guide you can learn the basics of how to run Android Eclipse projects and some other nifty features.
+Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features.
+
 ### 7.2 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 Note: With this guide you can learn the basics of how to run Android Eclipse projects and some other nifty features.
 
