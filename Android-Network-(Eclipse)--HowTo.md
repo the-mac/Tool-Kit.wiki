@@ -647,3 +647,7 @@ Now Right Click project for "Context Menu" -> "Run As" -> "Android Application"
 The Client Application running on the device will look as follows:
 
 ![Running on Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screenshot_2015-05-28-23-22-03.png)
+
+Note: The IP Address that shows after starting the client is the client's IP Address. If both the Client and Server are on the same Wifi Network the IP Address prefix (i.e, 192.168.5.* OR 10.0.0.*) will be the same.
+
+To complete the Client/Server guide follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
