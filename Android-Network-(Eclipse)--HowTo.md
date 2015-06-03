@@ -452,12 +452,19 @@ Here is main.xml file with the addition of the onClick property on the "connect"
 	
 	</LinearLayout>
 
-### 5.5 Completing the view management for the application
+### 5.5 Restart the Android Application
+The most relevant prerequisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+
+Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. With the new changes you can you can now input an IP Address. The Android Application will now allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up). You should get the result in following image:
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+
+### 5.6 Completing the view management for the application
 
 Adding the following two methods enhances your application, resulting in organized interaction of the views.
 
 
-	/** References all views that have text changes (e.g, text.setText("some text")).
+     /** References all views that have text changes (e.g, text.setText("some text")).
      * @param view the id for the view to be changed
      * @param content the data to be sent to the view
      **/
