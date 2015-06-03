@@ -78,17 +78,17 @@ Right-click on the text object “Hello World, NetworkClient!” in the Graphica
 
 Note: String attributes can translate the application, by changing the region of the phone.
 
-Table 1. String Attributes
-
-Name	Value
-send_prompt	Enter your message then press the send button
-ip_address	IP Address
-message_prompt	Say something...
-device_ip	Device\'s IP Address:
-server_ip	Server\'s IP Address:
-connnected	Connected
-disconnnected	Disconnected
-send	Send
+#### Table 1. String Attributes
+Name  | Value
+------------- | -------------
+send_prompt	 | Enter your message then press the send button
+ip_address	 | IP Address
+message_prompt	 | Say something...
+device_ip	 | Device\'s IP Address:
+server_ip	 | Server\'s IP Address:
+connnected	 | Connected
+disconnnected	 | Disconnected
+send	 | Send
 
 Switch to the XML representation and validate the values.
 
