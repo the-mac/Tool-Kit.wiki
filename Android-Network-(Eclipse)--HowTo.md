@@ -709,7 +709,7 @@ Note: With this guide you can learn the basics of how to run Java TCP Server pro
 
 * Initializes the ServerSocket on port 8888, and retrieves the Server's IP Address.
 * Calls the accept() method and waits for the client to connect to the socket.
-* Retrieves the socket's input and output streams and opens a reader and writer on them.
+* Retrieves the socket's input/output streams and opens a reader/writer on them.
 * Communicates using the I/O Streams via client by reading/writing from/to socket.
 
 ### 7.2 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
