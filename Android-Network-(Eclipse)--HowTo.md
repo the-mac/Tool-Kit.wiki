@@ -85,7 +85,7 @@ Once you have a working emulator, you can start the Android Application. First s
 ### 3.1 Open XML Values File
 Android allows you to create attributes for all types of resources such as strings, colors and more. These attributes can be used throughout your UI definitions via XML or in Java source code.
 
-Select the file "res/values/strings.xml" and once you have opened strings.xml you can press "Add" under the Design tab.
+Select the file "res/values/strings.xml" and once you have opened strings.xml you can press "Add" (which is on the Design tab that opens by default).
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_3.png)
 
