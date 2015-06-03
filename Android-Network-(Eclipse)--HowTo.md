@@ -389,8 +389,7 @@ Here is where you can do the same as Section 3.2, but with one line of code in t
 
 In the case of the onClick method in AClientActivity, using the main.xml file to reference it you minimize the code from three lines in AClientActivity to one line in main.xml.
 
-Here is main.xml file with the addition of the onClick property:
-
+Here is main.xml file with the addition of the onClick property on the "connect" ToggleButton:
 	
 	<?xml version="1.0" encoding="utf-8"?>
 	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
