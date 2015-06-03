@@ -615,77 +615,33 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 	    setText(appendText, sentence);
 	}
 
+## 7 Run Client application with Wifi Server
 
-### 3.2 Starting the Emulator
+### 7.1 Connect the Client application to Java Server
 
-After selecting the emulator that you created, click the Start button on the right hand side of the AVD Manager.  
+The Server is also written in java source, but runs on a regular Virtual Machine (JVM). This implementation has the following functionalities:  
 
-![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.26%20PM.png)
-
-There will be another dialog titled "Launch Options" that will show, but you can simply press "Launch" to start the emulator.
-
-![Launch the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.52%20PM.png)
-
-The Emulator will launch and load (for the next minute roughly).
-
-![Loading Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.48.22%20PM.png)
-
- 
-
-### 3.3 Run API Demos sample on Emulator
-
-The emulator is now ready for the API Demos App, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
-
-![Run API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.49.13%20PM.png)
-
-Now Right Click project for "Context Menu" -> "Run As" -> "Android Application"
-
-The API Demos Application running on the emulator will look as follows:
-
-![Running on Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.50.01%20PM.png)
+* Initializes the ServerSocket on port 8888, and retrieves the Server's IP Address.
+* Calls the accept() method and waits for the client to connect to the socket (shown in yellow).
+* Retrieves the socket's input and output streams and opens a reader and writer on them.
+* Communicates with the client by reading from and writing to the socket (using the I/O Streams).
 
 
+## 8 Run Client implementation on Actual Device
 
-## 4 Run sample implementation on Actual Device
+### 8.1 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
+Note: With this guide you can learn the basics of how to run Android Eclipse projects and some other nifty features.
 
+The most relevant section is [#4.2 Run API Demos sample on Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#42-run-api-demos-sample-on-device), and the remaining sections help to familiarize with android and eclipse.
 
-### 4.1 Enabling On-device Developer Options
+### 8.2 Run Client application on Device
 
-To access Developer settings, open the Developer options in the system Settings. On Android 4.2 and higher, the Developer options screen is hidden by default. 
+The Client App is ready for a device, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
 
-To enable it, you can go to System Settings (where you can set date and time settings).
-
-* Scroll to the bottom and click on "About phone".
-
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
-
-About Phone
-
-* In the list displayed, find the heading called "Build number". It is usually at the bottom of the list.
-
-![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/build-number.jpg)
-
-Build Number
-
-* Tap on the "Build number" seven times (sounds funny, I know).
-
-![Developer options](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/developer-options.jpg)
-
-Developer options is now turned on. You will find it in the Settings (the previous menu) usually right above "About phone".
-
-After returning to the previous screen to find Developer options at the bottom, enter "Developer Options" and Enable debugging over USB.
-
-Note: Check out [Using Hardware Devices](http://developer.android.com/tools/device.html#developer-device-options) for more detail on this configuration process (or for troubleshooting).
-
-
-### 4.2 Run API Demos sample on Device
-
-The device is now ready for the API Demos App, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
-
-![Run API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.49.13%20PM.png)
+![Run Client App](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.49.13%20PM.png)
 
 Now Right Click project for "Context Menu" -> "Run As" -> "Android Application"
 
-The API Demos Application running on the device will look as follows:
+The Client Application running on the device will look as follows:
 
 ![Running on Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screenshot_2015-05-28-23-22-03.png)
