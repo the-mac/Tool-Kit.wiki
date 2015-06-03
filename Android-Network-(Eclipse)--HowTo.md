@@ -330,9 +330,7 @@ Using the setUpAllViews method allows for the assignment of all the UI object re
 	        ipBox =  (EditText) findViewById(R.id.ipBox);
 	       
 	        connect = (ToggleButton) findViewById(R.id.connect);
-	        send = (Button) findViewById(R.id.send);
-	       
-	        connect.setOnClickListener(this);
+	        send = (Button) findViewById(R.id.send);	       
 	    }
 	   
 	    /** Called when the activity is first created. */
