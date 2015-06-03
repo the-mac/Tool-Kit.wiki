@@ -263,7 +263,51 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 ### 5.1 Set up all views for the application
 
-The steps from the video can be followed in section 2.1+
+Using the setUpAllViews method allows for modularity, and assignment of all the UI object references. The UI objects are the same as the views that were drug onto the main.xml file (e.g., TextView, EditText, and ToggleButton).
+	
+	package android.client;
+	
+	import android.app.Activity;
+	import android.os.Bundle;
+	import android.view.View;
+	import android.widget.Button;
+	import android.widget.EditText;
+	import android.widget.TextView;
+	import android.widget.Toast;
+	import android.widget.ToggleButton;
+	
+	public class NetworkClient extends Activity{
+	   
+	    // Used to reference UI elements of main.xml
+	    private TextView text;
+	    private EditText msgBox;
+	    private EditText ipBox;
+	    private ToggleButton connect;
+	    private Button send;
+	   
+	    /** Create all UI Elements and reference them locally.*/
+	    private void setUpAllViews(int layout)
+	    {
+	        // layout serves as the reference id for main.xml
+	        setContentView(layout);
+	       
+	        text = (TextView) findViewById(R.id.text);
+	        msgBox = (EditText) findViewById(R.id.msgBox);
+	        ipBox =  (EditText) findViewById(R.id.ipBox);
+	       
+	        connect = (ToggleButton) findViewById(R.id.connect);
+	        send = (Button) findViewById(R.id.send);
+	       
+	        connect.setOnClickListener(this);
+	    }
+	   
+	    /** Called when the activity is first created. */
+	    @Override
+	    public void onCreate(Bundle savedInstanceState) {
+	        super.onCreate(savedInstanceState);
+	        setUpAllViews(R.layout.main);
+	    }
+	}
 
 ### 5.2 Add Button listener to application (through Java code)
 
