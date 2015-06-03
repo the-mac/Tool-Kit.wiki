@@ -37,6 +37,36 @@ Press "Finish", and this then creates the following directory structure.
 
 Note: While "res" contains structured values which are known to the Android platform the directory "assets" can be used to store any kind of data. In Java you can access this data via the AssetsManager and the method getAssets().
 
+The source code that is generated after selecting "Create Blank Activity" option looks as follows:
+	
+	package android.client;
+	
+	import android.app.Activity;
+	import android.os.Bundle;
+	import android.view.View;
+	import android.widget.Button;
+	import android.widget.EditText;
+	import android.widget.TextView;
+	import android.widget.Toast;
+	import android.widget.ToggleButton;
+	
+	public class NetworkClient extends Activity{
+	   
+	    // Used to reference UI elements of main.xml
+	    private TextView text;
+	    private EditText msgBox;
+	    private EditText ipBox;
+	    private ToggleButton connect;
+	    private Button send;
+	   
+	    /** Called when the activity is first created. */
+	    @Override
+	    public void onCreate(Bundle savedInstanceState) {
+	        super.onCreate(savedInstanceState);
+	        setContentView(R.layout.main);
+	    }
+	}
+
 ## 2 Run the template project on an emulator
 ### 2.1 Follow HowTo [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
 Note: With this guide you can learn the basics of how to work with Android Eclipse projects and some of its nifty features. 
