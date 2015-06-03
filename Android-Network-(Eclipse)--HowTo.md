@@ -573,7 +573,7 @@ Upon completion of the UI design, set the msgBox EditText and send Button enable
 
 ![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectBuildTarget.png)
 
-## 6 Complete Back End (Network Calls)
+## 6 Complete Back End (Network Configuration)
 The following methods are to be added to the NetworkClient.java file.
 
 ### 6.1 Client Connection Management
