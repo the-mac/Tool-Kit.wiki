@@ -622,7 +622,7 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features. The Server is also written in java source, but runs on a regular Virtual Machine (JVM). This implementation has the following functionalities:  
 
 * Initializes the ServerSocket on port 8888, and retrieves the Server's IP Address.
-* Calls the accept() method and waits for the client to connect to the socket (shown in yellow).
+* Calls the accept() method and waits for the client to connect to the socket.
 * Retrieves the socket's input and output streams and opens a reader and writer on them.
 * Communicates with the client by reading from and writing to the socket (using the I/O Streams).
 
