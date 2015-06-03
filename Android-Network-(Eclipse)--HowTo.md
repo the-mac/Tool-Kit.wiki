@@ -27,7 +27,7 @@ Click Next to move on to the Application Info dialog, and make needed changes.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.10.10%20PM.png)
 
-The Android Eclipse Client icon can be selected from the Clipart section:
+The Android Eclipse Client launcher icon can be selected from the Clipart section:
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.10.29%20PM.png)
 
@@ -37,10 +37,8 @@ Press "Finish", and this then creates the following directory structure.
 
 ### 1.2 Set Up NetworkClient Activity
 
-Create class by the name "NetworkClient" by pasting the contents below onto the src folder:
+Create class by the name "NetworkClient" by pasting the contents below onto the empty src folder:
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
-	
 	package android.client;
 	
 	import android.app.Activity;
