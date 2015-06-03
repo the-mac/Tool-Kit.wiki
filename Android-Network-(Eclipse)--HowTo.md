@@ -270,7 +270,7 @@ The image below links to a video that provides an example of how to import an An
 
 The steps from the video can be followed in section 2.1+
 
-### 5.2 Add Button listener to application (through source code)
+### 5.2 Add Button listener to application (through Java code)
 
 The highlighted portions below allow button interaction.
 
