@@ -107,8 +107,8 @@ ip_address	 | IP Address
 message_prompt	 | Say something...
 device_ip	 | Device\'s IP Address:
 server_ip	 | Server\'s IP Address:
-connnected	 | Connected
-disconnnected	 | Disconnected
+connnect	 | Connect
+disconnnect	 | Disconnect
 send	 | Send
 
 Note: String attributes can be translated and placed in the application, and by simply changing the region of the phone the language changes to to your prepared translations.
@@ -126,8 +126,8 @@ Switch to the XML representation and validate the values.
 	    <string name="message_prompt">Say something...</string>
 	    <string name="device_ip">Device\'s IP Address: </string>
 	    <string name="server_ip">Server\'s IP Address: </string>
-	    <string name="connected">Connect</string>
-	    <string name="disconnected">Disconnect</string>
+	    <string name="connect">Connect</string>
+	    <string name="disconnect">Disconnect</string>
 	    <string name="send">Send</string>
 	
 	</resources>
