@@ -97,8 +97,6 @@ Then enter "connect_prompt" as the name and "Start the client by pressing the co
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_7.png)
 
-In main.xml, right-click on the text object “Hello World, NetworkClient!” in the Graphical Layout. Select Edit on the context menu to change the text to the connect_prompt string resource.
-
 Now you can add the following "String" attributes to your string resources.
 
 #### Table 1. String Attributes
@@ -137,7 +135,7 @@ Switch to the XML representation and validate the values.
 ### 3.2 Open XML Layout File
 The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
 
-Add the first view (a TextView) to your LinearLayout from the TextFields section of the Palette. It will look as follows if you decide to add the "Hello World, AClientActivity" reference to the android:text property of the TextView.
+Add the first view (a TextView) to your LinearLayout from the TextFields section of the Palette. It will look as follows after adding the "Hello World, NetworkClient" reference to the android:text property of the TextView. In the Graphical Layout for main.xml, right-click on the TextView object then select Edit on the context menu to change the text to the connect_prompt string resource.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_5.png)
 
