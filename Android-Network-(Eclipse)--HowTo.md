@@ -697,6 +697,28 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 	    setText(appendText, sentence);
 	}
 
+
+### 6.6 Set Up onClick State Management
+
+The following method is used to manage the UI/Connection states for the NetworkClient. The user controls all the states of the application.   
+	
+
+    public void onClick(View v)
+    {
+        switch(v.getId())
+        {
+            case R.id.connect:
+                if(connect.isChecked())
+                    enableConnection();
+                else
+                    disableConnection();
+                break;
+            case R.id.send:
+                sendDataOverConnection();
+                break;
+        }
+    }
+
 ## 7 Run Client application with Wifi Server
 
 ### 7.1 Android Application Network Permissions
