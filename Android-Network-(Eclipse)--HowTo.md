@@ -259,7 +259,7 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-## 5 Complete Front End (Application State Set Up)
+## 5 Complete Front End (Application View States)
 
 ### 5.1 Set up all views for the application
 
