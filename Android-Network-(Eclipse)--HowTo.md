@@ -259,7 +259,7 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-## 5 Complete Front/Back End (Application State and Network Calls)
+## 5 Complete Front End (Application State Set Up)
 
 ### 5.1 Set up all views for the application
 
@@ -452,51 +452,84 @@ Here is main.xml file with the addition of the onClick property on the "connect"
 	
 	</LinearLayout>
 
-### 2.3 Select API Demos Sample from Version 2.3
+### 5.5 Completing the view management for the application
 
-Create New Android Sample Project, under the other category
+Adding the following two methods enhances your application, resulting in organized interaction of the views.
 
-![New Android Sample Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.30.42%20PM.png)
 
-In the Wizard options select "Android Sample Project"
+	/** References all views that have text changes (e.g, text.setText("some text")).
+     * @param view the id for the view to be changed
+     * @param content the data to be sent to the view
+     **/
+     private void setText(int view, String content)
+     {
+         switch(view)
+        {
+            case R.id.ipBox: ipBox.setText(content); break;
+            case R.id.msgBox: msgBox.setText(content); break;
+            case R.id.text: text.setText(content+"\n\n"); break;
+            case appendText: text.append(content+"\n\n"); break;
+            case msgBoxHint: msgBox.setHint(content); break;
+        }
+     }
+    
+     /**
+     * References all views that have boolean changes (e.g, ipBox.setEnabled(true)).
+     * @param view the id for the view to be changed
+     * @param value the boolean value to be sent to the view
+     **/
+     private void setValues(int view, boolean value)
+     {
+        switch(view)
+        {
+            case R.id.ipBox: ipBox.setEnabled(value); break;
+            case R.id.msgBox: msgBox.setEnabled(value); break;
+            case R.id.send: send.setEnabled(value); break;
+            case R.id.connect: connect.setChecked(value); break;
+        }
+     }
+     
 
-![Wizard options](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectAndroidSampleProject.png)
-
-Select the SDK Version 2.3 for its samples
+Upon completion of the UI design, set the msgBox EditText and send Button enabled properties to false. This eliminates the possibilities of errors when not connected.
 
 ![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectBuildTarget.png)
 
-Select API Demos from the list of 2.3 samples
+## 6 Complete Back End (Network Calls)
 
-![Select API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectSample.png)
+### 6.1 Client Connection Management
 
-
-
-### 2.4 Fix Bug in Android SDK Sample
-
-Finally, there is a small bug in the Android XML file progressbar_2.xml that needs to be fixed.
-
-![Bug From Android SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.20%20PM.png)
-
-To fix this bug you can simply replace all instances of "+android:" with "+" within progressbar_2.xml.
-
-![Bug Fix For API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.36%20PM.png)
+The WifiManager object retrieves the IP Address for the current Wifi connection.
 
 
+	private String getLocalIpAddress() {
 
-## 3 Run sample implementation on Emulator
+        WifiManager wifi = (WifiManager) getSystemService(Context.WIFI_SERVICE);
 
+        // Get WiFi status
+        WifiInfo info = wifi.getConnectionInfo();
 
+        return Formatter.formatIpAddress(info.getIpAddress());
+    }
+	
+### 6.2 Set up I/O Streams
 
-### 3.0 Run API Demos Sample from Android 2.3 SDK on Emulator
+The Input and Output streams area needed to send the data to the Server.
 
-The image below links to a video that provides an example of how to run an Android SDK sample. (CTRL + Click to open video in a new window or tab).
+    private void setUpIOStreams() throws IOException
+    {
+        InetAddress addr = InetAddress.getByName(
+            ipBox.getText().toString());
+   
+        client = new Socket(addr, 8888);
 
-[![Run API Demos](http://share.gifyoutube.com/v9Dgaa.gif)](http://www.youtube.com/embed/7YkEVkkWJ_w?feature=player_embedded)
-
-The steps from the video can be followed in section 3.1+
-
-
+        outToServer = new DataOutputStream(
+            client.getOutputStream());
+       
+        inFromServer = new BufferedReader(
+            new InputStreamReader(
+                client.getInputStream()));
+    }
+    
 
 ### 3.1 Create the Emulator
 
