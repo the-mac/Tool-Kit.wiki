@@ -389,8 +389,6 @@ Here is where you can do the same as Section 3.2, but with one line of code in t
 
 In the case of the onClick method in AClientActivity, using the main.xml file to reference it you minimize the code from three lines in AClientActivity to one line in main.xml.
 
-![Select Samples](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.09.20%20AM.png)
-
 Here is main.xml file with the addition of the onClick property:
 
 	
