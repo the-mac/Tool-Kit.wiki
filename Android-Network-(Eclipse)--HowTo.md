@@ -19,21 +19,21 @@ The guide concludes with an Android Client that connects to a Java Server's TCP 
 ## 1 Set Up Android Project
 
 ### 1.1 Create an Android Project
-Select File → New → Other → Android → Android Project and create the Android project, by entering the name "AndroidEclipseClient" in the box labeled Project Name:
+Select File → New → Other → Android → Android Project and create the Android project, by entering the name "AndroidEclipseClient" in the box labeled Project Name and select SDK Version 2.3.3.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
-
-Then select SDK Version 2.3.3.
-
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-03%20at%204.31.27%20AM.png)
 
 Click Next to move on to the Application Info dialog, and make needed changes.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.10.10%20PM.png)
+
+The Android Eclipse Client icon can be selected from the Clipart section:
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.10.29%20PM.png)
 
 Press "Finish", and this then creates the following directory structure.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.12.06%20PM.png)
 
 ### 1.2 Set Up NetworkClient Activity
 
