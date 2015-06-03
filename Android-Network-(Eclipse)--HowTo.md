@@ -36,9 +36,9 @@ Click Next to move on to the Application Info dialog, and make needed changes.
 
 Create class by the name "NetworkClient" with the following configuration details:
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+Create class by the name "NetworkClient" by pasting the contents below onto the src folder:
 
-Paste the contents below onto the src folder:
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 	
 	package android.client;
 	
