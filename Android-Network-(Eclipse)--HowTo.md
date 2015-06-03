@@ -41,7 +41,7 @@ Press "Finish", and this then creates the following directory structure.
 
 Create class by the name "NetworkClient" by pasting the contents below onto the empty src folder:
 
-	package android.client;
+	package us.the.mac.networking;
 	
 	import android.app.Activity;
 	import android.os.Bundle;
@@ -299,7 +299,7 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 Using the setUpAllViews method allows for the assignment of all the UI object references in one place. The UI objects can be mapped to the views that were drug onto the main.xml file (e.g., TextView, EditText, ToggleButton and more).
 	
-	package android.client;
+	package us.the.mac.networking;
 	
 	import android.app.Activity;
 	import android.os.Bundle;
@@ -348,7 +348,7 @@ Using the setUpAllViews method allows for the assignment of all the UI object re
 The "implements OnClickListener", "connect.setOnClickListener" and "public void onClick" portions below allow for button interaction.
 
 	
-	package android.client;
+	package us.the.mac.networking;
 	
 	import android.app.Activity;
 	import android.os.Bundle;
@@ -411,7 +411,7 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 Here is where you can do the same as Section 5.2, but with one added line of code in the main.xml file and no reference to an OnClickListener in Java code.
 	
-	package android.client;
+	package us.the.mac.networking;
 	
 	import android.app.Activity;
 	import android.os.Bundle;
