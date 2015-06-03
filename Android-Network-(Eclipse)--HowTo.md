@@ -82,19 +82,7 @@ Once you have a working emulator, you can start the Android Application. First s
 
 ## 3 Set up the Front End (UI Configuration)
 
-### 3.1 Open XML Layout File
-The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
-
-Add the first view (a TextView) to your LinearLayout from the TextFields section of the Palette. It will look as follows if you decide to add the "Hello World, AClientActivity" reference to the android:text property of the TextView.
-
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_5.png)
-
-Now select the Palette “Layouts” section and drag 2 “Linear Layout (Horizontal)” objects onto the existing Linear Layout (above the TextView). Verify there are two LinearLayout views are there by selecting the main.xml tab at the bottom. The file will look as follows:
-
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_2.png)
-
-
-### 3.2 Open XML Values File
+### 3.1 Open XML Values File
 Android allows you to create attributes for all types of resources such as strings, colors and more. These attributes can be used throughout your UI definitions via XML or in Java source code.
 
 Select the file "res/values/strings.xml" and once you have opened strings.xml you can press "Add" under the Design tab.
@@ -146,6 +134,17 @@ Switch to the XML representation and validate the values.
 	
 	</resources>
 	
+### 3.2 Open XML Layout File
+The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
+
+Add the first view (a TextView) to your LinearLayout from the TextFields section of the Palette. It will look as follows if you decide to add the "Hello World, AClientActivity" reference to the android:text property of the TextView.
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_5.png)
+
+Now select the Palette “Layouts” section and drag 2 “Linear Layout (Horizontal)” objects onto the existing Linear Layout (above the TextView). Verify there are two LinearLayout views are there by selecting the main.xml tab at the bottom. The file will look as follows:
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_2.png)
+
 ### 3.3 Add UI Elements
 Select "res/layout/main.xml" and open the Android editor via a double-click. This editor allows you to create the UI via drag and drop or via the XML source code. You can switch between both representations via the tabs at the bottom of the editor. For changing the position and grouping elements you can use the outline view as well.
 
