@@ -37,7 +37,7 @@ Press "Finish", and this then creates the following directory structure.
 
 Note: While "res" contains structured values which are known to the Android platform the directory "assets" can be used to store any kind of data. In Java you can access this data via the AssetsManager and the method getAssets().
 
-The source code that is generated after selecting "Create Blank Activity" option looks as follows:
+The source code that is generated after selecting the "Create Blank Activity" option looks as follows:
 	
 	package android.client;
 	
