@@ -319,7 +319,7 @@ Using the setUpAllViews method allows for the assignment of all the UI object re
 	    private ToggleButton connect;
 	    private Button send;
 	   
-	    /** Create all UI Elements and reference them locally.*/
+	    /** Creates all UI Elements and reference them locally.*/
 	    private void setUpAllViews(int layout)
 	    {
 	        // layout serves as the reference id for main.xml
@@ -367,7 +367,7 @@ The "implements OnClickListener", "connect.setOnClickListener" and "public void 
 	    private ToggleButton connect;
 	    private Button send;
 	   
-	    /** Create all UI Elements and reference them locally.*/
+	    /** Creates all UI Elements and reference them locally.*/
 	    private void setUpAllViews(int layout)
 	    {
 	        // layout serves as the reference id for main.xml
@@ -429,7 +429,7 @@ Here is where you can do the same as Section 5.2, but with one added line of cod
 	    private ToggleButton connect;
 	    private Button send;
 	   
-	    /** Create all UI Elements and reference them locally.*/
+	    /** Creates all UI Elements and reference them locally.*/
 	    private void setUpAllViews(int layout)
 	    {
 	        // layout serves as the reference id for main.xml
