@@ -34,29 +34,18 @@ Click Next to move on to the Application Info dialog, and make needed changes.
 
 ### 1.2 Set Up NetworkClient Activity
 
+Create class by the name "NetworkClient" with the following configuration details:
+
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-The source code that is generated after selecting the "Create Blank Activity" option with the name "NetworkClient" looks as follows:
+Paste the contents below onto the src folder:
 	
 	package android.client;
 	
 	import android.app.Activity;
 	import android.os.Bundle;
-	import android.view.View;
-	import android.widget.Button;
-	import android.widget.EditText;
-	import android.widget.TextView;
-	import android.widget.Toast;
-	import android.widget.ToggleButton;
 	
 	public class NetworkClient extends Activity{
-	   
-	    // Used to reference UI elements of main.xml
-	    private TextView text;
-	    private EditText msgBox;
-	    private EditText ipBox;
-	    private ToggleButton connect;
-	    private Button send;
 	   
 	    /** Called when the activity is first created. */
 	    @Override
