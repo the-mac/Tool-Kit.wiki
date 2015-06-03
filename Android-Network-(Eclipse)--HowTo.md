@@ -101,7 +101,7 @@ Select the file "res/values/strings.xml" and once you have opened strings.xml yo
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_3.png)
 
-Select "String" and enter "connect_prompt" as the name and "Start the client by pressing the connect button" as the value.
+Select "String" from the Resource options and enter "connect_prompt" as the name and "Start the client by pressing the connect button" as the value.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_6.png)
 
