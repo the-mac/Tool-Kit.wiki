@@ -87,29 +87,31 @@ Once you have a working emulator, you can start the Android Application. First s
 ### 3.1 Open XML Layout File
 The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_5.png)
 
 Now select the Palette “Layouts” section and drag 2 “Linear Layout (Horizontal)” objects onto the existing Linear Layout (above the TextView). Verify there are two LinearLayout views are there by selecting the main.xml tab at the bottom. The file will look as follows:
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_2.png)
 
 
 ### 3.2 Open XML Values File
 Android allows you to create attributes for all types of resources such as strings, colors and more. These attributes can be used throughout your UI definitions via XML or in Java source code.
 
-Select the file "res/values/strings.xml" and once opened you can press "Add" under the Design tab.
+Select the file "res/values/strings.xml".
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_7.png)
+
+Once you have opened strings.xml you can press "Add" under the Design tab.
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_3.png)
 
 Select "String" and enter "connect_prompt" as the name and "Start the client by pressing the connect button" as the value.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_6.png)
 
-Right-click on the text object “Hello World, NetworkClient!” in the Graphical Layout. Select Edit on the context menu to change the text to the connect_prompt string resource.
+In main.xml, right-click on the text object “Hello World, NetworkClient!” in the Graphical Layout. Select Edit on the context menu to change the text to the connect_prompt string resource.
 
-Now you can add the following "String" attributes to the string resources.
-
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+Now you can add the following "String" attributes to your string resources.
 
 #### Table 1. String Attributes
 Name  | Value
@@ -149,7 +151,7 @@ Select "res/layout/main.xml" and open the Android editor via a double-click. Thi
 
 The following shows a screenshot of the Palette view from which you can drag and drop new UI elements into your layout. Please note that the "Palette" view changes frequently so your view of it might be a bit different.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_1.png)
 
 From the “Palette” view, select Text Fields and locate “Plain Text”. Drag this onto the first Linear Layout (orange section) to create a text input field. Next, from the “Palette” view, select Form Widgets and locate “Toggle Button”. Drag this onto the same Linear Layout (first orange section) to create a toggle button. Then, Right click on the Toggle button and select LayoutHeight and choose the Match Parent option.
 
@@ -157,7 +159,7 @@ Now click on the “Palette” view, select Text Fields and locate “Plain Text
 
 The result should look like the following:
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_1_2.png)
 
 Switch to the "main.xml" view and verify that your XML looks like the following.
 	
@@ -218,7 +220,7 @@ We will change the initial text for the ToggleButton to the connected string.xml
 
 Now use the right mouse click on the first EditText object to assign the "ip_address" string attribute to its "Edit Hint" property. After clicking the view you will be presented with the string resource options, select the ip_address resources through the context menu.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_6.png)
 
 Now set the "send" string attribute to the second Button.
 
@@ -249,7 +251,6 @@ From now on I assume you are able to use the properties menu on the UI elements.
 	
 	        <ToggleButton
 	            android:id="@+id/connect"
-	            android:onClick="onClick"
 	            android:layout_width="fill_parent"
 	            android:layout_height="match_parent"
 	            android:layout_weight="1"
@@ -293,7 +294,7 @@ The most relevant pre-requisite you will need here is [#3 Run sample implementat
 
 Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the following result:
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_7.png)
 
 ## 5 Complete Front End (Control View States)
 
@@ -407,7 +408,7 @@ The most relevant pre-requisite is [#3 Run sample implementation on Emulator](ht
 
 Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. With the new changes you can now input anythting you like into the ipBox EditText. The Android Application will now allow you to click on the Connect Button and show the contents of the ipBox as a Toast (Pop-Up). You should get the result in following image:
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_1.png)
 
 ### 5.4 Add Button listener to application (through xml code)
 
@@ -462,7 +463,9 @@ Here is where you can do the same as Section 5.2, but with one added line of cod
 	    }
 	}
 
-In the case of the onClick method in NetworkClient, using the main.xml file to reference it you minimize the code from three added lines in NetworkClient to one added line in main.xml.
+In the case of the onClick method in NetworkClient.java, if you use the main.xml file instead to reference the click you minimize the code from three added lines in NetworkClient to one added line in main.xml.
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_2.png)
 
 Here is main.xml file with the addition of the onClick property on the "connect" ToggleButton:
 	
@@ -532,7 +535,7 @@ The most relevant pre-requisite is [#3 Run sample implementation on Emulator](ht
 
 Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the result in the following image:
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_1.png)
 
 Again, the Android Application will allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up).
 
@@ -573,9 +576,9 @@ Adding the following two methods enhances your application, resulting in more co
      }
      
 
-Upon completion of the UI design, you need to set the msgBox EditText and send Button enabled properties to false. This allows the sending of a message when connected, but excludes errors of when not connected.
+To complete the UI design, you will need to set the msgBox EditText and send Button enabled properties to false. This allows the sending of a message when connected, but excludes errors of when not connected.
 
-![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectBuildTarget.png)
+![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_3.png)
 
 ## 6 Complete Back End (Network Configuration)
 The following methods are to be added to the NetworkClient.java file to allow for Wifi Network connectivity.
@@ -736,3 +739,5 @@ The Client Application running on the device will look as follows:
 Note: The IP Address that shows in the ipBox after starting the client is the client's IP Address. With both the Client and Server on the same Wifi Network the IP Address prefix (i.e, 192.168.5.* OR 10.0.0.*) will be the same.
 
 To complete the Client/Server guide follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
+
+The source code for this project can be found [here](#).
