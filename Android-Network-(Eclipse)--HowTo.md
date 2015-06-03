@@ -99,15 +99,17 @@ Android allows you to create attributes for all types of resources such as strin
 
 Select the file "res/values/strings.xml".
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_7.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_3.png)
 
 Once you have opened strings.xml you can press "Add" under the Design tab.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_3.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_7.png)
 
 Select "String" and enter "connect_prompt" as the name and "Start the client by pressing the connect button" as the value.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_6.png)
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_7.png)
 
 In main.xml, right-click on the text object “Hello World, NetworkClient!” in the Graphical Layout. Select Edit on the context menu to change the text to the connect_prompt string resource.
 
