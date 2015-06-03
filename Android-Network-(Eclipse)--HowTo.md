@@ -1,5 +1,5 @@
 ## This MAC Guide describes how to run an Android Network application using the Eclipse IDE.
-The version of android used in this guide is 2.3.3 (Gingerbread to simplify Network calls), and is displayed (in screenshots) using Eclipse (Indigo) and an older version of the Android Plugin. The Server that the Android Client application will connect to will be written in plain Java.
+The version of android used in this guide is 2.3.3 (Gingerbread to simplify Network calls). The Server that the Android Client application will connect to will be written in plain Java.
 
 Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
