@@ -6,8 +6,8 @@ Prerequisites for this guide are HowTo:
 * [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
 
 In this guide, you will be covering the following topics:
-* [Set Up Android Project](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#1-set-up-eclipse-environment-for-android)
-* [Run the template project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#2-import-api-demos-sample-project-from-android-sdk)
+* [Set Up Android Project](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#1-set-up-android-project)
+* [Run the template project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#2-run-the-template-project-on-an-emulator)
 * [Set up the Front End (UI Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#3-set-up-the-front-end-ui-configuration)
 * [Run the Front End project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#4-run-the-front-end-project-on-an-emulator)
 * [Complete Front End (Control View States)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#5-complete-front-end-control-view-states)
