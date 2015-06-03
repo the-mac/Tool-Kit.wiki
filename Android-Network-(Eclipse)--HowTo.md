@@ -627,7 +627,7 @@ The Server is also written in java source, but runs on a regular Virtual Machine
 * Communicates with the client by reading from and writing to the socket (using the I/O Streams).
 
 
-To set up and start the Server follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
+To view details on the Server set up follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
 Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features.
 
