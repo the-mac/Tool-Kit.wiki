@@ -14,7 +14,7 @@ In this guide, you will be covering the following topics:
 * [Complete Back End (Network Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#6-complete-back-end-network-configuration)
 * [Run Client application with Wifi Server](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#7-run-client-application-with-wifi-server)
 
-The guide concludes with an Android Client that connects to the Java Server's TCP connection (ServerSocket).
+The guide concludes with an Android Client that connects to a Java Server's TCP connection (ServerSocket).
 
 ## 1 Set Up Android Project
 
