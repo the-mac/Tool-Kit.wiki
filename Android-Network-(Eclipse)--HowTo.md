@@ -54,7 +54,7 @@ Create class by the name "NetworkClient" by pasting the contents below onto the 
 	    }
 	}
 
-Note: There will be an error with the line containing "setContentView(R.layout.main);", but this error will be fixed after the next step by automatically generating the R.layout.main reference.
+Note: There will be an error with the line containing "setContentView(R.layout.main);", but this error will be fixed after the next step by letting the Android Plugin automatically generate the R.layout.main reference.
 
 ### 1.3 Create the main.xml file (inside the layout folder)
 
