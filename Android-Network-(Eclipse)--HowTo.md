@@ -627,9 +627,6 @@ The Server is also written in java source, but runs on a regular Virtual Machine
 * Retrieves the socket's input and output streams and opens a reader and writer on them.
 * Communicates with the client by reading from and writing to the socket (using the I/O Streams).
 
-
-To view details on the Server set up follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
-
 Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features.
 
 ### 7.2 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
