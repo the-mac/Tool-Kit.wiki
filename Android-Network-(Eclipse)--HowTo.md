@@ -627,14 +627,15 @@ The Server is also written in java source, but runs on a regular Virtual Machine
 * Communicates with the client by reading from and writing to the socket (using the I/O Streams).
 
 
-## 8 Run Client implementation on Actual Device
+To set up and start the Server follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
-### 8.1 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
+Note: With this guide you can learn the basics of how to run Android Eclipse projects and some other nifty features.
+### 7.2 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 Note: With this guide you can learn the basics of how to run Android Eclipse projects and some other nifty features.
 
 The most relevant section is [#4.2 Run API Demos sample on Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#42-run-api-demos-sample-on-device), and the remaining sections help to familiarize with android and eclipse.
 
-### 8.2 Run Client application on Device
+### 7.3 Run Client application on Device
 
 The Client App is ready for a device, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
 
