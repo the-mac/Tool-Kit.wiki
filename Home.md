@@ -20,8 +20,8 @@ Here you will find advanced guides such as How-To:
 Advanced ToolKit How To Guides
 ====
 Here you will find advanced guides such as How-To:
-* [Build a PHP Server API (in Eclipse)](#)
-* [Build an Android PHP API Client (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
+* Build a PHP Server API (in Eclipse)
+* Build an Android PHP API Client (in Eclipse)
 * Build an iOS (Swift) PHP API Client (in Xcode)
 * Set Up Google Maps API Account
 * Build an Android Google Maps API Client (in Studio)
