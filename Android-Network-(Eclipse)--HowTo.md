@@ -574,7 +574,7 @@ Upon completion of the UI design, set the msgBox EditText and send Button enable
 ![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectBuildTarget.png)
 
 ## 6 Complete Back End (Network Configuration)
-The following methods are to be added to the NetworkClient.java file.
+The following methods are to be added to the NetworkClient.java file to allow for Wifi Network connectivity.
 
 ### 6.1 Client Connection Management
 
@@ -694,6 +694,12 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 	    }
 	    setText(appendText, sentence);
 	}
+
+### 6.6 Android Application Network Permissions
+The following two lines need to be added to the Android Manifest in order to connect to Wifi config data and any network (over Wifi or otherwise).
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 
 ## 7 Run Client application with Wifi Server
 
