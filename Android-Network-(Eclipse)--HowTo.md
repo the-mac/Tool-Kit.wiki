@@ -19,7 +19,7 @@ The guide concludes with an Android Client that connects to the Java Server's TC
 ## 1 Set Up Android Project
 
 ### 1.1 Create an Android Project
-Select File → New → Other → Android → Android Project and create the Android project "AClient", by entering the name in the box labeled Project Name: 
+Select File → New → Other → Android → Android Project and create the Android project "AndroidClient", by entering the name in the box labeled Project Name: 
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
@@ -74,7 +74,7 @@ Now you can add the following "String" attributes to the string resources.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-Right-click on the text object “Hello World, AClientActivity!” in the Graphical Layout. Select Edit on the context menu to change the text to the connect_prompt string resource.
+Right-click on the text object “Hello World, NetworkClient!” in the Graphical Layout. Select Edit on the context menu to change the text to the connect_prompt string resource.
 
 Note: String attributes can translate the application, by changing the region of the phone.
 
@@ -95,8 +95,8 @@ Switch to the XML representation and validate the values.
 	<?xml version="1.0" encoding="utf-8"?>
 	<resources>
 	
-	    <string name="hello">Hello World, AClientActivity!</string>
-	    <string name="app_name">AClient</string>
+	    <string name="hello">Hello World, NetworkClient!</string>
+	    <string name="app_name">NetworkClient</string>
 	    <string name="connect_prompt">Start the client by pressing the connect button</string>
 	    <string name="send_prompt">Enter your message and press the send button</string>
 	    <string name="ip_address">IP Address</string>
@@ -287,7 +287,7 @@ The highlighted portions below allow button interaction.
 	import android.widget.Toast;
 	import android.widget.ToggleButton;
 	
-	public class AClientActivity extends Activity implements OnClickListener {
+	public class NetworkClient extends Activity implements OnClickListener {
 	   
 	    // Used to reference UI elements of main.xml
 	    private TextView text;
@@ -349,7 +349,7 @@ Here is where you can do the same as Section 3.2, but with one line of code in t
 	import android.widget.Toast;
 	import android.widget.ToggleButton;
 	
-	public class AClientActivity extends Activity{
+	public class NetworkClient extends Activity{
 	   
 	    // Used to reference UI elements of main.xml
 	    private TextView text;
@@ -387,7 +387,7 @@ Here is where you can do the same as Section 3.2, but with one line of code in t
 	    }
 	}
 
-In the case of the onClick method in AClientActivity, using the main.xml file to reference it you minimize the code from three lines in AClientActivity to one line in main.xml.
+In the case of the onClick method in NetworkClient, using the main.xml file to reference it you minimize the code from three lines in NetworkClient to one line in main.xml.
 
 Here is main.xml file with the addition of the onClick property on the "connect" ToggleButton:
 	
@@ -495,13 +495,14 @@ Upon completion of the UI design, set the msgBox EditText and send Button enable
 ![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectBuildTarget.png)
 
 ## 6 Complete Back End (Network Calls)
+The following methods are to be added to the NetworkClient.java file.
 
 ### 6.1 Client Connection Management
 
 The WifiManager object retrieves the IP Address for the current Wifi connection.
 
 
-	private String getLocalIpAddress() {
+    private String getLocalIpAddress() {
 
         WifiManager wifi = (WifiManager) getSystemService(Context.WIFI_SERVICE);
 
