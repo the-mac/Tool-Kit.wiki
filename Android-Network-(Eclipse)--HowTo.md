@@ -263,11 +263,6 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 ### 5.1 Set up all views for the application
 
-The image below links to a video that provides an example of how to import an Android SDK sample. 
-(CTRL + Click to open video in a new window or tab).
-
-[![Download/Import API Demos Sample](http://share.gifyoutube.com/Ke0qrp.gif)](http://www.youtube.com/embed/YeG9A0RBy2I?feature=player_embedded)
-
 The steps from the video can be followed in section 2.1+
 
 ### 5.2 Add Button listener to application (through Java code)
