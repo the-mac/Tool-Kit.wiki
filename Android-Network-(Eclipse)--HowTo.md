@@ -47,6 +47,53 @@ Once you have a working emulator, to start the Android Application, select your 
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
+The NetworkClient class is what your application needs to show a screen (on a device or emulator). It defaults with a TextView (Android view that holds text) and a RelativeLayout (can hold views like the TextView inside of it).
+	
+	package android.client;
+	
+	import android.app.Activity;
+	import android.os.Bundle;
+	import android.view.View;
+	import android.widget.Button;
+	import android.widget.EditText;
+	import android.widget.TextView;
+	import android.widget.Toast;
+	import android.widget.ToggleButton;
+	
+	public class NetworkClient extends Activity{
+	   
+	    // Used to reference UI elements of main.xml
+	    private TextView text;
+	    private EditText msgBox;
+	    private EditText ipBox;
+	    private ToggleButton connect;
+	    private Button send;
+	   
+	    /** Create all UI Elements and reference them locally.*/
+	    private void setUpAllViews(int layout)
+	    {
+	        // layout serves as the reference id for main.xml
+	        setContentView(layout);
+	       
+	        text = (TextView) findViewById(R.id.text);
+	        msgBox = (EditText) findViewById(R.id.msgBox);
+	        ipBox =  (EditText) findViewById(R.id.ipBox);
+	       
+	        connect = (ToggleButton) findViewById(R.id.connect);
+	        send = (Button) findViewById(R.id.send);
+	       
+	        connect.setOnClickListener(this);
+	    }
+	   
+	    /** Called when the activity is first created. */
+	    @Override
+	    public void onCreate(Bundle savedInstanceState) {
+	        super.onCreate(savedInstanceState);
+	        setUpAllViews(R.layout.main);
+	    }
+	}
+
+
 ## 3 Set up the Front End (User Interface for Button Clicks and Text Input)
 
 ### 3.1 Open XML Layout File
