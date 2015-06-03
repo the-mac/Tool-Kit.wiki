@@ -531,7 +531,7 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-### 5.6 Completing the view management for the application
+### 5.6 Completing the view states management for the application
 
 Adding the following two methods enhances your application, resulting in organized interaction of the views.
 
