@@ -618,16 +618,13 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 ## 7 Run Client application with Wifi Server
 
 ### 7.1 Follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
-Note: With this guide you can learn the basics of how to run Android Eclipse projects and some other nifty features.
 
-The Server is also written in java source, but runs on a regular Virtual Machine (JVM). This implementation has the following functionalities:  
+Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features. The Server is also written in java source, but runs on a regular Virtual Machine (JVM). This implementation has the following functionalities:  
 
 * Initializes the ServerSocket on port 8888, and retrieves the Server's IP Address.
 * Calls the accept() method and waits for the client to connect to the socket (shown in yellow).
 * Retrieves the socket's input and output streams and opens a reader and writer on them.
 * Communicates with the client by reading from and writing to the socket (using the I/O Streams).
-
-Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features.
 
 ### 7.2 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
 Note: With this guide you can learn the basics of how to run Android Eclipse projects and some other nifty features.
@@ -646,6 +643,6 @@ The Client Application running on the device will look as follows:
 
 ![Running on Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screenshot_2015-05-28-23-22-03.png)
 
-Note: The IP Address that shows in the ipBox after starting the client is the client's IP Address. If both the Client and Server are on the same Wifi Network the IP Address prefix (i.e, 192.168.5.* OR 10.0.0.*) will be the same.
+Note: The IP Address that shows in the ipBox after starting the client is the client's IP Address. With both the Client and Server on the same Wifi Network the IP Address prefix (i.e, 192.168.5.* OR 10.0.0.*) will be the same.
 
 To complete the Client/Server guide follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
