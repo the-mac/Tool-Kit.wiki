@@ -31,11 +31,6 @@ Click Next to move on to the Application Info dialog, and make needed changes.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
 
-Press "Finish", and this then creates the following directory structure.
-
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
-
-Note: While "res" contains structured values which are known to the Android platform the directory "assets" can be used to store any kind of data. In Java you can access this data via the AssetsManager and the method getAssets().
 
 ### 1.2 Set Up NetworkClient Activity
 
@@ -70,6 +65,13 @@ The source code that is generated after selecting the "Create Blank Activity" op
 	        setContentView(R.layout.main);
 	    }
 	}
+
+### 1.3 Finishing Set Up for NetworkClient Activity
+Press "Finish", and this then creates the following directory structure.
+
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+
+Note: While "res" contains structured values which are known to the Android platform the directory "assets" can be used to store any kind of data. In Java you can access this data via the AssetsManager and the method getAssets().
 
 ## 2 Run the template project on an emulator
 ### 2.1 Follow HowTo [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
