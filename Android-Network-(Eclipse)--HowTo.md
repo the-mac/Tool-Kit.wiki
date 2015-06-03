@@ -617,7 +617,8 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 
 ## 7 Run Client application with Wifi Server
 
-### 7.1 Connect the Client application to Java Server
+### 7.1 Follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
+Note: With this guide you can learn the basics of how to run Android Eclipse projects and some other nifty features.
 
 The Server is also written in java source, but runs on a regular Virtual Machine (JVM). This implementation has the following functionalities:  
 
