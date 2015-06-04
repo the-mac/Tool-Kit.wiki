@@ -38,7 +38,7 @@ Here you will find advanced guides such as How-To:
 * Build an iOS (Swift) Here Maps SDK Client (in Xcode)
 
 ###Social SDKs
-####Facebook
+####[Facebook](https://developers.facebook.com/docs/apis-and-sdks)
 * Set Up Facebook API Account
 * Build an Android Facebook SDK Client (in Studio)
 * Build an iOS (Swift) Facebook SDK Client (in Xcode)
