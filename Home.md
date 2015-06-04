@@ -24,8 +24,8 @@ Advanced ToolKit How To Guides
 ====
 Here you will find advanced guides such as How-To:
 * Set Up Google Maps API Account
-* Build an Android Google Maps API Client (in Studio)
-* Build an iOS (Swift) Google Maps API Client (in Xcode)
+* Build an Android Google Maps SDK Client (in Studio)
+* Build an iOS (Swift) Google Maps SDK Client (in Xcode)
 * Set Up Here Maps API Account
-* Build an Android Here Maps API Client (in Studio)
-* Build an iOS (Swift) Here Maps API Client (in Xcode)
+* Build an Android Here Maps SDK Client (in Studio)
+* Build an iOS (Swift) Here Maps SDK Client (in Xcode)
