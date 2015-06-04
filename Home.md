@@ -7,7 +7,7 @@ Here you will find beginner guides such as How-To:
 * [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
 * Build an Android Application (in Android Studio)
 * Build an Objective-C Application (in Xcode)
-* Build an iOS (Swift) Application (in Xcode)
+* Build an iOS (Objective-C) Application (in Xcode)
 
 Mid-Level ToolKit How To Guides
 ====
