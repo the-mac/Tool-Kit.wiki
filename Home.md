@@ -39,14 +39,17 @@ Here you will find advanced guides such as How-To:
 * Set Up Facebook API Account
 * Build an Android Facebook SDK Client (in Studio)
 * Build an iOS (Swift) Facebook SDK Client (in Xcode)
+
 ####Twitter
 * Set Up Twitter API Account
 * Build an Android Twitter SDK Client (in Studio)
 * Build an iOS (Swift) Twitter SDK Client (in Xcode)
+
 ####Instagram
 * Set Up Instagram API Account
 * Build an Android Instagram SDK Client (in Studio)
 * Build an iOS (Swift) Instagram SDK Client (in Xcode)
+
 ####LinkedIn
 * Set Up LinkedIn API Account
 * Build an Android LinkedIn SDK Client (in Studio)
