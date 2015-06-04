@@ -43,7 +43,7 @@ Here you will find advanced guides such as How-To:
 * Build an Android Facebook SDK Client (in Studio)
 * Build an iOS (Swift) Facebook SDK Client (in Xcode)
 
-####Twitter
+####[Twitter](https://dev.twitter.com/overview/api/twitter-libraries)
 * Set Up Twitter API Account
 * Build an Android Twitter SDK Client (in Studio)
 * Build an iOS (Swift) Twitter SDK Client (in Xcode)
