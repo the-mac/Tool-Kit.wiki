@@ -43,6 +43,11 @@ Here you will find advanced guides such as How-To:
 * Build an Android Facebook SDK Client (in Studio)
 * Build an iOS (Swift) Facebook SDK Client (in Xcode)
 
+####[Google+](https://developers.google.com/+/)
+* Set Up Google+ API Account
+* Build an Android Google+ SDK Client (in Studio)
+* Build an iOS (Objective-C) Google+ SDK Client (in Xcode)
+
 ####[Twitter](https://dev.twitter.com/overview/api/twitter-libraries)
 * Set Up Twitter API Account
 * Build an Android Twitter SDK Client (in Studio)
@@ -51,7 +56,7 @@ Here you will find advanced guides such as How-To:
 ####[LinkedIn](https://developer.linkedin.com/docs/android-sdk)
 * Set Up LinkedIn API Account
 * Build an Android LinkedIn SDK Client (in Studio)
-* Build an iOS (Swift) LinkedIn SDK Client (in Xcode)
+* Build an iOS (?) LinkedIn SDK Client (in Xcode)
 
 ###Financial SDKs
 ####[Paypal](https://developer.paypal.com/docs/integration/mobile/mobile-sdk-overview/)
