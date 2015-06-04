@@ -27,12 +27,12 @@ Advanced ToolKit How To Guides
 ====
 Here you will find advanced guides such as How-To:
 ###Maps SDKs
-####Google
+####[Google](https://developers.google.com/maps/)
 * Set Up Google Maps API Account
 * Build an Android Google Maps SDK Client (in Studio)
 * Build an iOS (Swift) Google Maps SDK Client (in Xcode)
 
-####Here
+####[Here](https://developer.here.com/native-apis)
 * Set Up Here Maps API Account
 * Build an Android Here Maps SDK Client (in Studio)
 * Build an iOS (Swift) Here Maps SDK Client (in Xcode)
@@ -48,12 +48,7 @@ Here you will find advanced guides such as How-To:
 * Build an Android Twitter SDK Client (in Studio)
 * Build an iOS (Swift) Twitter SDK Client (in Xcode)
 
-####Instagram
-* Set Up Instagram API Account
-* Build an Android Instagram SDK Client (in Studio)
-* Build an iOS (Swift) Instagram SDK Client (in Xcode)
-
-####LinkedIn
+####[LinkedIn](https://developer.linkedin.com/docs/android-sdk)
 * Set Up LinkedIn API Account
 * Build an Android LinkedIn SDK Client (in Studio)
 * Build an iOS (Swift) LinkedIn SDK Client (in Xcode)
