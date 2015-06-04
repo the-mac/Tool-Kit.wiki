@@ -56,9 +56,12 @@ Here you will find advanced guides such as How-To:
 * Build an iOS (Swift) LinkedIn SDK Client (in Xcode)
 
 ###Financial SDKs
+####Paypal
 * Set Up Paypal API Account
 * Build an Android Paypal SDK Client (in Studio)
 * Build an iOS (Swift) Paypal SDK Client (in Xcode)
+
+####Google Wallet
 * Set Up Google Wallet API Account
 * Build an Android Wallet SDK Client (in Studio)
 * Build an iOS (Swift) Wallet SDK Client (in Xcode)
