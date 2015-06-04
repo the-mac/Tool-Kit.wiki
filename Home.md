@@ -16,13 +16,16 @@ Here you will find mid-level guides such as How-To:
 * [Build an Android Network Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
 * Build an iOS (Objective-C) Network Application (in Xcode)
 * Build an iOS (Swift) Network Application (in Xcode)
+* Build a PHP Server API (in Eclipse)
+* Build an Android PHP API Client (in Eclipse)
+* Build an iOS (Swift) PHP API Client (in Xcode)
 
 Advanced ToolKit How To Guides
 ====
 Here you will find advanced guides such as How-To:
-* Build a PHP Server API (in Eclipse)
-* Build an Android PHP API Client (in Eclipse)
-* Build an iOS (Swift) PHP API Client (in Xcode)
 * Set Up Google Maps API Account
 * Build an Android Google Maps API Client (in Studio)
 * Build an iOS (Swift) Google Maps API Client (in Xcode)
+* Set Up Here Maps API Account
+* Build an Android Here Maps API Client (in Studio)
+* Build an iOS (Swift) Here Maps API Client (in Xcode)
