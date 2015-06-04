@@ -41,6 +41,12 @@ Here you will find advanced guides such as How-To:
 * Set Up Twitter API Account
 * Build an Android Twitter SDK Client (in Studio)
 * Build an iOS (Swift) Twitter SDK Client (in Xcode)
+* Set Up Instagram API Account
+* Build an Android Instagram SDK Client (in Studio)
+* Build an iOS (Swift) Instagram SDK Client (in Xcode)
+* Set Up LinkedIn API Account
+* Build an Android LinkedIn SDK Client (in Studio)
+* Build an iOS (Swift) LinkedIn SDK Client (in Xcode)
 
 ###Financial SDKs
 * Set Up Paypal API Account
