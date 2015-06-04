@@ -26,7 +26,7 @@ Here you will find mid-level guides such as How-To:
 Advanced ToolKit How To Guides
 ====
 Here you will find advanced guides such as How-To:
-###Maps SDKs
+###Locations SDKs
 ####[Google](https://developers.google.com/maps/)
 * Set Up Google Maps API Account
 * Build an Android Google Maps SDK Client (in Studio)
