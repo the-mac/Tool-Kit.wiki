@@ -5,7 +5,7 @@ Prerequisites for this guide are HowTo:
 
 In this guide, you will be covering the following topics:
 * [Set Up Xcode Environment for iOS 8.0+](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#1-set-up-xcode-environment-for-ios-80)
-* [Download/Run UICatalog Sample](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#2-downloadrun-uicatalog-sample)
+* [Download/Run UICatalog Sample (Simulator)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#2-downloadrun-uicatalog-sample-simulator)
 * [Run sample implementation on Actual Device](#)
 
 Note: If you have Xcode with the iOS 8.0 SDK already you can skip to section 2, where there is a supplementary video that shows how to use iOS Xcode in action. 
