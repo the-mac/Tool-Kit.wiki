@@ -4,7 +4,6 @@ Prerequisites for this guide are HowTo:
 * [Build an Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)---How-To)
 
 In this guide, you will be covering the following topics:
-* [Set Up Xcode Environment for iOS](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#1-set-up-Xcode-environment-for-iOS)
 * [Download/Import sample project from iOS Developer Library](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#2-import-api-demos-sample-project-from-iOS-sdk)
 * [Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#3-run-sample-implementation-on-Simulator)
 * [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#4-run-sample-implementation-on-actual-device)
