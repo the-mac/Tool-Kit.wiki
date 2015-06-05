@@ -5,7 +5,7 @@ Prerequisites for this guide are HowTo:
 
 In this guide, you will be covering the following topics:
 * [Set Up Xcode Environment for iOS 8.0+](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#1-set-up-xcode-environment-for-ios-80)
-* [Download/Import/Run UICatalog Sample from iOS Developer Library](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#2-import-uicatalog-sample-from-ios-developer-library)
+* [Download/Run UICatalog Sample](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#2-import-uicatalog-sample-from-ios-developer-library)
 * [Run sample implementation on Actual Device](#)
 
 Note: If you have Xcode with the iOS 8.0 SDK already you can skip to section 2, where there is a supplementary video that shows how to use iOS Xcode in action. 
@@ -23,14 +23,14 @@ The most relevant section is [#1 Download, Extract and Open an Xcode](#), and th
 
 
 
-## 2 Download/Import UICatalog Sample from iOS Developer Library
+## 2 Download/Run UICatalog Sample from iOS Developer Library
 
 ### 2.0 Download UICatalog Sample from iOS Developer Library
 
 The image below links to a video that provides an example of how to import an iOS Developer Library sample. 
 (CTRL + Click to open video in a new window or tab).
 
-[![Download/Import/Run UICatalog Sample](http://share.gifyoutube.com/mld2NN.gif)](http://www.youtube.com/embed/d-_MVnsDaDA?feature=player_embedded)
+[![Download/Run UICatalog Sample](http://share.gifyoutube.com/mld2NN.gif)](http://www.youtube.com/embed/d-_MVnsDaDA?feature=player_embedded)
 
 The steps from the video can be followed in section 2.1+
 
