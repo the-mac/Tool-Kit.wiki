@@ -30,7 +30,7 @@ Here you will find advanced guides such as How-To:
 ####[Google](https://developers.google.com/maps/)
 * Set Up Google Maps API Account
 * Build an Android Google Maps SDK Client (in Studio)
-* Build an iOS (Swift) Google Maps SDK Client (in Xcode)
+* Build an iOS (Swift) Google Maps SDK Client (in Xcode) - [Note](https://github.com/Eonil/TCPIPSocket.Swift)
 
 ####[Here](https://developer.here.com/native-apis)
 * Set Up Here Maps API Account
