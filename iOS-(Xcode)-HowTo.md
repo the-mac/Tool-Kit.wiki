@@ -16,14 +16,14 @@ The guide concludes with running the iOS sample source code from section 2 on a 
 
 ## 1 Set Up Xcode Environment for iOS 8.0+
 
-### 1.1 Follow HowTo [Build an Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)---How-To)
+### 1.1 Follow HowTo [Build an Objective-C Application (in Xcode)](#)
 Note: With this guide you can learn the basics of how to work with Xcode projects and some of its nifty features. 
 
-The most relevant section is [#1 Download, Extract and Open an Xcode Version](#), and the remaining sections help to familiarize with Xcode.
+The most relevant section is [#1 Download, Extract and Open an Xcode](#), and the remaining sections help to familiarize with Xcode.
 
 
 
-## 2 Import UICatalog Sample project from iOS Developer Library
+## 2 Import UICatalog Sample from iOS Developer Library
 
 ### 2.0 Download UICatalog Sample from iOS Developer Library
 
