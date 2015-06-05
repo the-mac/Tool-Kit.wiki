@@ -1,4 +1,4 @@
-## This tutorial describes how to run your first iOS application using the Xcode IDE.
+## This MAC Guide describes how to run your first iOS application using the Xcode IDE.
 
 Prerequisites for this guide are HowTo:
 * [Build an Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)---How-To)
