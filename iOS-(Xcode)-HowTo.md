@@ -23,7 +23,7 @@ The most relevant section is [#1 Download, Install and Open Xcode](#), and the r
 
 
 
-## 2 Download/Run UICatalog Sample
+## 2 Download/Run UICatalog Sample (Simulator)
 
 ### 2.0 Download/Run UICatalog Sample (Video)
 
