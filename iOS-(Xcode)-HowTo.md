@@ -23,9 +23,9 @@ The most relevant section is [#1 Download, Extract and Open an Xcode](#), and th
 
 
 
-## 2 Download/Run UICatalog Sample from iOS Developer Library
+## 2 Download/Run UICatalog Sample
 
-### 2.0 Download UICatalog Sample from iOS Developer Library
+### 2.0 Download/Run UICatalog Sample (Video)
 
 The image below links to a video that provides an example of how to import an iOS Developer Library sample. 
 (CTRL + Click to open video in a new window or tab).
