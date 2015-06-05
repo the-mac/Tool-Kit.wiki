@@ -16,7 +16,7 @@ Here you will find mid-level guides such as How-To:
 * [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 * [Build an Android Network Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
 * Build an iOS (Objective-C) Network Application (in Xcode) - [Note 1](http://codewithchris.com/demo-app-with-xcode-and-interface-builder/), [Note 2](http://www.cappuccino-project.org/learn/xcode-basics.html)
-* Build an iOS (Swift) Network Application (in Xcode)
+* Build an iOS (Swift) Network Application (in Xcode) - [Note](https://github.com/Eonil/TCPIPSocket.Swift)
 
 ###PHP JSON Client
 * Build a PHP Server API (in Eclipse)
@@ -30,7 +30,7 @@ Here you will find advanced guides such as How-To:
 ####[Google](https://developers.google.com/maps/)
 * Set Up Google Maps API Account
 * Build an Android Google Maps SDK Client (in Studio)
-* Build an iOS (Swift) Google Maps SDK Client (in Xcode) - [Note](https://github.com/Eonil/TCPIPSocket.Swift)
+* Build an iOS (Swift) Google Maps SDK Client (in Xcode) - [Note](http://www.androidpit.com/google-maps-vs-nokia-here-android-map-apps-compared)
 
 ####[Here](https://developer.here.com/native-apis)
 * Set Up Here Maps API Account
