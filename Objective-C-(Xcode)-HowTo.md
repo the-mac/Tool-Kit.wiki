@@ -92,7 +92,6 @@ Paste over the default source code with the copied content from above.
 
 ### 2.3 Run the source code
 
-
 Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
 
 ![Build and Run](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%201.26.35%20AM.png)
@@ -110,9 +109,13 @@ Adding the following changes to the existing source code and you will get an out
 
        double yardLength = 10.0, yardWidth = 10.0, yardArea = 0.0;
 			
-### 3.2 Run the source code
+### 3.2 Run the edited source code
 
-To start the Objective-C Application, select your source code by right click on it, Then select Run-As-> Objective-C Application . You should get the following result:
+Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
+
+![Build and Run](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%201.26.35%20AM.png)
+
+You should get the following result:
 
        This program creates a yard to a specific size...
        The area of the yard is 100.0
