@@ -33,7 +33,7 @@ After downloading the dmg file, Install it by double clicking it
 
 ### 1.3 Execute the Xcode 6.1.1+ Application
 
-Once you can execute the Xcode 6.1.1+ file, it will prompt you to to select a project.
+Once you can execute the Xcode 6.1.1+ file, it will prompt you to to create/select a project.
 
 ![Execute Xcode](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_0_2.png)
 
