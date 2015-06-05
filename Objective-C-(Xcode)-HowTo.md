@@ -1,13 +1,13 @@
-### This MAC Guide describes how to create your first Objective-C application using the Xcode 6.1.1+ IDE.
-
-These IDEs were chosen based upon the support of current iOS devices running iOS 8.0 seen in screen shot below:
-
-![Current iOS devices running iOS 8.0](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.24.17%20PM.png)
+### This MAC Guide describes how to create your first Objective-C application using a Xcode 6.1.1+ IDE.
 
 In this MAC Guide, you will be covering the following topics:
 * Download, Install and Open Xcode 6.1.1+
 * Open a new project and designate a name for it
 * Edit Source Code, then run new implementation
+
+Xcode 6.1.1+ IDEs were chosen based upon the support of current iOS devices running iOS 8.0 seen in screen shot below:
+
+![Current iOS devices running iOS 8.0](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.24.17%20PM.png)
 
 
 If you have Xcode 6.1.1+ already you can skip to section 2, where there is a supplementary video that shows how to use Xcode 6.1.1+ in action. The tutorial concludes with editing the Objective-C source code from section 2 and running with the new implementation.
