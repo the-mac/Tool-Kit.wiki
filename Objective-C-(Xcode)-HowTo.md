@@ -5,7 +5,7 @@ In this MAC Guide, you will be covering the following topics:
 * [Create project, paste source code into main.m and run source](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#2-create-project-paste-source-code-into-mainm-and-run-source)
 * [Edit pasted source in main.m and run (as Objective-C Developer)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#3-edit-pasted-source-in-mainm-and-run-as-an-objective-c-developer)
 
-Xcode 6.1.1+ IDEs were chosen based upon current support of iOS devices (running iOS 8.0) in screen shot below:
+Xcode 6.1.1+ IDEs were chosen based upon current support of iOS devices (running iOS 8.0) in graphic below:
 
 ![Current iOS devices running iOS 8.0](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.24.17%20PM.png)
 
@@ -24,7 +24,7 @@ All versions of Xcode can be downloaded [here](https://developer.apple.com/downl
 
 * If you are using Yosemite, you can use the lastest (as of 06/04/15) [Xcode 6.3.2](http://adcdownload.apple.com/Developer_Tools/Xcode_6.3.2/Xcode_6.3.2.dmg).
 
-If developing for the iPhone 6 and iPhone 6 plus, you will need at least version 8.0 of iOS (see graphic above), regardless of what device the source is written on.
+If developing for the iPhone 6 and iPhone 6 plus, you will need at least version 8.0 of iOS (see iOS devices graphic above), regardless of what device the source is written on.
 
 ### 1.2 Install the dmg file
 
