@@ -30,10 +30,9 @@ The most relevant section is [#1 Download, Extract and Open an Xcode Version](#)
 The image below links to a video that provides an example of how to import an iOS Developer Library sample. 
 (CTRL + Click to open video in a new window or tab).
 
-[![Download/Import UICatalog Sample](http://share.gifyoutube.com/Ke0qrp.gif)](http://www.youtube.com/embed/YeG9A0RBy2I?feature=player_embedded)
+[![Download/Import/Run UICatalog Sample](http://share.gifyoutube.com/mld2NN.gif)](http://www.youtube.com/embed/d-_MVnsDaDA?feature=player_embedded)
 
 The steps from the video can be followed in section 2.1+
-
 
 
 ### 2.1 Open iOS Developer Library
@@ -59,24 +58,17 @@ Double Click on UICatalog.xcodeproj
 ![Double Click](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.13.58%20PM.png)
 
 
-## 3 Run sample implementation on Simulator
+### 2.3 Run UICatalog Sample from iOS 2.3 SDK on Simulator
 
-
-
-### 3.0 Run UICatalog Sample from iOS 2.3 SDK on Simulator
-
-The image below links to a video that provides an example of how to run an iOS SDK sample. (CTRL + Click to open video in a new window or tab).
-
-[![Run UICatalog](http://share.gifyoutube.com/v9Dgaa.gif)](http://www.youtube.com/embed/7YkEVkkWJ_w?feature=player_embedded)
 
 The steps from the video can be followed in section 3.1+
 
 
-### 3.1 Starting Simulator and Running UICatalog
+### 2.4 Starting Simulator and Running UICatalog
 
 The Simulators are ready to be started for the UICatalog App, but you need to select which one you would like to use:
 
-![Run UICatalog](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.15.47%20PM.png)
+![Run UICatalog](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%2007.15.47%20PM.png)
 
 Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
 
@@ -87,7 +79,7 @@ The UICatalog Application running on the Simulator will currently look as follow
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.17.33%20PM.png)
 
 
-### 3.2 Resizing/Scaling the Simulator
+### 2.5 Resizing/Scaling the Simulator
 
 The Simulator may be a bit larger than expected, so you can resize it as follows:
 
@@ -102,10 +94,10 @@ The API Demos Application running on the Simulator will finally look as follows:
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.18.23%20PM.png)
 
 
-## 4 Run sample implementation on Actual Device
+## 3 Run sample implementation on Actual Device
 
 
-### 4.1 Enabling On-device Developer Options
+### 3.1 Enabling On-device Developer Options
 
 To access Developer settings, open the Developer options in the system Settings. On iOS 4.2 and higher, the Developer options screen is hidden by default. 
 
@@ -134,7 +126,7 @@ After returning to the previous screen to find Developer options at the bottom, 
 Note: Check out [Using Hardware Devices](http://developer.iOS.com/tools/device.html#developer-device-options) for more detail on this configuration process (or for troubleshooting).
 
 
-### 4.2 Run UICatalog sample on Device
+### 3.2 Run UICatalog sample on Device
 
 The device is now ready for the UICatalog App, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
 
