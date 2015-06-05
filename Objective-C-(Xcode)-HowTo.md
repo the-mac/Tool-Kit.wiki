@@ -5,7 +5,7 @@ In this MAC Guide, you will be covering the following topics:
 * Create project, paste source code into main.m and run source
 * Edit pasted source in main.m and run (as Objective-C Developer)
 
-Xcode 6.1.1+ IDEs were chosen based upon the support of current iOS devices running iOS 8.0 seen in screen shot below:
+Xcode 6.1.1+ IDEs were chosen based upon current support of iOS devices (running iOS 8.0) in screen shot below:
 
 ![Current iOS devices running iOS 8.0](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.24.17%20PM.png)
 
