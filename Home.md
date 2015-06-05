@@ -21,7 +21,7 @@ Here you will find mid-level guides such as How-To:
 ###PHP JSON Client
 * Build a PHP Server API (in Eclipse)
 * Build an Android PHP API Client (in Eclipse)
-* Build an iOS (Swift) PHP API Client (in Xcode)
+* Build an iOS (Swift) PHP API Client (in Xcode) - [Note](http://stackoverflow.com/questions/277055/remove-html-tags-from-an-nsstring-on-the-iphone)
 
 Advanced ToolKit How To Guides
 ====
