@@ -10,13 +10,13 @@ Xcode 6.1.1+ IDEs were chosen based upon the support of current iOS devices runn
 ![Current iOS devices running iOS 8.0](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.24.17%20PM.png)
 
 
-If you have Xcode 6.1.1+ already you can skip to section 2, where there is a supplementary video that shows how to use Xcode 6.1.1+ in action. The tutorial concludes with editing the Objective-C source code from section 2 and running with the new implementation.
+If you have an Xcode that is 6.1.1+ already you can skip to section 2, where there is a supplementary video that shows how to use an Xcode that is 6.1.1+ in action. The tutorial concludes with editing the Objective-C source code from section 2 and running with the new implementation.
 
 ## 1 Download, Install and Open an Xcode 6.1.1+ Version
 
 ### 1.1 Choose your version of Xcode
 
-All versions of Xcode can be downloaded [here](https://developer.apple.com/downloads/). There are many other versions of Xcode available from Apple listed below (CTRL + Click to open all downloads in a new window or tab).
+All versions of Xcode can be downloaded [here](https://developer.apple.com/downloads/). There are many other versions of Xcode available from Apple listed below (CTRL/CMD + Click to open all downloads in a new window or tab).
 
 [![Download Xcode](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.23.53%20PM.png)](https://developer.apple.com/downloads/)
 
