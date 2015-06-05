@@ -45,18 +45,9 @@ When creating a project, keep in mind that it will hold all of your Objective-C 
 
 ![Create Xcode 6.1.1+ project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-## 2 Paste Objective-C source code
+## 2 Update Objective-C source code
 
-### 2.1 How to copy and paste source code
-
-The image below is a video that provides an example of how to start an Objective-C application. 
-(CMD + Click to open video in a new window or tab).
-
-[![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
-
-The source code from the video can be copied from section 2.2
-
-### 2.2 Copy source code
+### 2.1 Copy source code
 
 Highlight the source code below and copy it (CMD + C or Right Click)
 
@@ -82,21 +73,21 @@ Highlight the source code below and copy it (CMD + C or Right Click)
 See more on the main method in the [Mac Developer Library](https://developer.apple.com/library/mac/documentation/General/Conceptual/MOSXAppProgrammingGuide/CoreAppDesign/CoreAppDesign.html) and the [iOS Developer Library](https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/TheAppLifeCycle/TheAppLifeCycle.html).
 
 
-### 2.3 Paste the source code
+### 2.2 Paste the source code
 
-Paste the source code by highlighting the source code inside of main.m and pasting the copied content.
+Paste over the default source code by highlighting the source code inside of main.m, and pasting the copied content from above.
 
 ![Paste Source](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_1.png)
 
 
-### 2.4 Run the source code
+### 2.3 Run the source code
 
 Now that you have a source code, you can now run your application. To start the Objective-C Application, select your source code by right click on it, Then select Run-As-> Objective-C Application . You should get the following result:
 
        This program creates a yard to a specific size...
        The area of the yard is 0.0
 
-## 3 Running the Application (As a Objective-C Programmer)
+## 3 Running the Application (As an Objective-C Programmer)
 
 ### 3.1 Edit the Source Code
 
