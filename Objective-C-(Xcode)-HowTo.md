@@ -1,9 +1,9 @@
 ### This MAC Guide describes how to create your first Objective-C application using a Xcode 6.1.1+ IDE.
 
 In this MAC Guide, you will be covering the following topics:
-* Download, Install and Open Xcode 6.1.1+ (on an Apple Operating System)
-* Create project, paste source code into main.m and run source
-* Edit pasted source in main.m and run (as Objective-C Developer)
+* [Download, Install and Open Xcode 6.1.1+ (on an Apple Operating System)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#1-download-install-and-open-an-xcode-611-version)
+* [Create project, paste source code into main.m and run source](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#2-create-project-paste-source-code-into-mainm-and-run-source)
+* [Edit pasted source in main.m and run (as Objective-C Developer)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#3-edit-pasted-source-in-mainm-and-run-as-an-objective-c-developer)
 
 Xcode 6.1.1+ IDEs were chosen based upon current support of iOS devices (running iOS 8.0) in screen shot below:
 
