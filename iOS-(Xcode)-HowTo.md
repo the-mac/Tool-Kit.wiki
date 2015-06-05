@@ -58,13 +58,7 @@ Double Click on UICatalog.xcodeproj
 ![Double Click](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.13.58%20PM.png)
 
 
-### 2.3 Run UICatalog Sample from iOS 2.3 SDK on Simulator
-
-
-The steps from the video can be followed in section 3.1+
-
-
-### 2.4 Starting Simulator and Running UICatalog
+### 2.3 Starting Simulator and Running UICatalog
 
 The Simulators are ready to be started for the UICatalog App, but you need to select which one you would like to use:
 
@@ -79,7 +73,7 @@ The UICatalog Application running on the Simulator will currently look as follow
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.17.33%20PM.png)
 
 
-### 2.5 Resizing/Scaling the Simulator
+### 2.4 Resizing/Scaling the Simulator
 
 The Simulator may be a bit larger than expected, so you can resize it to 50% (as seen in the image below):
 
