@@ -3,7 +3,7 @@
 In this MAC Guide, you will be covering the following topics:
 * Download, Install and Open Xcode 6.1.1+ (on an Apple Operating System)
 * Create project, paste source code into main.m and run source
-* Edit pasted source in main.m and run new implementation
+* Edit pasted source in main.m and run (as Objective-C Developer)
 
 Xcode 6.1.1+ IDEs were chosen based upon the support of current iOS devices running iOS 8.0 seen in screen shot below:
 
