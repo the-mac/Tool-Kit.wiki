@@ -38,7 +38,7 @@ Then drag the .app file into the Applications folder.
 
 ### 1.3 Execute the Xcode 6.1.1+ Application
 
-![Execute Xcode](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_0_2.png)
+![Execute Xcode](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.03.37%20AM.png)
 
 Once you can execute the Xcode 6.1.1+ file, it will prompt you to to create/select a project.
 
