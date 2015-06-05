@@ -40,7 +40,7 @@ Once you can execute the Xcode 6.1.1+ file, it will prompt you to to create/sele
 
 ### 1.4 Create an Xcode 6.1.1+ project
 
-When selecting a project, keep in mind that it will hold all of your Objective-C projects.
+When creating a project, keep in mind that it will hold all of your Objective-C projects.
 
 ![Create project](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_0_3.png)
 
