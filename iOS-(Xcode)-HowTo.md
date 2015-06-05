@@ -93,7 +93,7 @@ The UICatalog Application running on the Simulator will finally look as follows:
 
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.18.23%20PM.png)
 
-
+<!-- 
 ## 3 Run sample implementation on Actual Device
 
 
@@ -137,3 +137,4 @@ Now Right Click project for "Context Menu" -> "Run As" -> "iOS Application"
 The UICatalog Application running on the device will look as follows:
 
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screenshot_2015-05-28-23-22-03.png)
+-->
