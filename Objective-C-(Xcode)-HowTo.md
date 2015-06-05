@@ -1,8 +1,9 @@
 ### This MAC Guide describes how to create your first Objective-C application using a Xcode 6.1.1+ IDE.
 
 In this MAC Guide, you will be covering the following topics:
-* Download, Install and Open Xcode 6.1.1+
-* Open a new project and designate a name for it
+* Download, Install and Open Xcode 6.1.1+ (on an Apple Operating System)
+* Create a project and designate a name for it
+* Paste Source Code into main.m and Run
 * Edit Source Code, then run new implementation
 
 Xcode 6.1.1+ IDEs were chosen based upon the support of current iOS devices running iOS 8.0 seen in screen shot below:
@@ -40,16 +41,16 @@ Once you can execute the Xcode 6.1.1+ file, it will prompt you to to create/sele
 
 ### 1.4 Create an Xcode 6.1.1+ project
 
-When creating a project, keep in mind that it will hold all of your Objective-C projects.
+When creating a project, keep in mind that it will hold all of your Objective-C source code.
 
-![Create project](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_0_3.png)
+![Create Xcode 6.1.1+ project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-## 2 Paste Objective-C project
+## 2 Paste Objective-C source code
 
-### 2.1 How to paste and generate a Project
+### 2.1 How to copy and paste source code
 
-The image below is a video that provides an example of how to generate a Objective-C project. 
-(CTRL + Click to open video in a new window or tab).
+The image below is a video that provides an example of how to start an Objective-C application. 
+(CMD + Click to open video in a new window or tab).
 
 [![Lawn Mower Video](http://img.youtube.com/vi/nvyoT2jpFTE/0.jpg)](http://www.youtube.com/embed/nvyoT2jpFTE?feature=player_embedded)
 
@@ -57,128 +58,56 @@ The source code from the video can be copied from section 2.2
 
 ### 2.2 Copy source code
 
-Highlight the source code below and copy it (CTRL + C or Right Click)
+Highlight the source code below and copy it (CMD + C or Right Click)
 
-       public class LawnMower {
+	#import <Foundation/Foundation.h>
+	
+	int main(int argc, const char * argv[]) {
+	    @autoreleasepool {
+	        
+	        NSLog(@"This program creates a yard to a specific size...\n");
+	        
+	        // create (length, width & area) variables for the yard and house
+	        double yardLength = 0.0, yardWidth = 0.0, yardArea = 0.0;
+	        
+	        // yardArea and houseArea calculations will be made here
+	        yardArea = (yardWidth * yardLength);
+	        
+	        // formatting for theses values will be output here
+	        NSLog(@"The area of the yard is %f\n", yardArea);
+	    }
+	    return 0;
+	}
 
-           /**
-            * The main method is the entry point to Objective-C programs.
-            * @param args The arguments sent in from the command line
-            */
-           public static void main(String[] args) {
-               System.out.println("This program creates a yard to a specific size...");
-    
-               // create (length, width & area) variables for the yard and house 
-               double yardLength = 0.0, yardWidth = 0.0, yardArea = 0.0;
-        
-               // yardArea and houseArea calculations will be made here
-               yardArea = (yardWidth * yardLength);
-        
-               // formatting for theses values will be output here
-               System.out.println("\nThe area of the yard is " + yardArea);
-           }
-       }
-See more on the main method at [Oracle's Getting Started Guide](http://docs.oracle.com/Objective-Cse/tutorial/getStarted/application/index.html).
+See more on the main method in the [Mac Developer Library](https://developer.apple.com/library/mac/documentation/General/Conceptual/MOSXAppProgrammingGuide/CoreAppDesign/CoreAppDesign.html) and the [iOS Developer Library](https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/TheAppLifeCycle/TheAppLifeCycle.html).
+
+
 ### 2.3 Paste the source code
 
-Paste the source code by right clicking in the Package Explorer and pasting the copied content.
+Paste the source code by highlighting the source code inside of main.m and pasting the copied content.
 
 ![Paste Source](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_1.png)
 
-### 2.4 First project created
 
-Your project is now generated for you in the package explorer, with the following project structure.
+### 2.4 Run the source code
 
-![First Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_1_1.png)
-
-### 2.5 Run the project
-
-Now that you have a project, you can now run your application. To start the Objective-C Application, select your project by right click on it, Then select Run-As-> Objective-C Application . You should get the following result:
+Now that you have a source code, you can now run your application. To start the Objective-C Application, select your source code by right click on it, Then select Run-As-> Objective-C Application . You should get the following result:
 
        This program creates a yard to a specific size...
        The area of the yard is 0.0
 
-## 3 Create Objective-C project
+## 3 Running the Application (As a Objective-C Programmer)
 
-### 3.1 Select Objective-C Project
-
-Select File → New → Objective-C Project and create the Objective-C project "LawnCare". The follow the example below.
-
-![Create Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_1_1.png)
-
-### 3.2 Completed Project
-
-After clicking "Finish", you will have the following project structure.
-
-![Completed Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_1_2.png)
-
-## 4 Rename (Refactor) Project
-
-### 4.1 Find the project that is to be renamed
-
-Right Click on the project's name. Then select Refactor → Rename
-
-![Refactor Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_1_2.png)
-
-
-### 4.2 Rename the Project
-
-Enter the new name that you want your project to have.
-
-![Rename Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_1_3.png)
-
-## 5 Deleting a project
-
-### 5.1 Select project to be deleted
-
-Right Click on the project's name, then select Delete.
-
-![Select Project](http://cse.spsu.edu/cslab/Tutors/Tutorials/Objective-C/template_imgs/shot_2_1.png)
-
-### 5.2 Delete the project
-
-There will be a prompt for deleting the project where you can delete it from the computer completely.
-
-![Delete Project](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_2_2.png)
-
-
-## 6 Import an existing project
-
-### 6.1 Choose import option
-
-Right Click in the Package Explorer, then select Import.
-
-![Select Package Explorer](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_2_3.png)
-
-### 6.2 Select import type
-
-Choose the option to import an Existing Project into project.
-
-![Import Option](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_2_4.png)
-
-### 6.3 Choose the folder
-
-Select the Browse button, then select the project folder that you want to import (e.g., LawnCare).
-
-![Choose Folder](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_2_5.png)
-
-### 6.4 Complete import with correct file path
-
-You will then have the directory selected where your project is, now click Finish to bring in your project under its previous project settings.
-
-![Complete Import](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_2_6.png)
-
-## 7 Running the Application (As a Objective-C Programmer)
-
-### 7.1 Edit the Source Code
+### 3.1 Edit the Source Code
 
 Adding the following changes to the existing source code and you will get an output showing a Yard Area.
 
        double yardLength = 10.0, yardWidth = 10.0, yardArea = 0.0;
 			
-### 7.2 Run the Project
+### 3.2 Run the source code
 
-To start the Objective-C Application, select your project by right click on it, Then select Run-As-> Objective-C Application . You should get the following result:
+To start the Objective-C Application, select your source code by right click on it, Then select Run-As-> Objective-C Application . You should get the following result:
 
        This program creates a yard to a specific size...
        The area of the yard is 100.0
+       
