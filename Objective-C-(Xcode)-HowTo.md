@@ -1,4 +1,6 @@
-### This MAC Guide describes how to create your first Objective-C application using the Xcode 6.1.1+ IDE. These IDEs were chosen based upon the support of current iOS devices running iOS 8.0 seen in screen shot below:
+### This MAC Guide describes how to create your first Objective-C application using the Xcode 6.1.1+ IDE.
+
+These IDEs were chosen based upon the support of current iOS devices running iOS 8.0 seen in screen shot below:
 
 ![Current iOS devices running iOS 8.0](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.24.17%20PM.png)
 
@@ -18,8 +20,9 @@ All versions of Xcode can be downloaded [here](https://developer.apple.com/downl
 
 [![Download Xcode](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.23.53%20PM.png)](https://developer.apple.com/downloads/)
 
-If you are using Mavericks, you can use [Xcode 6.1.1](http://adcdownload.apple.com/Developer_Tools/xcode_6.1.1/xcode_6.1.1.dmg).
-If you are using Yosemite, you can use the lastest (as of 06/04/15) [Xcode 6.3.2](http://adcdownload.apple.com/Developer_Tools/Xcode_6.3.2/Xcode_6.3.2.dmg).
+* If you are using Mavericks, you can use [Xcode 6.1.1](http://adcdownload.apple.com/Developer_Tools/xcode_6.1.1/xcode_6.1.1.dmg).
+
+* If you are using Yosemite, you can use the lastest (as of 06/04/15) [Xcode 6.3.2](http://adcdownload.apple.com/Developer_Tools/Xcode_6.3.2/Xcode_6.3.2.dmg).
 
 
 ### 1.2 Install the dmg file
