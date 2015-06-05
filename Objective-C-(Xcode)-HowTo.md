@@ -81,9 +81,13 @@ See more on the main method in the [Mac Developer Library](https://developer.app
 
 ### 2.2 Paste the source code
 
-Paste over the default source code by highlighting the source code inside of main.m, and pasting the copied content from above.
+Highlighting the source code inside of main.m
 
-![Paste Source](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_1.png)
+![Highlight Default Source](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.22.47%20AM.png)
+
+Paste over the default source code with the copied content from above.
+
+![Paste Source](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.22.54%20AM.png)
 
 
 ### 2.3 Run the source code
