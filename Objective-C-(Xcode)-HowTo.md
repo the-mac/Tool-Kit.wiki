@@ -17,7 +17,7 @@ If you have an Xcode that is 6.1.1+ already you can skip to section 2, where the
 
 ### 1.1 Choose your version of Xcode
 
-All versions of Xcode can be downloaded [here](https://developer.apple.com/downloads/). There are many other versions of Xcode available from Apple listed below (CTRL/CMD + Click to open all downloads in a new window or tab).
+All versions of Xcode can be downloaded [here](https://developer.apple.com/downloads/). There are many other versions of Xcode available from Apple listed below (CMD + Click to open all downloads in a new window or tab).
 
 [![Download Xcode](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.23.53%20PM.png)](https://developer.apple.com/downloads/)
 
