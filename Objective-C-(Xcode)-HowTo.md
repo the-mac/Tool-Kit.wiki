@@ -96,7 +96,7 @@ You should get the following result:
        This program creates a yard to a specific size...
        The area of the yard is 0.0
 
-## 3 Running the Application (As an Objective-C Programmer)
+## 3 Edit pasted source in main.m and run (As an Objective-C Developer)
 
 ### 3.1 Edit the Source Code
 
