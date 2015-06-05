@@ -28,15 +28,17 @@ All versions of Xcode can be downloaded [here](https://developer.apple.com/downl
 
 ### 1.2 Install the dmg file
 
-After downloading the dmg file, Install it by double clicking it
+After downloading the dmg file, Install it by double clicking it. Then drag the .app file into the Applications folder.
 
 ![Install dmg containing Xcode](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_0_1.png)
 
 ### 1.3 Execute the Xcode 6.1.1+ Application
 
+![Execute Xcode](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_0_2.png)
+
 Once you can execute the Xcode 6.1.1+ file, it will prompt you to to create/select a project.
 
-![Execute Xcode](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_0_2.png)
+![Create a project](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_0_2.png)
 
 
 ### 1.4 Create an Xcode 6.1.1+ project
