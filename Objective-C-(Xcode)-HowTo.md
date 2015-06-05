@@ -40,16 +40,15 @@ Once you can execute the Xcode 6.1.1+ file, it will prompt you to create/select 
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
+## 2 Create project, paste source code into main.m and run source
 
-### 1.4 Create an Xcode 6.1.1+ project
+### 2.1 Create an Xcode 6.1.1+ project
 
 In this case we're going to choose the "Command Line Tool" project template.
 
 ![Create Xcode 6.1.1+ project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.03.37%20AM.png)
 
-## 2 Update Default Objective-C source code
-
-### 2.1 Copy source code
+### 2.2 Copy source code
 
 Highlight the source code below and copy it (CMD + C or Right Click)
 
@@ -75,7 +74,7 @@ Highlight the source code below and copy it (CMD + C or Right Click)
 See more on the main method in the [Mac Developer Library](https://developer.apple.com/library/mac/documentation/General/Conceptual/MOSXAppProgrammingGuide/CoreAppDesign/CoreAppDesign.html) and the [iOS Developer Library](https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/TheAppLifeCycle/TheAppLifeCycle.html).
 
 
-### 2.2 Paste the source code
+### 2.3 Paste the source code
 
 Highlighting the source code inside of main.m
 
@@ -86,7 +85,7 @@ Paste over the default source code with the copied content from above.
 ![Paste Source](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.22.54%20AM.png)
 
 
-### 2.3 Run the source code
+### 2.4 Run the source code
 
 Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
 
