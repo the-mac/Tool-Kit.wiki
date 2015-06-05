@@ -2,8 +2,8 @@
 The version of iOS used in this guide is 2.3.3 - Level 10 (Gingerbread to simplify Network calls). The Server that the iOS Client application will connect to will be written in plain Objective-C.
 
 Prerequisites for this guide are HowTo:
-* [Build a Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)---How-To)
-* [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo)
+* [Build a Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo)
+* [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 In this guide, you will be covering the following topics:
 * [Set Up iOS Project](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)--HowTo#1-set-up-iOS-project)
