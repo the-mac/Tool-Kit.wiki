@@ -59,19 +59,6 @@ Double Click on UICatalog.xcodeproj
 ![Double Click](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.13.58%20PM.png)
 
 
-
-### 2.4 Fix Bug in iOS SDK Sample
-
-Finally, there is a small bug in the iOS XML file progressbar_2.xml that needs to be fixed.
-
-![Bug From iOS SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.20%20PM.png)
-
-To fix this bug you can simply replace all instances of "+iOS:" with "+" within progressbar_2.xml.
-
-![Bug Fix For UICatalog](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.36%20PM.png)
-
-
-
 ## 3 Run sample implementation on Simulator
 
 
