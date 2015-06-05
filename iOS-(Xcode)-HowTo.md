@@ -8,112 +8,55 @@ In this guide, you will be covering the following topics:
 * [Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#3-run-sample-implementation-on-Simulator)
 * [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#4-run-sample-implementation-on-actual-device)
 
-Note: If you have Xcode with the iOS 6.1 SDK already you can skip to section 2, where there is a supplementary video that shows how to use iOS Xcode in action. 
+Note: If you have Xcode with the iOS 8.0 SDK already you can skip to section 2, where there is a supplementary video that shows how to use iOS Xcode in action. 
 
 The guide concludes with running the iOS sample source code from section 2 on a hardware device.
 
 
 
-## 1 Set Up Xcode Environment for iOS
+## 1 Set Up Xcode Environment for iOS 8.0+
 
-
-
-### 1.1 Follow HowTo [Build a Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)---How-To)
+### 1.1 Follow HowTo [Build an Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)---How-To)
 Note: With this guide you can learn the basics of how to work with Xcode projects and some of its nifty features. 
 
-The most relevant section is [#1 Download, Extract and Open an Xcode Version](https://github.com/cdm2012/Hello-World/wiki/Hello-Objective-C#1-download-extract-and-open-an-Xcode-version), and the remaining sections help to familiarize with Xcode.
+The most relevant section is [#1 Download, Extract and Open an Xcode Version](#), and the remaining sections help to familiarize with Xcode.
 
 
 
-### 1.2 Add iOS SDK
+## 2 Import UICatalog Sample project from iOS Developer Library
 
-To add the ADT SDK to Xcode:
+### 2.0 Download UICatalog Sample from iOS Developer Library
 
-* Start Xcode, then select Help > Install New Software.
-
-* Click Add, in the top-right corner.
-
-* In the Add Repository dialog that appears, enter "ADT SDK" for the Name and the following URL for the 
-
-URL:
-
-`https://dl-ssl.google.com/iOS/Xcode/`
-
-Note: The iOS Developer Tools update site requires a secure connection. Make sure the update site URL you enter starts with HTTPS.
-Click OK.
-
-* In the Available Software dialog, select the checkbox next to Developer Tools and click Next.
-
-* In the next window, you'll see a list of the tools to be downloaded. Click Next.
-
-* Read and accept the license agreements, then click Finish.
-
-If you get a security warning saying that the authenticity or validity of the software can't be established, click OK.
-
-* When the installation completes, restart Xcode.
-
-Note: Check out [Installing the Xcode SDK](http://developer.iOS.com/sdk/installing/installing-adt.html) for more detail on this configuration process (or for troubleshooting).
-
-
-
-## 2 Import API Demos Sample project from iOS SDK
-
-
-
-### 2.0 Download API Demos Sample from iOS 2.3 SDK
-
-The image below links to a video that provides an example of how to import an iOS SDK sample. 
+The image below links to a video that provides an example of how to import an iOS Developer Library sample. 
 (CTRL + Click to open video in a new window or tab).
 
-[![Download/Import API Demos Sample](http://share.gifyoutube.com/Ke0qrp.gif)](http://www.youtube.com/embed/YeG9A0RBy2I?feature=player_embedded)
+[![Download/Import UICatalog Sample](http://share.gifyoutube.com/Ke0qrp.gif)](http://www.youtube.com/embed/YeG9A0RBy2I?feature=player_embedded)
 
 The steps from the video can be followed in section 2.1+
 
 
 
-### 2.1 Open SDK Manager
+### 2.1 Open iOS Developer Library
 
-Click the icon on the Menu bar that resembles a Box (with an iOS in it).
+Search for UIKit Controls and then click the result in Google (titled "UICatalog: Creating and Customizing UIKit Controls").
 
-![Open SDK Manager](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Search for UIKit](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.09.03%20PM.png)
 
-Then click "Deselect All" on the bottom center of SDK Manager, to only download the needed content.
+Then click "Download Sample Code" on the top left of Developer Library page, to download the needed content.
 
-![Deselect All](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.18.40%20AM.png)
-
-
-
-### 2.2 Download Samples from iOS Version 2.3
-
-The SDK Manager will open and you can then select "Samples For SDK" under "iOS 2.3.3 (API 10)".
-
-Note: If you do not have "iOS 2.3.3 (API 10)", "SDK Platform" you will need it as well for the sample to work.
-
-![Select Samples](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.09.20%20AM.png)
-
-Click "Install 1 Package" on the bottom right of SDK Manager, or "Install 2 Packages" if adding "SDK Platform".
-
-![Install 1 Package](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.16.07%20AM.png)
+![Download Sample Code](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.11.56%20PM.png)
 
 
 
-### 2.3 Select API Demos Sample from Version 2.3
+### 2.2 Open Objective-C UICatalog Sample
 
-Create New iOS Sample Project, under the other category
+Extract New iOS Sample Project under a folder of your choosing, and in the extracted folder "UICatalogCreatingandCustomizingUIKitControlsObj-CandSwift" Select the Objective-C sample
 
-![New iOS Sample Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.30.42%20PM.png)
+![New iOS Sample Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.13.37%20PM.png)
 
-In the Wizard options select "iOS Sample Project"
+Double Click on UICatalog.xcodeproj
 
-![Wizard options](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectiOSSampleProject.png)
-
-Select the SDK Version 2.3 for its samples
-
-![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectBuildTarget.png)
-
-Select API Demos from the list of 2.3 samples
-
-![Select API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectSample.png)
+![Double Click](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.13.58%20PM.png)
 
 
 
@@ -125,7 +68,7 @@ Finally, there is a small bug in the iOS XML file progressbar_2.xml that needs t
 
 To fix this bug you can simply replace all instances of "+iOS:" with "+" within progressbar_2.xml.
 
-![Bug Fix For API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.36%20PM.png)
+![Bug Fix For UICatalog](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.36%20PM.png)
 
 
 
@@ -133,69 +76,43 @@ To fix this bug you can simply replace all instances of "+iOS:" with "+" within 
 
 
 
-### 3.0 Run API Demos Sample from iOS 2.3 SDK on Simulator
+### 3.0 Run UICatalog Sample from iOS 2.3 SDK on Simulator
 
 The image below links to a video that provides an example of how to run an iOS SDK sample. (CTRL + Click to open video in a new window or tab).
 
-[![Run API Demos](http://share.gifyoutube.com/v9Dgaa.gif)](http://www.youtube.com/embed/7YkEVkkWJ_w?feature=player_embedded)
+[![Run UICatalog](http://share.gifyoutube.com/v9Dgaa.gif)](http://www.youtube.com/embed/7YkEVkkWJ_w?feature=player_embedded)
 
 The steps from the video can be followed in section 3.1+
 
 
+### 3.1 Starting Simulator and Running UICatalog
 
-### 3.1 Create the Simulator
+The Simulators are ready to be started for the UICatalog App, but you need to select which one you would like to use:
 
-Click the icon on the Menu bar that resembles a phone (with an iOS inside of it).
+![Run UICatalog](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.15.47%20PM.png)
 
-![Create the Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.45.51%20PM.png)
+Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
 
-The AVD Manager will open and you can then select "Create" on the top right of dialog.
+![Build and Run](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.16.14%20PM.png)
 
-![Create](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.46.18%20PM.png)
+The UICatalog Application running on the Simulator will currently look as follows:
 
-Note: If you do not have "iOS 2.3.3 (API 10)" or higher, "SDK Platform" you will need it for the Simulator to run the sample.
-
-
-
-You will now see the "Create new iOS Virtual Device (AVD)".
-
-![Create new iOS Virtual Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.44.52%20PM.png)
+![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.17.33%20PM.png)
 
 
-You will then fill in details for the AVD, please take note of the defaults used in example.
+### 3.2 Resizing/Scaling the Simulator
 
-![iOS Virtual Device Details](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.04%20PM.png)
+The Simulator may be a bit larger than expected, so you can resize it as follows:
 
-Once the details are fill into the device, you can then start the Simulator.
+![Scaling Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.28.17%20PM.png)
 
-### 3.2 Starting the Simulator
+The new Simulator size may be suitable to your needs, but you can always go back and change it again:
 
-After selecting the Simulator that you created, click the Start button on the right hand side of the AVD Manager.  
+![Scaling Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.17.48%20PM.png)
 
-![Starting the Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.26%20PM.png)
+The API Demos Application running on the Simulator will finally look as follows:
 
-There will be another dialog titled "Launch Options" that will show, but you can simply press "Launch" to start the Simulator.
-
-![Launch the Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.52%20PM.png)
-
-The Simulator will launch and load (for the next minute roughly).
-
-![Loading Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.48.22%20PM.png)
-
- 
-
-### 3.3 Run API Demos sample on Simulator
-
-The Simulator is now ready for the API Demos App, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
-
-![Run API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.49.13%20PM.png)
-
-Now Right Click project for "Context Menu" -> "Run As" -> "iOS Application"
-
-The API Demos Application running on the Simulator will look as follows:
-
-![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.50.01%20PM.png)
-
+![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.18.23%20PM.png)
 
 
 ## 4 Run sample implementation on Actual Device
@@ -230,14 +147,14 @@ After returning to the previous screen to find Developer options at the bottom, 
 Note: Check out [Using Hardware Devices](http://developer.iOS.com/tools/device.html#developer-device-options) for more detail on this configuration process (or for troubleshooting).
 
 
-### 4.2 Run API Demos sample on Device
+### 4.2 Run UICatalog sample on Device
 
-The device is now ready for the API Demos App, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
+The device is now ready for the UICatalog App, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
 
-![Run API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.49.13%20PM.png)
+![Run UICatalog](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.49.13%20PM.png)
 
 Now Right Click project for "Context Menu" -> "Run As" -> "iOS Application"
 
-The API Demos Application running on the device will look as follows:
+The UICatalog Application running on the device will look as follows:
 
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screenshot_2015-05-28-23-22-03.png)
