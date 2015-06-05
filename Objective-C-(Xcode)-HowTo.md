@@ -92,7 +92,12 @@ Paste over the default source code with the copied content from above.
 
 ### 2.3 Run the source code
 
-Now that you have a source code, you can now run your application. To start the Objective-C Application, select your source code by right click on it, Then select Run-As-> Objective-C Application . You should get the following result:
+
+Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
+
+![Build and Run](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%201.26.35%20AM.png)
+
+You should get the following result:
 
        This program creates a yard to a specific size...
        The area of the yard is 0.0
