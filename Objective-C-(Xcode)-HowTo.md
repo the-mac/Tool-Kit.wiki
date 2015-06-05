@@ -1,4 +1,4 @@
-### This MAC Guide describes how to create your first Objective-C application using a Xcode 6.1.1+ IDE.
+### This MAC Guide describes how to create your first Objective-C application using an Xcode 6.1.1+ IDE.
 
 In this MAC Guide, you will be covering the following topics:
 * [Download, Install and Open Xcode 6.1.1+ (on an Apple Operating System)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#1-download-install-and-open-an-xcode-611-version)
@@ -12,11 +12,11 @@ Xcode 6.1.1+ IDEs were chosen based upon current support of iOS devices (running
 If you have an Xcode that is 6.1.1+ already, you can skip to section 2 where it shows how to use an Xcode 6.1.1+ IDE in action. The guide concludes with editing the Objective-C source code from section 2 and running with a new implementation.
 
 ## 1 Download, Install and Open an Xcode 6.1.1+ Version
-By default, Xcode development is done on an Apple device. This guide was completed using OSX 10.9.4 using Xcode 6.1.1. As a side note, there are [alternative](https://blog.udemy.com/xcode-on-windows/) means to creating source code for apple devices.
+By default, Xcode development is done on an Apple device. This guide was completed using OSX 10.9.4 with Xcode 6.1.1. As a side note, there are [alternative](https://blog.udemy.com/xcode-on-windows/) means to building source code for apple devices.
 
 ### 1.1 Choose your version of Xcode
 
-All versions of Xcode can be downloaded [here](https://developer.apple.com/downloads/). There are many other versions of Xcode available from Apple listed below (CMD + Click to open all downloads in a new window or tab).
+All versions of Xcode can be downloaded [here](https://developer.apple.com/downloads/). There are many other versions of Xcode available from Apple listed behind the site linked below (CMD + Click to open all downloads in a new window or tab).
 
 [![Download Xcode](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.23.53%20PM.png)](https://developer.apple.com/downloads/)
 
@@ -24,7 +24,7 @@ All versions of Xcode can be downloaded [here](https://developer.apple.com/downl
 
 * If you are using Yosemite, you can use the lastest (as of 06/04/15) [Xcode 6.3.2](http://adcdownload.apple.com/Developer_Tools/Xcode_6.3.2/Xcode_6.3.2.dmg).
 
-If developing for the iPhone 6 and iPhone 6 plus, you will need at least version 8.0 of iOS (see iOS devices graphic above), regardless of what device the source is written on.
+If developing for the iPhone 6 and iPhone 6 plus, you will need at least version 8.0 of iOS (see iOS devices graphic above), regardless of what OS the source is written on.
 
 ### 1.2 Install the dmg file
 
@@ -32,11 +32,11 @@ After downloading the dmg file, Install it by double clicking it.
 
 ![Install dmg containing Xcode](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.55.14%20AM.png)
 
-Then drag the .app file into the Applications folder.
+Then drag the Xcode.app file into the Applications folder.
 
 ![Drag dmg to Applications](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.56.16%20AM.png)
 
-### 1.3 Execute the Xcode 6.1.1+ Application
+### 1.3 Execute the Xcode.app (6.1.1+) Application
 
 Once you can execute the Xcode 6.1.1+ file, it will prompt you to create/select a project.
 
@@ -46,7 +46,7 @@ Once you can execute the Xcode 6.1.1+ file, it will prompt you to create/select 
 
 ### 2.1 Create an Xcode 6.1.1+ project
 
-In this case we're going to choose the "Command Line Tool" project template.
+In this case we're going to choose the OSX Application, "Command Line Tool" project template.
 
 ![Create Xcode 6.1.1+ project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.03.37%20AM.png)
 
@@ -102,7 +102,7 @@ You should get the following result:
 
 ### 3.1 Edit the Source Code
 
-Adding the following changes to the existing source code and you will get an output showing a Yard Area.
+Add the following changes to the pasted source code and you will get an output showing a new Yard Area.
 
        double yardLength = 10.0, yardWidth = 10.0, yardArea = 0.0;
 			
