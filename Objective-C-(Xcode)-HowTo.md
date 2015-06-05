@@ -45,11 +45,9 @@ Once you can execute the Xcode 6.1.1+ file, it will prompt you to create/select 
 
 ### 1.4 Create an Xcode 6.1.1+ project
 
-When creating a project, keep in mind that it will hold all of your Objective-C source code.
+In this case we're going to choose the "Command Line Tool" project template.
 
 ![Create Xcode 6.1.1+ project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.03.37%20AM.png)
-
-In this case we're going to choose the "Command Line Tool" project template.
 
 ## 2 Update Default Objective-C source code
 
