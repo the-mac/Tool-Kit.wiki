@@ -28,9 +28,13 @@ All versions of Xcode can be downloaded [here](https://developer.apple.com/downl
 
 ### 1.2 Install the dmg file
 
-After downloading the dmg file, Install it by double clicking it. Then drag the .app file into the Applications folder.
+After downloading the dmg file, Install it by double clicking it.
 
-![Install dmg containing Xcode](http://cse.spsu.edu/cslab/tutors/Tutorials/Objective-C/template_imgs/shot_0_0_1.png)
+![Install dmg containing Xcode](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.55.14%20AM.png)
+
+Then drag the .app file into the Applications folder.
+
+![Drag dmg to Applications](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-05%20at%2012.56.16%20AM.png)
 
 ### 1.3 Execute the Xcode 6.1.1+ Application
 
