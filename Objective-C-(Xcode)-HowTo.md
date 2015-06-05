@@ -51,7 +51,7 @@ When creating a project, keep in mind that it will hold all of your Objective-C 
 
 In this case we're going to choose the "Command Line Tool" project template.
 
-## 2 Update Objective-C source code
+## 2 Update Default Objective-C source code
 
 ### 2.1 Copy source code
 
