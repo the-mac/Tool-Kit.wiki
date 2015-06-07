@@ -5,7 +5,7 @@ In this MAC Guide, you will be covering the following topics:
 * [Create project, paste source code into main.m and run source](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#2-create-project-paste-source-code-into-mainm-and-run-source)
 * [Edit pasted source in main.m and run (as Objective-C Developer)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#3-edit-pasted-source-in-mainm-and-run-as-an-objective-c-developer)
 
-Xcode 6.1.1+ IDEs were chosen based upon current support of iOS devices (running iOS 8.0) in graphic below:
+Xcode 6.1.1+ IDEs were chosen based upon current support of iOS devices (running iOS 8.0) in graphic below (click graphic to see [List of iOS Devices](http://en.wikipedia.org/wiki/List_of_iOS_devices)):
 
 [![Current iOS devices running iOS 8.0](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.24.17%20PM.png)](http://en.wikipedia.org/wiki/List_of_iOS_devices)
 
