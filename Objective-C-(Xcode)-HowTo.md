@@ -7,7 +7,7 @@ In this MAC Guide, you will be covering the following topics:
 
 Xcode 6.1.1+ IDEs were chosen based upon current support of iOS devices (running iOS 8.0) in graphic below:
 
-![Current iOS devices running iOS 8.0](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.24.17%20PM.png)
+[![Current iOS devices running iOS 8.0](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%2011.24.17%20PM.png)](http://en.wikipedia.org/wiki/List_of_iOS_devices)
 
 If you have an Xcode that is 6.1.1+ already, you can skip to section 2 where it shows how to use an Xcode 6.1.1+ IDE in action. The guide concludes with editing the Objective-C source code from section 2 and running with a new implementation.
 
