@@ -93,19 +93,19 @@ The UICatalog Application running on the Simulator will finally look as follows:
 
 Connect your device with the USB cable, then start iTunes on your Windows or Mac.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.35%20PM)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.35%20PM.png)
 
 Now select your iPhone, iPad or iPod under the Devices icon which is on the top.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.26.32%20PM)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.26.32%20PM.png)
 
 Click your Device Name like “Christopher's iPhone” and ensure the Summary Option is selected.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.29.04%20PM)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.29.04%20PM.png)
 
 In the Content Pane (to the right) you will find Serial Number. Click on “Serial Number”.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.30.08%20PM)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.30.08%20PM.png)
 
 Note: After clicking ‘Serial Number’ it changes to “UDID” and displays the number you will need to copy.
 
