@@ -27,15 +27,21 @@ Once you can execute the Xcode 6.1.1+ file, it will prompt you to create/select 
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-Select the "Create a new Xcode Project" option. The select under the iOS section "Application", next select "Single View Application". Finally provide an "App Name" in the box labeled Product Name and ensure the Language selected is "Swift" and the Devices set to iPhone.
+Select the "Create a new Xcode Project" option. 
+
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.43%20AM.png)
 
-Click Next to move on to selecting a location for the Application source code.
+Then select under the iOS section "Application", next select "Single View Application".
+
+
+![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.31.35%20AM.png)
+
+Finally provide an "App Name" in the box labeled Product Name and ensure the Language selected is "Swift" and the Devices set to iPhone.
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.25.10%20AM)
 
-Press "Create", and this then creates the following directory structure.
+Click Next to move on to selecting a location for the Application source code. Press "Create", and this then creates the following directory structure.
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.12.06%20PM.png)
 
