@@ -107,44 +107,36 @@ In the Content Pane (to the right) you will find Serial Number. Click on “Seri
 
 ![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.30.08%20PM)
 
-After clicking ‘Serial Number’ it changes to “UDID” and displays the number you will need to copy.
+Note: After clicking ‘Serial Number’ it changes to “UDID” and displays the number you will need to copy.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
-
-Then copy (Ctrl + C on Windows and Command + C on Mac) the 40-digit UDID.
-
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
-
-Finally, paste into an email to: The iOS developer that contacted you!
-
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+Next you will copy (Ctrl + C on Windows and Command + C on Mac) the 40-digit UDID.
 
 ### 3.2 Add Device Online
 
 Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/device/deviceCreate.action?formID=41428256), to access iOS Developer Devices.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
 
 Then add a device UDID to the list:
 
-![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/build-number.jpg)
+![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
 
 ### 3.3 Add Device To Profile
 
 Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/profile/profileList.action), to access iOS Developer Profiles.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
 
 Then add a device UDID to the profile:
 
-![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/build-number.jpg)
+![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
 
 Your device is now development ready, and you can run the project.
 
 Note: Check out [Launching Your App on Devices](https://developer.apple.com/library/mac/documentation/IDEs/Conceptual/AppDistributionGuide/LaunchingYourApponDevices/LaunchingYourApponDevices.html) for more detail on this configuration process (or for troubleshooting).
 
 
-### 3.2 Run UICatalog sample on Device
+### 3.4 Run UICatalog sample on Device
 
 Device is now ready to be started for the UICatalog App, but you need to select it from the device list:
 
