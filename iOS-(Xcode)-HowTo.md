@@ -122,9 +122,9 @@ Then add a device UDID to the list:
 ![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
 
 ### 3.3 Follow Apple's [Maintaining Your Signing Identities and Certificates](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html) Guide
-Note: With this guide you can learn the basics of how to Code sign your app lets users trust that your app has been created by a source known to Apple and that it hasn’t been tampered with.
+Note: With this guide you can learn the basics of how to code sign your app, letting users trust that your app has been created by a source known to Apple and that it hasn’t been tampered with.
 
-The most relevant section is [#1 Download, Install and Open an Xcode 6.1.1+ Version](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#1-download-install-and-open-an-xcode-611-version), and the remaining sections help to familiarize with Xcode.
+The most relevant section are [Viewing Signing Identities and Provisioning Profiles](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html#//apple_ref/doc/uid/TP40012582-CH31-SW4) and [Requesting Signing Identities](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html#//apple_ref/doc/uid/TP40012582-CH31-SW6), and the remaining sections help to familiarize with Xcode.
 
 ### 3.4 Add Device To Profile - For Beta Testing
 
