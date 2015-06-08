@@ -143,17 +143,9 @@ Then add a device UDID to the profile:
 
 ![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/build-number.jpg)
 
-Build Number
+Your device is now development ready, and you can now run the project.
 
-* Tap on the "Build number" seven times (sounds funny, I know).
-
-![Developer options](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/developer-options.jpg)
-
-Developer options is now turned on. You will find it in the Settings (the previous menu) usually right above "About phone".
-
-After returning to the previous screen to find Developer options at the bottom, enter "Developer Options" and Enable debugging over USB.
-
-Note: Check out [Using Hardware Devices](http://developer.iOS.com/tools/device.html#developer-device-options) for more detail on this configuration process (or for troubleshooting).
+Note: Check out [Launching Your App on Devices](https://developer.apple.com/library/mac/documentation/IDEs/Conceptual/AppDistributionGuide/LaunchingYourApponDevices/LaunchingYourApponDevices.html) for more detail on this configuration process (or for troubleshooting).
 
 
 ### 3.2 Run UICatalog sample on Device
