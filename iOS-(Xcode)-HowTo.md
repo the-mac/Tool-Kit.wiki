@@ -122,7 +122,7 @@ Next you will copy (Ctrl + C on Windows and Command + C on Mac) the 40-digit UDI
 
 Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/device/deviceCreate.action?formID=41428256), to access iOS Developer Devices.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%206.21.12%20PM.png)
+![Developer Devices](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%206.21.12%20PM.png)
 
 Then add a device UDID to the list:
 
@@ -132,11 +132,11 @@ Then add a device UDID to the list:
 
 Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/profile/profileList.action), to access iOS Developer Profiles.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#.png)
+![Developer Profiles](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%206.29.05%20PM.png)
 
-Then add a device UDID to the profile:
+There will be a few steps involving the selection of the App ID that you chose in Xcode Settings and the Certificate generated (in [Step 3.1](https://github.com/the-mac/Tool-Kit/wiki/iOS-%28Xcode%29-HowTo#31-follow-apples-maintaining-your-signing-identities-and-certificates-guide)), but once completed we get to select the device UDID(s) to add to the profile:
 
-![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#.png)
+![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%206.37.47%20PM.png)
 
 Your device is now development ready, and you can run the project.
 
