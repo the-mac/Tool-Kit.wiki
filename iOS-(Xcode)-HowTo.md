@@ -143,7 +143,7 @@ Then add a device UDID to the profile:
 
 ![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/build-number.jpg)
 
-Your device is now development ready, and you can now run the project.
+Your device is now development ready, and you can run the project.
 
 Note: Check out [Launching Your App on Devices](https://developer.apple.com/library/mac/documentation/IDEs/Conceptual/AppDistributionGuide/LaunchingYourApponDevices/LaunchingYourApponDevices.html) for more detail on this configuration process (or for troubleshooting).
 
