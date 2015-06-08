@@ -739,10 +739,10 @@ Note: With this guide you can learn the basics of how to run Objective-C TCP Ser
 * Communicates using the I/O Streams via client by reading/writing from/to socket.
 
 
-### 7.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#4-run-sample-implementation-on-actual-device)
+### 7.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#3-run-sample-implementation-on-actual-device)
 Note: With this guide you can learn the basics of how to run iOS Xcode projects and some other nifty features.
 
-The most relevant section is [#4.2 Run API Demos sample on Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#42-run-api-demos-sample-on-device), and the remaining sections help to familiarize with iOS and Xcode.
+All sections are relevant because of how Apple devices are set up for Developers, but if you already have a registered device then [#3.5 Run UICatalog sample on Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#35-run-uicatalog-sample-on-device) is most relevant.
 
 
 ### 7.4 Run Client application on Device
