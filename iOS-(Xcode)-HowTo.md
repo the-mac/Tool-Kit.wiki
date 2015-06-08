@@ -160,4 +160,4 @@ The device is now ready for the UICatalog App, so you can go to the "Product" Me
 
 The UICatalog Application running on the device will look as follows:
 
-![Running on Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screenshot_2015-05-28-23-22-03.png)
+![Running on Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/IMG_0001.PNG)
