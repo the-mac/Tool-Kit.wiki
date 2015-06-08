@@ -159,4 +159,3 @@ Now Right Click project for "Context Menu" -> "Run As" -> "iOS Application"
 The UICatalog Application running on the device will look as follows:
 
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screenshot_2015-05-28-23-22-03.png)
--->
