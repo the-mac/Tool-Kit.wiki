@@ -83,7 +83,7 @@ Select an UITextView from the Object Library to the Xib file.
 
 The Xib files are normally embedded in the "Main.storyboard" file of the iOS project.
 
-Note: While "Main.storyboard" will contain default ViewController Xib files, they can also contain custom ViewController Xib files. In Objective-C you can access the Xib files anywhere in your application, including other Storyboards or Applications, which makes them high reusable.
+Note: While "Main.storyboard" will contain default ViewController Xib files, they can also contain custom ViewController Xib files. Also, in Objective-C you can access the Xib files anywhere in your application, including other Storyboards or Applications, which makes them high reusable.
 
 
 ## 2 Run the template project on an Simulator
