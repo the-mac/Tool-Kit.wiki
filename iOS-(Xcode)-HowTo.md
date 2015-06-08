@@ -91,27 +91,23 @@ The UICatalog Application running on the Simulator will finally look as follows:
 
 ###3.1 Find the UDID of iPhone, iPad or iPod Touch
 
-Connect your device with the USB cable.
+Connect your device with the USB cable, then start iTunes on your Windows or Mac.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.35%20PM)
 
-Start iTunes on your Windows or Mac.
+Now select your iPhone, iPad or iPod under the Devices icon which is on the top.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.26.32%20PM)
 
-Now select your iPhone or iPod under the Devices menu which is on the left side.
+Click your Device Name like “Christopher's iPhone” and ensure the Summary Option is selected.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.29.04%20PM)
 
-Click your Device Name like “Samrat iPod” and open the Summary Tab.
+In the Content Pane (to the right) you will find Serial Number. Click on “Serial Number”.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.30.08%20PM)
 
-In the Summary Tab you will find Serial Number. Click on “Serial Number”.
-
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
-
-After clicking ‘Serial Number’ it changes to “Identifier (UDID)” and displays the UDID.
+After clicking ‘Serial Number’ it changes to “UDID” and displays the number you will need to copy.
 
 ![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
 
