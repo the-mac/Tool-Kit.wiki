@@ -124,6 +124,8 @@ Then add a device UDID to the list:
 ### 3.3 Follow Apple's [Maintaining Your Signing Identities and Certificates](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html) Guide
 Note: With this guide you can learn the basics of how to code sign your app, letting users trust that your app has been created by a source known to Apple and that it hasn’t been tampered with.
 
+**KEEP IN MIND** This step requires a [License To Publish](https://developer.apple.com/programs/ios/) with Apple through [iTunes Connect](https://itunesconnect.apple.com/WebObjects/iTunesConnect.woa).
+
 The most relevant section are [Viewing Signing Identities and Provisioning Profiles](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html#//apple_ref/doc/uid/TP40012582-CH31-SW4) and [Requesting Signing Identities](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html#//apple_ref/doc/uid/TP40012582-CH31-SW6), and the remaining sections help to familiarize with App Distribution Guidelines.
 
 ### 3.4 Add Device To Profile - For Beta Testing
