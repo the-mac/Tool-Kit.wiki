@@ -111,7 +111,7 @@ Note: After clicking ‘Serial Number’ it changes to “UDID” and displays t
 
 Next you will copy (Ctrl + C on Windows and Command + C on Mac) the 40-digit UDID.
 
-### 3.2 Add Device Online
+### 3.2 Add Device Online - For Beta Testing
 
 Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/device/deviceCreate.action?formID=41428256), to access iOS Developer Devices.
 
@@ -121,7 +121,7 @@ Then add a device UDID to the list:
 
 ![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
 
-### 3.3 Add Device To Profile
+### 3.3 Add Device To Profile - For Beta Testing
 
 Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/profile/profileList.action), to access iOS Developer Profiles.
 
