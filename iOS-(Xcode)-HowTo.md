@@ -123,19 +123,23 @@ Finally, paste into an email to: The iOS developer that contacted you!
 
 ![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
 
-### 3.2 Enabling On-Device Developement
+### 3.2 Add Device Online
 
-To access iOS Developer Profiles, open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/profile/profileList.action). Then add a device UDID to the profile: 
-
-To enable it, you can go to System Settings (where you can set date and time settings).
-
-* Scroll to the bottom and click on "About phone".
+Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/profile/profileList.action), to access iOS Developer Profiles.
 
 ![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
 
-About Phone
+Then add a device UDID to the profile:
 
-* In the list displayed, find the heading called "Build number". It is usually at the bottom of the list.
+![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/build-number.jpg)
+
+### 3.3 Add Device To Profile
+
+Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/profile/profileList.action), to access iOS Developer Profiles.
+
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+
+Then add a device UDID to the profile:
 
 ![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/build-number.jpg)
 
