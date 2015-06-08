@@ -47,10 +47,17 @@ Press "Create", and this then creates the following directory structure.
 
 ### 1.2 Set Up NetworkClient file
 
-Create class by the name "NetworkClient", and it will generate the NetworkClient.h and NetworkClient.m files.
+Rename the "ViewController.h" to "NetworkClient.h" by right clicking on the @interface name and select the Refactor -> Rename option.
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSXMLFile.png)
 
+It will prompt you that you will be changing the related files names as well.
+
+![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSXMLFile.png)
+
+Verify that the Story Board has a refernce to the ViewController class named "NetworkClient".
+
+![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSXMLFile.png)
 
 ## 2 Run the template project on an Simulator
 
