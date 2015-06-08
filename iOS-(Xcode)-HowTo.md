@@ -125,11 +125,11 @@ Finally, paste into an email to: The iOS developer that contacted you!
 
 ### 3.2 Add Device Online
 
-Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/profile/profileList.action), to access iOS Developer Profiles.
+Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/device/deviceCreate.action?formID=41428256), to access iOS Developer Devices.
 
 ![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
 
-Then add a device UDID to the profile:
+Then add a device UDID to the list:
 
 ![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/build-number.jpg)
 
