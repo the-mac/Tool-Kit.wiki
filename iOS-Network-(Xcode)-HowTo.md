@@ -51,20 +51,39 @@ Create class by the name "NetworkClient", and it will generate the NetworkClient
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSXMLFile.png)
 
+### 1.3 Follow HowTo [Design an Interface Builder UI (in Xcode)](#)
+Note: With this guide you can learn the basics of how to work with Xcode Interface Builder and some of its nifty features.
+
+The most relevant section is [#1 Inserting objects, and Setting Constraints](#), and the remaining sections help to familiarize with Xcode.
 
 
-### 1.3 Set up the NetworkClient.xib file (inside the Interface Builder)
+### 1.4 Set up the NetworkClient.xib file (inside the Interface Builder)
 
-![Set up the NetworkClient xib](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSXMLFile.png)
+![Set up the NetworkClient xib](#)
 
-Select LinearLayout as the type of layout file to create, and name the file main.
+Select an UIEditText from the Object Library to the Xib file.
 
-![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSXMLFile2.png)
+![Drag UIEditText out to XIB](#)
 
-This file is created in the "res/layout/" folder of the iOS project.
+Select an UIBUtton from the Object Library to the Xib file.
 
-Note: While "res" contains structured values which are known to the iOS platform (can be referenced using the generated R.layout.*) the directory "assets" can be used to store any kind of data. In Objective-C you can access the assets folder data via the AssetsManager using the method getAssets().
+![Drag UIBUtton out to XIB](#)
 
+Select an UIEditText from the Object Library to the Xib file.
+
+![Drag UIEditText out to XIB](#)
+
+Select an UIBUtton from the Object Library to the Xib file.
+
+![Drag UIBUtton out to XIB](#)
+
+Select an UITextView from the Object Library to the Xib file.
+
+![Drag UITextView out to XIB](#)
+
+The Xib files are normally embedded in the "Main.storyboard" file of the iOS project.
+
+Note: While "Main.storyboard" will contain default ViewController Xib files, they can also contain custom ViewController Xib files. In Objective-C you can access the Xib files anywhere in your application, including other Storyboards or Applications, which makes them high reusable.
 
 
 ## 2 Run the template project on an Simulator
