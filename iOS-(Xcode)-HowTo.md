@@ -122,21 +122,21 @@ Next you will copy (Ctrl + C on Windows and Command + C on Mac) the 40-digit UDI
 
 Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/device/deviceCreate.action?formID=41428256), to access iOS Developer Devices.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%206.21.12%20PM.png)
 
 Then add a device UDID to the list:
 
-![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
+![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%206.24.08%20PM.png)
 
 ### 3.4 Add Device To Profile - For Beta Testing
 
 Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/profile/profileList.action), to access iOS Developer Profiles.
 
-![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#.png)
 
 Then add a device UDID to the profile:
 
-![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
+![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#.png)
 
 Your device is now development ready, and you can run the project.
 
