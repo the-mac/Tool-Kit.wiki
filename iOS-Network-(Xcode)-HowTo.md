@@ -785,6 +785,6 @@ The Client Application running on the device will look as follows:
 
 Note: The IP Address that shows in the ipBox after starting the client is the client's IP Address. With both the Client and Server on the same Wifi Network the IP Address prefix (i.e, 192.168.5.* OR 10.0.0.*) will be the same.
 
-To complete the Client/Server guide follow HowTo [Build a Objective-C Server Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-Server-(Xcode)---HowTo)
+To complete the Client/Server guide follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
 Once again, the source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guide%20-%20Networking/iOS%20Client.zip).
