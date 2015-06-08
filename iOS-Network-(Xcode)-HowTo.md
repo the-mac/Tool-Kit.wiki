@@ -51,13 +51,29 @@ Create class by the name "NetworkClient", and it will generate the NetworkClient
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSXMLFile.png)
 
-### 1.3 Follow HowTo [Design an Interface Builder UI (in Xcode)](#)
+
+## 2 Run the template project on an Simulator
+
+
+### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo)
+
+Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
+
+The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#3-run-sample-implementation-on-Simulator), and the remaining sections help to familiarize with iOS projects in Xcode.
+
+Once you have a working Simulator, you can start the iOS Application. First select your project, or right click on it, then select Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. You should get a blank screen, but the application will run.
+
+
+
+## 3 Set up the Front End (UI Configuration)
+
+### 3.1 Follow HowTo [Design an Interface Builder UI (in Xcode)](#)
 Note: With this guide you can learn the basics of how to work with Xcode Interface Builder and some of its nifty features.
 
 The most relevant section is [#1 Inserting objects, and Setting Constraints](#), and the remaining sections help to familiarize with Xcode.
 
 
-### 1.4 Set up the NetworkClient.xib file (inside the Interface Builder)
+### 3.2 Set up the NetworkClient.xib file (inside the Interface Builder)
 
 ![Set up the NetworkClient xib](#)
 
@@ -84,74 +100,6 @@ Select an UITextView from the Object Library to the Xib file.
 The Xib files are normally embedded in the "Main.storyboard" file of the iOS project.
 
 Note: While "Main.storyboard" will contain default ViewController Xib files, they can also contain custom ViewController Xib files. Also, in Objective-C you can access the Xib files anywhere in your application, including other Storyboards or Applications, which makes them high reusable.
-
-
-## 2 Run the template project on an Simulator
-
-
-### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo)
-
-Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
-
-The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#3-run-sample-implementation-on-Simulator), and the remaining sections help to familiarize with iOS projects in Xcode.
-
-Once you have a working Simulator, you can start the iOS Application. First select your project, or right click on it, then select Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. You should get a blank screen, but the application will run.
-
-
-
-## 3 Set up the Front End (UI Configuration)
-
-
-### 3.1 Open XML Values File
-iOS allows you to create attributes for all types of resources such as strings, colors and more. These attributes can be used throughout your UI definitions via XML or in Objective-C source code.
-
-Select the file "res/values/strings.xml" and once you have opened strings.xml you can press "Add" (which is on the Design tab that opens by default).
-
-![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_3.png)
-
-Select "String" from the Resource options.
-
-![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_6.png)
-
-Then enter "connect_prompt" as the name and "Start the client by pressing the connect button" as the value (for your new string).
-
-![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_7.png)
-
-Now you can add the following "String" attributes to your string resources.
-
-#### Table 1. String Attributes
-Name  | Value
-------------- | -------------
-send_prompt	 | Enter your message then press the send button
-ip_address	 | IP Address
-message_prompt	 | Say something...
-device_ip	 | Device\'s IP Address:
-server_ip	 | Server\'s IP Address:
-connnect	 | Connect
-disconnnect	 | Disconnect
-send	 | Send
-
-Note: String attributes can be translated and placed in the application, and by simply changing the region of the phone the language changes to to your prepared translations.
-
-Switch to the XML representation and validate the values.
-
-	<?xml version="1.0" encoding="utf-8"?>
-	<resources>
-	
-	    <string name="hello">Hello World, NetworkClient!</string>
-	    <string name="app_name">NetworkClient</string>
-	    <string name="connect_prompt">Start the client by pressing the connect button</string>
-	    <string name="send_prompt">Enter your message and press the send button</string>
-	    <string name="ip_address">IP Address</string>
-	    <string name="message_prompt">Say something...</string>
-	    <string name="device_ip">Device\'s IP Address: </string>
-	    <string name="server_ip">Server\'s IP Address: </string>
-	    <string name="connect">Connect</string>
-	    <string name="disconnect">Disconnect</string>
-	    <string name="send">Send</string>
-	
-	</resources>
-	
 	
 ### 3.2 Open XML Layout File
 The iOS SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
