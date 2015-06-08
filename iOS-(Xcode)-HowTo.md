@@ -88,7 +88,7 @@ The UICatalog Application running on the Simulator will finally look as follows:
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.18.23%20PM.png)
 
 ## 3 Run sample implementation on Actual Device
-========
+
 ###3.1 Find the UDID of iPhone, iPad or iPod Touch
 
 Connect your iPhone, iPad or iPod Touch with the USB cable.
