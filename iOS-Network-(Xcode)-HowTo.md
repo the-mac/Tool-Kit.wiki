@@ -22,15 +22,20 @@ The guide concludes with an iOS Client that connects to a Java Server's TCP conn
 ## 1 Set Up iOS Project
 
 ### 1.1 Create an iOS Project
-Select File → New → Other → iOS → iOS Project and create the iOS project, by entering the name "iOS Client" in the box labeled Project Name and select SDK Version 2.3.3.
 
-![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-03%20at%204.31.27%20AM.png)
+Once you can execute the Xcode 6.1.1+ file, it will prompt you to create/select a project.
 
-Click Next to move on to the Application Info dialog, and make needed changes.
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.10.10%20PM.png)
+Select the "Create a new Xcode Project" option. The select under the iOS section "Application", next select "Single View Application". Finally provide an "App Name" in the box labeled Product Name and ensure the Language selected is "Swift" and the Devices set to iPhone.
 
-Press "Finish", and this then creates the following directory structure.
+![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.43%20AM.png)
+
+Click Next to move on to selecting a location for the Application source code.
+
+![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.25.10%20AM)
+
+Press "Create", and this then creates the following directory structure.
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.12.06%20PM.png)
 
