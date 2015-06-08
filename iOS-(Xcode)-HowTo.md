@@ -145,7 +145,7 @@ Note: Check out [Launching Your App on Devices](https://developer.apple.com/libr
 
 ### 3.5 Run UICatalog sample on Device
 
-Device is now ready to be started for the UICatalog App, but you need to select it from the device list:
+The device is now ready to be started for the UICatalog App, but you need to select it from the device list:
 
 ![Run UICatalog](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.15.47%20PM.png)
 
