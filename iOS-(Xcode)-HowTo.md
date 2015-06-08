@@ -121,7 +121,12 @@ Then add a device UDID to the list:
 
 ![Build Number](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/#)
 
-### 3.3 Add Device To Profile - For Beta Testing
+### 3.3 Follow Apple's [Maintaining Your Signing Identities and Certificates](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificates/MaintainingCertificates.html) Guide
+Note: With this guide you can learn the basics of how to Code sign your app lets users trust that your app has been created by a source known to Apple and that it hasn’t been tampered with.
+
+The most relevant section is [#1 Download, Install and Open an Xcode 6.1.1+ Version](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#1-download-install-and-open-an-xcode-611-version), and the remaining sections help to familiarize with Xcode.
+
+### 3.4 Add Device To Profile - For Beta Testing
 
 Open the Developer options on [developer.apple.com](https://developer.apple.com/account/ios/profile/profileList.action), to access iOS Developer Profiles.
 
@@ -136,7 +141,7 @@ Your device is now development ready, and you can run the project.
 Note: Check out [Launching Your App on Devices](https://developer.apple.com/library/mac/documentation/IDEs/Conceptual/AppDistributionGuide/LaunchingYourApponDevices/LaunchingYourApponDevices.html) for more detail on this configuration process (or for troubleshooting).
 
 
-### 3.4 Run UICatalog sample on Device
+### 3.5 Run UICatalog sample on Device
 
 Device is now ready to be started for the UICatalog App, but you need to select it from the device list:
 
