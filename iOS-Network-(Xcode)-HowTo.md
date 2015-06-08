@@ -55,7 +55,7 @@ It will prompt you that you will be changing the related files names as well.
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSXMLFile.png)
 
-Verify that the Story Board has a reference to the ViewController class named "NetworkClient".
+Verify that the Story Board has a reference to the UIViewController class named "NetworkClient".
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSXMLFile.png)
 
