@@ -91,21 +91,37 @@ The UICatalog Application running on the Simulator will finally look as follows:
 
 ###3.1 Find the UDID of iPhone, iPad or iPod Touch
 
-Connect your iPhone, iPad or iPod Touch with the USB cable.
+Connect your device with the USB cable.
+
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
 
 Start iTunes on your Windows or Mac.
 
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+
 Now select your iPhone or iPod under the Devices menu which is on the left side.
+
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
 
 Click your Device Name like “Samrat iPod” and open the Summary Tab.
 
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+
 In the Summary Tab you will find Serial Number. Click on “Serial Number”.
+
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
 
 After clicking ‘Serial Number’ it changes to “Identifier (UDID)” and displays the UDID.
 
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+
 Then copy (Ctrl + C on Windows and Command + C on Mac) the 40-digit UDID.
 
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
+
 Finally, paste into an email to: The iOS developer that contacted you!
+
+![About Phone](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/about-phone.jpg)
 
 ### 3.2 Enabling On-Device Developement
 
