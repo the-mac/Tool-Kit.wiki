@@ -1,5 +1,5 @@
 ## This MAC Guide describes how to design iOS apps using Interface Builder.
-The version of iOS used in this guide is 6 in Xcode IDE.
+The version of iOS used in this guide is 6 in Xcode IDE 6.1.1+.
 
 Prerequisites for this guide are HowTo:
 * [Build a Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo)
