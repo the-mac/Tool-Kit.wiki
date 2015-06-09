@@ -39,7 +39,7 @@ Click Next to move on to selecting a location for the Application source code.
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.25.10%20AM.png)
 
 
-6. Creating The User Interface In Interface Builder
+## 2 Creating The User Interface In Interface Builder
 
 When we created the project, XCode added a Storyboard file to our app which describes the view for the ViewController class. If you click on this Storyboard file, XCode will change the Editor Area to the Interface Builder designer.
 
