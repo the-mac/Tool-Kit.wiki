@@ -39,11 +39,11 @@ Click Next to move on to selecting a location for the Application source code.
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.25.10%20AM.png)
 
 
-## 2 Creating The User Interface In Interface Builder
+## 2 Creating User Interface (UI) In Interface Builder
 
-When we created the project, XCode added a Storyboard file to our app which describes the view for the ViewController class. If you click on this Storyboard file, XCode will change the Editor Area to the Interface Builder designer.
+When we created the project, XCode added a Storyboard file to our  which describes the view for the ViewController class. If you click on this Storyboard file, XCode will change the Editor Area to the Interface Builder designer.
 
-Within this designer, we’ll drag and drop our user interface elements onto the screen and then expose those elements to the code so that we can access and manipulate these elements from ViewController.m.
+Within this designer, we’ll drag and drop our UI elements onto the screen and then expose those elements to the code so that we can access and manipulate these elements from ViewController.m.
 
 First of all, let’s make sure we’re all on the same page. You should see something like this when you highlight Main.storyboard in the XCode Project Navigator:
 
