@@ -60,7 +60,7 @@ If you don’t see the library pane with the UI elements in the lower right hand
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 
-Adding the background
+### 2.3 Adding the background
 
 Let’s change the background of this view. You should’ve added the image assets to your asset catalog from an earlier step.
 
@@ -68,7 +68,7 @@ Type in “UIImageView” into the library search bar in the lower right hand co
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-XCode Interface Builder Designer View
+### 2.4 XCode Interface Builder Designer View
 
 If you can’t drop the UIImageView element onto the view, you may be in “zoomed out” mode. Double click any empty area on the storyboard to zoom back in and you should be able to drop elements onto the view.
 
@@ -82,7 +82,7 @@ When we’re building our iOS applications, there are often times multiple ways 
 
 On the flip side, we could rely heavily on Interface Builder and minimize using code to layout UI elements however, for very complex user interfaces, Interface Builder is not a good fit because it’s limited in what it can do.
 
-Adding the text labels
+### 2.5 Adding the text labels
 
 Next, we’ll want to add a UILabel to show text in our user interface. Like before, search for “UILabel” in the library search bar in the lower right corner and then drag and drop a UILabel element into our view.
 
@@ -90,7 +90,7 @@ Once you place the UILabel into the view, adjust the size/position of the UILabe
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-XCode Interface Builder Designer Add UILabel
+### 2.6 XCode Interface Builder Designer Add UILabel
 
 Adding the Roll button
 
@@ -98,7 +98,7 @@ Now let’s add a button. Search for “UIButton” and drag and drop a “Round
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-XCode Interface Builder Designer Add UIButton
+### 2.7 XCode Interface Builder Designer Add UIButton
 
 Adding the DieViews
 
@@ -116,13 +116,13 @@ We’re pretty much done with the user interface now. Check that your Objects li
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-XCode Interface Builder Designer Objects List
+### 2.8 XCode Interface Builder Designer Objects List
 
 One more thing you can do is change both DieView backgrounds to “clear” so that the die images that we’re going to display don’t show up against an ugly white background!
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-XCode Interface Builder Designer Change UIView Background Color
+### 2.9 XCode Interface Builder Designer Change UIView Background Color
 
 ## 3 Hooking Up The User Interface To Code
 
