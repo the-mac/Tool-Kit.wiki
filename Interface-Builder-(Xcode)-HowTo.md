@@ -176,10 +176,10 @@ So now we’ve created a method to handle the scenario of a user clicking the bu
 ## 2 Run the template project on an Simulator
 
 
-### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo)
+### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
-The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#3-run-sample-implementation-on-Simulator), and the remaining sections help to familiarize with iOS projects in Xcode.
+The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
 Once you have a working Simulator, you can start the iOS Application. First select your project, or right click on it, then select Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. You should get a blank screen, but the application will run.
