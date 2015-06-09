@@ -47,12 +47,15 @@ Within this designer, we’ll drag and drop our user interface elements onto the
 
 First of all, let’s make sure we’re all on the same page. You should see something like this when you highlight Main.storyboard in the XCode Project Navigator:
 
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+
 XCode 5 Interface Builder Designer View
 
 Don’t worry if you see two panes instead of one. You can toggle it with the Assistant Editor view button in the upper right hand corner of XCode.
 
 If you don’t see the library pane with the UI elements in the lower right hand corner, you may be looking at the wrong tab of the library pane.
 
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 
 Adding the background
@@ -60,6 +63,8 @@ Adding the background
 Let’s change the background of this view. You should’ve added the image assets to your asset catalog from an earlier step.
 
 Type in “UIImageView” into the library search bar in the lower right hand corner (see screenshot below). This will filter the library for the UIImageView element and you can drag that element and drop it into your view. The UIElement will adjust to encompass the entire area and you should end up with a UIImageView like in the screenshot below:
+
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 XCode Interface Builder Designer View
 
@@ -81,11 +86,15 @@ Next, we’ll want to add a UILabel to show text in our user interface. Like bef
 
 Once you place the UILabel into the view, adjust the size/position of the UILabel by clicking and dragging one of the little handles (the white squares surrounding the label). Then change the text and font color in the Inspector Pane like below:
 
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+
 XCode Interface Builder Designer Add UILabel
 
 Adding the Roll button
 
 Now let’s add a button. Search for “UIButton” and drag and drop a “Round Rect Button” element into the view. Change the button title to “Roll” and position it in the center, closer to the bottom of the view like so:
+
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 XCode Interface Builder Designer Add UIButton
 
@@ -99,17 +108,17 @@ You’ll have to add another UIView to the interface and resize it and repositio
 
 Now the next step is to tell Interface Builder that these two UIViews are actually DieViews and we do this through the Identity Inspector.
 
-Click on one of the UIViews you added and over to the right, click the Identity Inspector tab (see screenshot below) and click the Class dropdown to select “DieView” as your Custom Class.
-
-XCode Interface Builder Designer Change UIView To Custom Class
-
-Do this for both of the UIViews you added and just like that, you have two instances of DieView in your interface.
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 We’re pretty much done with the user interface now. Check that your Objects list looks similar to this (I’ve renamed some of them so it’s easier to tell which item represents which UI element. You can rename yours too by clicking on an item in the Objects list and pressing enter):
+
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 XCode Interface Builder Designer Objects List
 
 One more thing you can do is change both DieView backgrounds to “clear” so that the die images that we’re going to display don’t show up against an ugly white background!
+
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 XCode Interface Builder Designer Change UIView Background Color
 
@@ -130,6 +139,8 @@ We can expose the UI elements we’ve created through Interface Builder by simpl
 The left pane is the user interface and the right pane is ViewController.h.
 
 You’ll end up with something like this on your screen:
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+
 XCode Adding IBOutlet in Assistant Editor View
 
 If you don’t have ViewController.h in the right pane, you can use the jump bar or the button in the corner of the right pane to select it.
@@ -137,20 +148,27 @@ If you don’t have ViewController.h in the right pane, you can use the jump bar
 Once you see that on your screen, it’s time to hold the “control” key, click on the sum UILabel item in the Objects list of Interface Builder and drag it over to the right pane, letting go right underneath the “@interface” heading.
 
 You should see something like this:
+
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+
 XCode Adding IBOutlet in Assistant Editor View
 
 When you let go, a little dialog will popup where you can name the IBOutlet that you just created. I’ve named it “sumLabel”.
 
 XCode Adding IBOutlet in Assistant Editor View
 
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+
 Repeat the steps above to create an IBOutlet for both DieViews.
 
 XCode Adding IBOutlet in Assistant Editor View
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 Remember to import “DieView.h” so that the class is recognized! (see below)
 Your ViewController.h file should end up looking something like this:
 
 XCode Adding IBOutlet in Assistant Editor View
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 IBOutlets
 You just created some IBOutlets to expose the Interface Builder elements to code. Essentially, you’re creating some properties that has an IBOutlet designation to indicate that they’re to be assigned from Interface Builder.
