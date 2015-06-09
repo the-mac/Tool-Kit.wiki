@@ -113,7 +113,7 @@ One more thing you can do is change both DieView backgrounds to “clear” so t
 
 XCode Interface Builder Designer Change UIView Background Color
 
-7. Hooking Up The User Interface To Code
+## 3 Hooking Up The User Interface To Code
 
 Now all we have to do is to hook up the user interface elements to our code so we can change what is displayed via code. This is a two step process:
 
@@ -173,10 +173,10 @@ Just like IBOutlets are just properties specifically labeled to work with Interf
 So now we’ve created a method to handle the scenario of a user clicking the button. Let’s write the code for our method!
 
 
-## 2 Run the template project on an Simulator
+## 4 Run the template project on an Simulator
 
 
-### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 4.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
