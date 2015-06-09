@@ -55,42 +55,183 @@ Verify that the Story Board has a reference to the UIViewController class named 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%2011.06.46%20AM.png)
 
 
-Next create a file by the name "Communicator.h", by right clicking on the "iOS Client" Folder/Group.
+Next create a file by right clicking on the "iOS Client" Folder/Group.
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSFile.png)
 
 Name that file "Communicator.h", and inside of the file paste the contents below:
-
+	
+	#ifndef AClient_Communicator_h
+	#define AClient_Communicator_h
+	
 	#import <Foundation/Foundation.h>
-	#import <UIKit/UIKit.h>
-	#import "Communicator.h"
+	#include <ifaddrs.h>
+	#include <arpa/inet.h>
 	
-	#define connectID 1232
-	#define sendID 1233
-	#define ipBoxID 1234
-	#define ipHintID 1134
-	#define msgBoxID 1235
-	#define textID 1236
-	#define appendTextID 1237
-	#define msgBoxHintID 1238
-	
-	@interface NetworkClient : UIViewController<NSStreamDelegate>
-	
-	@property (weak, nonatomic) IBOutlet UITextField *ipBox;
-	@property (weak, nonatomic) IBOutlet UITextField *msgBox;
-	@property (weak, nonatomic) IBOutlet UITextView *text;
-	@property (weak, nonatomic) IBOutlet UIButton *connect;
-	@property (weak, nonatomic) IBOutlet UIButton *send;
-	@property (strong, retain) Communicator *mCommunicator;
-	
-	- (IBAction)onClick:(id)sender;
-	
-	- (IBAction)sendDatOverConnection;
-	- (void) enableConnection;
-	- (void) disableConnection;
+	@class NetworkClient;
+	@interface Communicator : NSObject <NSStreamDelegate> {
+	@public
+	    
+	    NSString *host;
+	    int port;
+	}
+	+ (NSString *)getLocalIpAddress;
+	- (void)setup:(NetworkClient*) client;
+	- (void)open;
+	- (void)close;
+	- (void)stream:(NSStream *)stream handleEvent:(NSStreamEvent)event;
+	- (NSString *) readIn;
+	- (void)writeOut:(NSString *)s;
 	
 	@end
+	
+	#endif
 
+
+Next create a file by right clicking on the "iOS Client" Folder/Group.
+
+![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSFile.png)
+
+Name that file "Communicator.m", and inside of the file paste the contents below:
+	
+	
+	#import <Foundation/Foundation.h>
+	#import "Communicator.h"
+	#import "NetworkClient.h"
+	
+	CFReadStreamRef readStream;
+	CFWriteStreamRef writeStream;
+	
+	NSInputStream *inputStream;
+	NSOutputStream *outputStream;
+	NetworkClient *networkClient;
+	
+	@implementation Communicator
+	
+	
+	+ (NSString *)getLocalIpAddress {
+	    
+	    NSString *address = @"error";
+	    struct ifaddrs *interfaces = NULL;
+	    struct ifaddrs *temp_addr = NULL;
+	    int success = 0;
+	    // retrieve the current interfaces - returns 0 on success
+	    success = getifaddrs(&interfaces);
+	    if (success == 0) {
+	        // Loop through linked list of interfaces
+	        temp_addr = interfaces;
+	        while(temp_addr != NULL) {
+	            if(temp_addr->ifa_addr->sa_family == AF_INET) {
+	                // Check if interface is en0 which is the wifi connection on the iPhone
+	                if([[NSString stringWithUTF8String:temp_addr->ifa_name] isEqualToString:@"en0"]) {
+	                    // Get NSString from C String
+	                    address = [NSString stringWithUTF8String:inet_ntoa(((struct sockaddr_in *)temp_addr->ifa_addr)->sin_addr)];
+	                    
+	                }
+	                
+	            }
+	            
+	            temp_addr = temp_addr->ifa_next;
+	        }
+	    }
+	    // Free memory
+	    freeifaddrs(interfaces);
+	    return address;
+	    
+	}
+	
+	- (void)setup :(NetworkClient*) client {
+	    networkClient = client;
+	    NSURL *url = [NSURL URLWithString:host];
+	    
+	    CFStreamCreatePairWithSocketToHost(kCFAllocatorDefault, (__bridge CFStringRef)[url host], port, &readStream, &writeStream);
+	    
+	    if(!CFWriteStreamOpen(writeStream)) {
+	        
+	        return;
+	    }
+	    
+	    if(!CFReadStreamOpen(readStream)) {
+	        
+	        return;
+	    }
+	    
+	    [self open];
+	}
+	
+	- (void)open {
+	    
+	    inputStream = (__bridge NSInputStream *)readStream;
+	    outputStream = (__bridge NSOutputStream *)writeStream;
+	    
+	    [outputStream setDelegate:self];
+	    
+	    [outputStream scheduleInRunLoop:[NSRunLoop currentRunLoop] forMode:NSDefaultRunLoopMode];
+	    
+	    [inputStream open];
+	    [outputStream open];
+	}
+	
+	- (void)close {
+	    
+	    [inputStream close];
+	    [outputStream close];
+	    
+	    [outputStream removeFromRunLoop:[NSRunLoop currentRunLoop] forMode:NSDefaultRunLoopMode];
+	    
+	    [inputStream setDelegate:nil];
+	    [outputStream setDelegate:nil];
+	    
+	    inputStream = nil;
+	    outputStream = nil;
+	}
+	
+	- (void)stream:(NSStream *)stream handleEvent:(NSStreamEvent)event {
+	    
+	    switch(event) {
+	        case NSStreamEventHasSpaceAvailable: {
+	            if(stream == outputStream) {
+	                NSLog(@"outputStream is ready.\n\n");
+	            }
+	            
+	            break;
+	        }
+	        default: {
+	            NSLog(@"Stream is sending an Event: %i", event);
+	            if(event == NSStreamEventErrorOccurred) [networkClient disableConnection];
+	            break;
+	        }
+	    }
+	}
+	
+	- (void)writeOut:(NSString *)s {
+	    NSString * output = [NSString stringWithFormat:@"%@\r\n",s];
+	    uint8_t *buf = (uint8_t *)[output UTF8String];
+	    
+	    [outputStream write:buf maxLength:strlen((char *)buf)];
+	}
+	
+	- (NSString *) readIn {
+	    
+	    int len;
+	    uint8_t buffer[1024];
+	    NSMutableString *total = [[NSMutableString alloc] init];
+	    while (![inputStream hasBytesAvailable]) {}
+	    [NSThread sleepForTimeInterval:0.1f];
+	    while ([inputStream hasBytesAvailable]) {
+	        len = [inputStream read:buffer maxLength:sizeof(buffer)];
+	        if (len > 0) {
+	            [total appendString: [[NSString alloc] initWithBytes:buffer length:len encoding:NSASCIIStringEncoding]];
+	        }
+	    }
+	    
+	    [self close];
+	    
+	    return total;
+	}
+	
+	@end
+	
 These changes will provide the following directory structure:
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/PostNetworkClientRefactor.png)
