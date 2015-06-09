@@ -42,6 +42,7 @@ Click Next to move on to selecting a location for the Application source code.
 ## 2 Creating User Interface (UI)
 
 ### 2.1 Creating User Interface (UI)
+
 When we created the project, XCode added a Storyboard file to our  which describes the view for the ViewController class. If you click on this Storyboard file, XCode will change the Editor Area to the Interface Builder designer.
 
 Within this designer, we’ll drag and drop our UI elements onto the screen and then expose those elements to the code so that we can access and manipulate these elements from ViewController.m.
