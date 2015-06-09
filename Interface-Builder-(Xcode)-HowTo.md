@@ -124,7 +124,7 @@ One more thing you can do is change both DieView backgrounds to “clear” so t
 
 ## 3 Hooking Up The User Interface To Code
 
-### 3.1 IBOutlets
+### 3.1 IBOutlets: exposing interface elements as properties in ViewController
 
 Now all we have to do is to hook up the user interface elements to our code so we can change what is displayed via code. This is a two step process:
 
@@ -134,7 +134,7 @@ Now all we have to do is to hook up the user interface elements to our code so w
 
 Ok, so let’s do the first:
 
-IBOutlets: exposing interface elements as properties in ViewController
+
 
 We can expose the UI elements we’ve created through Interface Builder by simply dragging and dropping. In the Navigator Pane, make sure that you’ve got ViewController.XIB selected so you should be seeing your user interface in the Editor Area. Next, make sure you have the Assistant Editor turned on so that your Editor Area is split into two panes.
 
