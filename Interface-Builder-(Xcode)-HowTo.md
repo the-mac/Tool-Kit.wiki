@@ -196,7 +196,7 @@ Just like IBOutlets are just properties specifically labeled to work with Interf
 So now we’ve created a method to handle the scenario of a user clicking the button. Let’s write the code for our method!
 
 
-## 4 Run the template project on an Simulator
+## 4 Run Interfaces project
 
 
 ### 4.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
