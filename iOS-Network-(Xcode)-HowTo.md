@@ -59,7 +59,7 @@ Next create a file by the name "Communicator.h", by right clicking on the "iOS C
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSFile.png)
 
-Inside of the "Communicator.h" file paste the contents below:
+Name that file "Communicator.h", and inside of the file paste the contents below:
 
 	#import <Foundation/Foundation.h>
 	#import <UIKit/UIKit.h>
