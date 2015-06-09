@@ -1,5 +1,5 @@
-## This MAC Guide describes how to design  UI in iOS applications using the Interface Builder in the Xcode IDE.
-The version of iOS used in this guide is 6.
+## This MAC Guide describes how to design UI in iOS.
+The version of iOS used in this guide is 6, and we will be using the Interface Builder in the Xcode IDE.
 
 Prerequisites for this guide are HowTo:
 * [Build a Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo)
