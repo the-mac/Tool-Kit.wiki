@@ -1,22 +1,25 @@
 Interface Builder (Xcode) HowTo
 
-Welcome to the final part of my series on How To Make iPhone Apps with no programming experience – where we’ll turn even the non-programmer into an iOS developer! Here’s the article index for the entire series in case you missed it.
+## 1 Set Up Xcode Project
 
-In this part, we’ll put all of the things we learned in the previous parts into practice and build a dice roll app.
-Updated Jan 13, 2013: Corrected some typos and added more clarification for where the code goes.
+### 1.1 Create an iOS Project
 
-Updated Oct 27, 2013: Adding more steps and clarification based on reader feedback.
+Once you can execute the Xcode 6.1.1+ file, it will prompt you to create/select a project.
 
-Updated Sept 25, 2013: This article has been updated for XCode 5. If you’re looking for the XCode 4 version, click here
+![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-You Deserve A Pat On The Back
+Select the "Create a new Xcode Project" option. Then select under the iOS section "Application", next select "Single View Application".
 
-Seriously. If you’ve made it through all four of the previous parts in the series then the hard part is over. In this part, we’re going to have some fun and put together all the things we’ve learned into a dice rolling app. Let’s get to it!
+![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.31.35%20AM.png)
 
-Prefer to watch a video?
-I recorded some videos for this tutorial if you prefer to learn that way.
-How To Make A Dice Roll iPhone App Videos.
-1. Creating The XCode Project
+Finally provide an "App Name" in the box labeled Product Name and ensure the Language selected is "Swift" and the Devices set to iPhone.
+
+![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.43%20AM.png)
+
+Click Next to move on to selecting a location for the Application source code.
+
+![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.25.10%20AM.png)
+
 
 Fire up XCode and let’s create our project! Go to File->New->Project… and you’ll be greeted with a menu where you can select a few different types of projects.
 
