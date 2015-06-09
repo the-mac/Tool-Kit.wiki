@@ -59,7 +59,7 @@ Next create a file by right clicking on the "iOS Client" Folder/Group.
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSFile.png)
 
-Name that file "Communicator.h", and inside of the file paste the contents below:
+Name that file "Communicator.h" and inside of the file paste the contents below:
 	
 	#ifndef AClient_Communicator_h
 	#define AClient_Communicator_h
@@ -88,11 +88,11 @@ Name that file "Communicator.h", and inside of the file paste the contents below
 	#endif
 
 
-Next create a file by right clicking on the "iOS Client" Folder/Group.
+Next create another file by right clicking on the "iOS Client" Folder/Group.
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSFile.png)
 
-Name that file "Communicator.m", and inside of the file paste the contents below:
+Name that file "Communicator.m" and inside of the file paste the contents below:
 	
 	
 	#import <Foundation/Foundation.h>
