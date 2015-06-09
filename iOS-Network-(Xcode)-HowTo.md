@@ -251,7 +251,7 @@ Once you have a working Simulator, you can start the iOS Application. First sele
 
 ## 3 Set up the Front End (UI Configuration)
 
-### 3.1 Follow HowTo [Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
+### 3.1 Follow HowTo [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
 Note: With this guide you can learn the basics of how to work with Xcode Interface Builder and some of its nifty features.
 
 The most relevant section is [#1 Inserting objects, and Setting Constraints](#), and the remaining sections help to familiarize with Xcode.
