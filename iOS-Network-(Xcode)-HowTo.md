@@ -40,7 +40,7 @@ Click Next to move on to selecting a location for the Application source code.
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.25.10%20AM.png)
 
 
-### 1.2 Set Up NetworkClient file
+### 1.2 Set Up NetworkClient files
 
 Rename the "ViewController" files to "NetworkClient" files, by right clicking on the @interface name "ViewController" inside of "ViewController.h" and select the Refactor -> Rename option.
 
@@ -53,6 +53,43 @@ It will prompt you that you will be changing the related files names as well.
 Verify that the Story Board has a reference to the UIViewController class named "NetworkClient" in the File Inspector on the right.
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%2011.06.46%20AM.png)
+
+
+Next create a file by the name "Communicator.h", by right clicking on the "iOS Client" Folder/Group.
+
+![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSFile.png)
+
+Inside of the "Communicator.h" file paste the contents below:
+
+	#import <Foundation/Foundation.h>
+	#import <UIKit/UIKit.h>
+	#import "Communicator.h"
+	
+	#define connectID 1232
+	#define sendID 1233
+	#define ipBoxID 1234
+	#define ipHintID 1134
+	#define msgBoxID 1235
+	#define textID 1236
+	#define appendTextID 1237
+	#define msgBoxHintID 1238
+	
+	@interface NetworkClient : UIViewController<NSStreamDelegate>
+	
+	@property (weak, nonatomic) IBOutlet UITextField *ipBox;
+	@property (weak, nonatomic) IBOutlet UITextField *msgBox;
+	@property (weak, nonatomic) IBOutlet UITextView *text;
+	@property (weak, nonatomic) IBOutlet UIButton *connect;
+	@property (weak, nonatomic) IBOutlet UIButton *send;
+	@property (strong, retain) Communicator *mCommunicator;
+	
+	- (IBAction)onClick:(id)sender;
+	
+	- (IBAction)sendDatOverConnection;
+	- (void) enableConnection;
+	- (void) disableConnection;
+	
+	@end
 
 These changes will provide the following directory structure:
 
