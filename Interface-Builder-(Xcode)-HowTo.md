@@ -100,8 +100,6 @@ Now let’s add a button. Search for “UIButton” and drag and drop a “Round
 
 ### 2.7 XCode Interface Builder Designer Add UIButton
 
-Adding the DieViews
-
 The last thing we have to add to our view are the DieViews that we created earlier. Remember that DieView is a UIView so what we’re going to do is add two UIView elements to our interface and then tell Interface Builder that those two UIView elements are actually instances of our DieView class.
 
 Let’s start by adding two UIView elements. Search for “UIView” in the lower right corner of XCode and drag a UIView onto the interface. You’ll probably need to resize it via the Size Inspector (see screenshot). I resized it to 90px height and 90px width.
@@ -126,6 +124,8 @@ One more thing you can do is change both DieView backgrounds to “clear” so t
 
 ## 3 Hooking Up The User Interface To Code
 
+### 3.1 IBOutlets
+
 Now all we have to do is to hook up the user interface elements to our code so we can change what is displayed via code. This is a two step process:
 
 -First we have to expose these elements to ViewController.m as properties and give them names so that we can refer to these elements from ViewController.m.
@@ -143,7 +143,7 @@ The left pane is the user interface and the right pane is ViewController.h.
 You’ll end up with something like this on your screen:
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-XCode Adding IBOutlet in Assistant Editor View
+### 3.2 XCode Adding IBOutlet in Assistant Editor View
 
 If you don’t have ViewController.h in the right pane, you can use the jump bar or the button in the corner of the right pane to select it.
 
@@ -153,11 +153,11 @@ You should see something like this:
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-XCode Adding IBOutlet in Assistant Editor View
+### 3.3 XCode Adding IBOutlet in Assistant Editor View
 
 When you let go, a little dialog will popup where you can name the IBOutlet that you just created. I’ve named it “sumLabel”.
 
-XCode Adding IBOutlet in Assistant Editor View
+### 3.4 XCode Adding IBOutlet in Assistant Editor View
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
@@ -169,11 +169,12 @@ XCode Adding IBOutlet in Assistant Editor View
 Remember to import “DieView.h” so that the class is recognized! (see below)
 Your ViewController.h file should end up looking something like this:
 
-XCode Adding IBOutlet in Assistant Editor View
+### 3.5 XCode Adding IBOutlet in Assistant Editor View
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 IBOutlets
 You just created some IBOutlets to expose the Interface Builder elements to code. Essentially, you’re creating some properties that has an IBOutlet designation to indicate that they’re to be assigned from Interface Builder.
+
 The drag and drop technique that you used to create them is just one of a few ways in which you can hook up Interface Builder elements to IBOutlet properties. An alternative is that you can manually type out the IBOutlet properties in ViewController.h and then just assign the UI Elements to these outlets through Interface Builder.
 
 The next step is to handle the scenario when the user taps the “Roll” button.
@@ -182,12 +183,12 @@ IBActions: Handling user interaction in ViewController
 
 In order to add an event handler to our code to handle the button click, we can use the drag and drop technique again except this time, make sure that ViewController.m is opened on the right pane because remember, implementation code goes in the implementation file.
 
-XCode Adding IBAction in Assistant Editor View
+### 3.6 XCode Adding IBAction in Assistant Editor View
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 Once you have ViewController.xib opened on the left pane and ViewController.m opened on the right pane, you can once again hold down the ‘control’ key, click the button in the Objects list and drag to the right pane. Let go in a free area and you’ll get a popup to give your IBAction a name. I named mine “rollButtonClicked”.
 
-XCode Adding IBAction in Assistant Editor View
+### 3.7 XCode Adding IBAction in Assistant Editor View
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 IBActions
