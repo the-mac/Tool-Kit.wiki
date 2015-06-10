@@ -204,6 +204,8 @@ Deleting Constraints
 
 Delete any constraint at any time by selecting it on the canvas or in the outline view and pressing the Delete key.
 
+
+Note: Check out [Working with Constraints in Interface Builder](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AutolayoutPG/WorkingwithConstraints/WorkingwithConstraints.html) for more detail on this configuration process (or for troubleshooting).
 ## 4 Connecting UI To Source Code
 
 
