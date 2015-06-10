@@ -7,7 +7,7 @@ Here you will find beginner guides such as How-To:
 * [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
 * Build an Android Application (in Android Studio)
 * [Build an Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo)
-* Design an Interface Builder Application (in Xcode) - [Note 1](http://codewithchris.com/demo-app-with-xcode-and-interface-builder/), [Note 2](http://www.cappuccino-project.org/learn/xcode-basics.html)
+* Design in Interface Builder (in Xcode) - [Note 1](http://codewithchris.com/demo-app-with-xcode-and-interface-builder/), [Note 2](http://www.cappuccino-project.org/learn/xcode-basics.html)
 * [Build an iOS (Objective-C) Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Mid-Level ToolKit How To Guides
