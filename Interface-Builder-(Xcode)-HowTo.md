@@ -129,8 +129,6 @@ One more thing you can do is change both DieView backgrounds to “clear” so t
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-### 3.9 XCode Interface Builder Designer Change UIView Background Color
-
 ## 4 Hooking Up The User Interface To Code
 
 ### 4.1 IBOutlets: exposing interface elements as properties in ViewController
