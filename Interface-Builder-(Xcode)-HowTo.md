@@ -39,9 +39,17 @@ Click Next to move on to selecting a location for the Application source code.
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.25.10%20AM.png)
 
 
-## 2 Creating User Interface (UI)
+### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
-### 2.1 Creating User Interface (UI)
+Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
+
+The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
+
+Once you have a working Simulator, you can start the iOS Application. First select your project, or right click on it, then select Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. You should get a blank screen, but the application will run.
+
+## 3 Creating User Interface (UI)
+
+### 3.1 Creating User Interface (UI)
 
 When we created the project, XCode added a Storyboard file to our  which describes the view for the ViewController class. If you click on this Storyboard file, XCode will change the Editor Area to the Interface Builder designer.
 
@@ -51,7 +59,7 @@ First of all, let’s make sure we’re all on the same page. You should see som
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-### 2.2 XCode 5 Interface Builder Designer View
+### 3.2 XCode 5 Interface Builder Designer View
 
 Don’t worry if you see two panes instead of one. You can toggle it with the Assistant Editor view button in the upper right hand corner of XCode.
 
@@ -60,7 +68,7 @@ If you don’t see the library pane with the UI elements in the lower right hand
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 
-### 2.3 Adding the background
+### 3.3 Adding the background
 
 Let’s change the background of this view. You should’ve added the image assets to your asset catalog from an earlier step.
 
@@ -68,7 +76,7 @@ Type in “UIImageView” into the library search bar in the lower right hand co
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-### 2.4 XCode Interface Builder Designer View
+### 3.4 XCode Interface Builder Designer View
 
 If you can’t drop the UIImageView element onto the view, you may be in “zoomed out” mode. Double click any empty area on the storyboard to zoom back in and you should be able to drop elements onto the view.
 
@@ -82,7 +90,7 @@ When we’re building our iOS applications, there are often times multiple ways 
 
 On the flip side, we could rely heavily on Interface Builder and minimize using code to layout UI elements however, for very complex user interfaces, Interface Builder is not a good fit because it’s limited in what it can do.
 
-### 2.5 Adding the text labels
+### 3.5 Adding the text labels
 
 Next, we’ll want to add a UILabel to show text in our user interface. Like before, search for “UILabel” in the library search bar in the lower right corner and then drag and drop a UILabel element into our view.
 
@@ -90,7 +98,7 @@ Once you place the UILabel into the view, adjust the size/position of the UILabe
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-### 2.6 XCode Interface Builder Designer Add UILabel
+### 3.6 XCode Interface Builder Designer Add UILabel
 
 Adding the Roll button
 
@@ -98,7 +106,7 @@ Now let’s add a button. Search for “UIButton” and drag and drop a “Round
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-### 2.7 XCode Interface Builder Designer Add UIButton
+### 3.7 XCode Interface Builder Designer Add UIButton
 
 The last thing we have to add to our view are the DieViews that we created earlier. Remember that DieView is a UIView so what we’re going to do is add two UIView elements to our interface and then tell Interface Builder that those two UIView elements are actually instances of our DieView class.
 
@@ -114,17 +122,17 @@ We’re pretty much done with the user interface now. Check that your Objects li
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-### 2.8 XCode Interface Builder Designer Objects List
+### 3.8 XCode Interface Builder Designer Objects List
 
 One more thing you can do is change both DieView backgrounds to “clear” so that the die images that we’re going to display don’t show up against an ugly white background!
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-### 2.9 XCode Interface Builder Designer Change UIView Background Color
+### 3.9 XCode Interface Builder Designer Change UIView Background Color
 
-## 3 Hooking Up The User Interface To Code
+## 4 Hooking Up The User Interface To Code
 
-### 3.1 IBOutlets: exposing interface elements as properties in ViewController
+### 4.1 IBOutlets: exposing interface elements as properties in ViewController
 
 Now all we have to do is to hook up the user interface elements to our code so we can change what is displayed via code. This is a two step process:
 
@@ -143,7 +151,7 @@ The left pane is the user interface and the right pane is ViewController.h.
 You’ll end up with something like this on your screen:
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-### 3.2 XCode Adding IBOutlet in Assistant Editor View
+### 4.2 XCode Adding IBOutlet in Assistant Editor View
 
 If you don’t have ViewController.h in the right pane, you can use the jump bar or the button in the corner of the right pane to select it.
 
@@ -153,11 +161,11 @@ You should see something like this:
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-### 3.3 XCode Adding IBOutlet in Assistant Editor View
+### 4.3 XCode Adding IBOutlet in Assistant Editor View
 
 When you let go, a little dialog will popup where you can name the IBOutlet that you just created. I’ve named it “sumLabel”.
 
-### 3.4 XCode Adding IBOutlet in Assistant Editor View
+### 4.4 XCode Adding IBOutlet in Assistant Editor View
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
@@ -169,7 +177,7 @@ XCode Adding IBOutlet in Assistant Editor View
 Remember to import “DieView.h” so that the class is recognized! (see below)
 Your ViewController.h file should end up looking something like this:
 
-### 3.5 XCode Adding IBOutlet in Assistant Editor View
+### 4.5 XCode Adding IBOutlet in Assistant Editor View
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 IBOutlets
@@ -183,12 +191,12 @@ IBActions: Handling user interaction in ViewController
 
 In order to add an event handler to our code to handle the button click, we can use the drag and drop technique again except this time, make sure that ViewController.m is opened on the right pane because remember, implementation code goes in the implementation file.
 
-### 3.6 XCode Adding IBAction in Assistant Editor View
+### 4.6 XCode Adding IBAction in Assistant Editor View
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 Once you have ViewController.xib opened on the left pane and ViewController.m opened on the right pane, you can once again hold down the ‘control’ key, click the button in the Objects list and drag to the right pane. Let go in a free area and you’ll get a popup to give your IBAction a name. I named mine “rollButtonClicked”.
 
-### 3.7 XCode Adding IBAction in Assistant Editor View
+### 4.7 XCode Adding IBAction in Assistant Editor View
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 IBActions
@@ -196,10 +204,10 @@ Just like IBOutlets are just properties specifically labeled to work with Interf
 So now we’ve created a method to handle the scenario of a user clicking the button. Let’s write the code for our method!
 
 
-## 4 Run Interfaces project
+## 5 Run Interfaces project
 
 
-### 4.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 5.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
@@ -207,12 +215,12 @@ The most relevant section is [#3 Run sample implementation on Simulator](https:/
 
 Once you have a working Simulator, you can start the iOS Application. First select your project, or right click on it, then select Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. You should get a blank screen, but the application will run.
 
-### 4.2 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#3-run-sample-implementation-on-actual-device)
+### 5.2 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#3-run-sample-implementation-on-actual-device)
 Note: With this guide you can learn the basics of how to run iOS Xcode projects and some other nifty features.
 
 All sections are relevant because of how Apple devices are set up for Developers, but if you already have a registered device then [#3.5 Run UICatalog sample on Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#35-run-uicatalog-sample-on-device) is most relevant.
 
-### 4.3 Run Client application on Device
+### 5.3 Run Client application on Device
 The device is now ready to be started for the iOS Client App, but you need to select it from the device list:
 
 ![Run iOS Client](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%201.40.16%20PM.png)
