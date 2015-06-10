@@ -40,7 +40,7 @@ Click Next to move on to selecting a location for the Application source code.
 
 
 
-## 2 Run Interfaces on Simulator
+## 2 Run Interfaces project on Simulator
 
 ### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
