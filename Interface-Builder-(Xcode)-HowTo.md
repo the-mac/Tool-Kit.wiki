@@ -7,7 +7,7 @@ Prerequisites for this guide are HowTo:
 
 In this guide, you will be covering the following topics:
 * [Set Up iOS Project](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)--HowTo#1-set-up-iOS-project)
-* [Run the template project on an Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)--HowTo#2-run-the-template-project-on-an-Simulator)
+* [Run the Interfaces project on an Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)--HowTo#2-run-the-Interfaces-project-on-an-Simulator)
 * [Set up the Front End (UI Configuration)](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)--HowTo#3-set-up-the-front-end-ui-configuration)
 * [Run the Front End project on an Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)--HowTo#4-run-the-front-end-project-on-an-Simulator)
 * [Complete Front End (Control View States)](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)--HowTo#5-complete-front-end-control-view-states)
@@ -18,7 +18,9 @@ The source code for this project can be found [here](https://github.com/the-mac/
 
 The guide concludes with an iOS IB project that displays UI components on the screen (for iPhone, iPod,  and iPad devices).
 
-## 1 Set Up Xcode Project
+
+## 1 Set Up iOS Project 
+
 
 ### 1.1 Create an iOS Project
 
@@ -30,7 +32,7 @@ Select the "Create a new Xcode Project" option. Then select under the iOS sectio
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.31.35%20AM.png)
 
-Finally provide an "App Name" in the box labeled Product Name and ensure the Language selected is "Swift" and the Devices set to iPhone.
+Finally provide a Name in the box labeled Product Name, by the name "Interfaces", the Language can be "Objective-C OR Swift" and the Devices set to "Universal".
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.43%20AM.png)
 
@@ -38,7 +40,9 @@ Click Next to move on to selecting a location for the Application source code.
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.25.10%20AM.png)
 
-## 2 Run Interfaces project
+
+
+## 2 Run Interfaces on Simulator
 
 ### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
@@ -48,17 +52,21 @@ The most relevant section is [#3 Run sample implementation on Simulator](https:/
 
 Once you have a working Simulator, you can start the iOS Application. First select your project, or right click on it, then select Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. You should get a blank screen, but the application will run.
 
+
+
 ## 3 Creating User Interface (UI)
 
-### 3.1 Creating User Interface (UI)
 
-When we created the project, XCode added a Storyboard file to our  which describes the view for the ViewController class. If you click on this Storyboard file, XCode will change the Editor Area to the Interface Builder designer.
+### 3.1 Examine Interface Builder
+
+When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class. If you click on this Main.storyboard file, XCode will change the Editor Area to the Interface Builder designer.
 
 Within this designer, we’ll drag and drop our UI elements onto the screen and then expose those elements to the code so that we can access and manipulate these elements from ViewController.m.
 
 First of all, let’s make sure we’re all on the same page. You should see something like this when you highlight Main.storyboard in the XCode Project Navigator:
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+
 
 ### 3.2 XCode 5 Interface Builder Designer View
 
@@ -69,6 +77,7 @@ If you don’t see the library pane with the UI elements in the lower right hand
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 
+
 ### 3.3 Adding the background
 
 Let’s change the background of this view. You should’ve added the image assets to your asset catalog from an earlier step.
@@ -76,6 +85,7 @@ Let’s change the background of this view. You should’ve added the image asse
 Type in “UIImageView” into the library search bar in the lower right hand corner (see screenshot below). This will filter the library for the UIImageView element and you can drag that element and drop it into your view. The UIElement will adjust to encompass the entire area and you should end up with a UIImageView like in the screenshot below:
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+
 
 ### 3.4 XCode Interface Builder Designer View
 
@@ -91,6 +101,7 @@ When we’re building our iOS applications, there are often times multiple ways 
 
 On the flip side, we could rely heavily on Interface Builder and minimize using code to layout UI elements however, for very complex user interfaces, Interface Builder is not a good fit because it’s limited in what it can do.
 
+
 ### 3.5 Adding the text labels
 
 Next, we’ll want to add a UILabel to show text in our user interface. Like before, search for “UILabel” in the library search bar in the lower right corner and then drag and drop a UILabel element into our view.
@@ -99,6 +110,7 @@ Once you place the UILabel into the view, adjust the size/position of the UILabe
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
+
 ### 3.6 XCode Interface Builder Designer Add UILabel
 
 Adding the Roll button
@@ -106,6 +118,7 @@ Adding the Roll button
 Now let’s add a button. Search for “UIButton” and drag and drop a “Round Rect Button” element into the view. Change the button title to “Roll” and position it in the center, closer to the bottom of the view like so:
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+
 
 ### 3.7 XCode Interface Builder Designer Add UIButton
 
@@ -129,7 +142,10 @@ One more thing you can do is change both DieView backgrounds to “clear” so t
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-## 4 Hooking Up The User Interface To Code
+
+
+## 4 Connecting UI To Source Code
+
 
 ### 4.1 IBOutlets: exposing interface elements as properties in ViewController
 
@@ -141,14 +157,13 @@ Now all we have to do is to hook up the user interface elements to our code so w
 
 Ok, so let’s do the first:
 
-
-
 We can expose the UI elements we’ve created through Interface Builder by simply dragging and dropping. In the Navigator Pane, make sure that you’ve got ViewController.XIB selected so you should be seeing your user interface in the Editor Area. Next, make sure you have the Assistant Editor turned on so that your Editor Area is split into two panes.
 
 The left pane is the user interface and the right pane is ViewController.h.
 
 You’ll end up with something like this on your screen:
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+
 
 ### 4.2 XCode Adding IBOutlet in Assistant Editor View
 
@@ -203,7 +218,7 @@ Just like IBOutlets are just properties specifically labeled to work with Interf
 So now we’ve created a method to handle the scenario of a user clicking the button. Let’s write the code for our method!
 
 
-## 5 Run Interfaces project
+## 5 Run Interfaces project (on iPhone OR iPad)
 
 
 ### 5.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
