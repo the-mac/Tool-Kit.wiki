@@ -158,14 +158,14 @@ One more thing you can do is change both DieView backgrounds to “clear” so t
 
 The easiest way to add, edit, or remove constraints is to use the visual layout tools in Interface Builder. Creating a constraint is as simple as Control-dragging between two views, or to add multiple constraints at once, you simply use the various pop-up windows.
 
-Adding Constraints
+#### Adding Constraints
 
 When you drag out an element from the Object Library and drop it on the Interface Builder canvas, it starts out unconstrained to make it easy to prototype your interface by dragging elements around. If you build and run without adding any constraints to an element, you’ll find that Interface Builder fixes the element’s width and height, and pins its position relative to the top left corner of the superview; this means that resizing the window doesn’t move or resize the elements. To make your interface react correctly to changes in size or orientation, you need to start adding constraints.
 
 Important: Although Xcode does not generate a warning or an error when you build a user interface that does not have appropriate constraints, you should not ship your application in such a state.
 There are several ways to add constraints depending on the level of precision you want and the number of constraints you want to add at a time.
 
-Adding Constraints with Control-Drag
+#### Adding Constraints with Control-Drag
 The fastest way to add a constraint is by holding down the Control key and dragging from a view on the canvas, much like the way you create links to outlets or actions. This Control-drag method is a quick, precise tool for creating a single constraint when you know exactly what type of constraint you want and where you want it.
 
 You can Control-drag from an element to itself, to its container, or to another element. Depending on what you drag to and which direction you drag in, Auto Layout limits the possibilities of constraints appropriately. For example, if you drag horizontally to the right from an element to its container, you have the options to pin the element’s trailing space or to center it vertically in the container.
@@ -173,7 +173,7 @@ You can Control-drag from an element to itself, to its container, or to another 
 ../Art/trailing_2x.png
 tip icon
 Tip: To select multiple constraints at a time from the Control-drag menu, hold down the Command or Shift key.
-Adding Constraints with Align and Pin Menus
+#### Adding Constraints with Align and Pin Menus
 You can also add constraints using the Auto Layout menu, which resides on the Interface Builder canvas.
 
 ../Art/al_menu_2x.png
@@ -196,11 +196,11 @@ If you need to add a large set of constraints to describe your interface layout 
 
 If you need to revert to a set of constraints without errors, or you just want to start over, choose Issues > Reset to Suggested Constraints to remove erroneous constraints and add a nonambiguous set of constraints. This is equivalent to Clear Constraints followed by Add Missing Constraints.
 
-Editing Constraints
+#### Editing Constraints
 
 You can change the constant, relation, and priority of a constraint. You can edit these properties either by double-clicking the constraint on the canvas and editing the value, or by selecting the constraint and using the Attributes inspector. You cannot, however, change the type of a constraint (for example, you can’t change a width constraint into a height constraint).
 
-Deleting Constraints
+#### Deleting Constraints
 
 Delete any constraint at any time by selecting it on the canvas or in the outline view and pressing the Delete key.
 
