@@ -42,7 +42,13 @@ Click Next to move on to selecting a location for the Application source code.
 
 ## 2 Run Interfaces project on Simulator
 
-### 2.3 Starting Simulator and Running UICatalog
+### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+
+Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
+
+The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
+
+### 2.2 Starting Simulator and Running UICatalog
 
 The Simulators are ready to be started for the UICatalog App, but you need to select which one you would like to use:
 
@@ -57,12 +63,6 @@ The UICatalog Application running on the Simulator will currently look as follow
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.17.33%20PM.png)
 
 
-
-### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
-
-Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
-
-The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
 Once you have a working Simulator, you can start the iOS Application. First select your project, or right click on it, then select Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. You should get a blank screen, but the application will run.
 
