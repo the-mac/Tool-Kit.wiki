@@ -9,8 +9,11 @@ In this guide, you will be covering the following topics:
 * [Set Up iOS Project](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#1-set-up-ios-project)
 * [Run iOS Interfaces project on Simulator](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#2-run-ios-interfaces-project-on-simulator)
 * [Creating User Interface (UI)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#3-creating-user-interface-ui)
-* [Connecting UI To Source Code](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#4-connecting-ui-to-source-code)
-* [Run Interfaces project (on iPhone OR iPad)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#5-run-interfaces-project-on-iphone-or-ipad)
+* [Run iOS Interfaces project on Simulator](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#4-run-ios-interfaces-project-on-simulator)
+* [Converting UI To Universal](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#5-converting-ui-to-universal)
+* [Run iOS Interfaces project on Simulator](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#6-run-ios-interfaces-project-on-simulator)
+* [Connecting UI To Source Code](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#7-connecting-ui-to-source-code)
+* [Run Interfaces project (on iPhone OR iPad)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#8-run-interfaces-project-on-iphone-or-ipad)
 
 The source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guides%20-%20Wiki%20Resources/iOS%20Interfaces.zip).
 
