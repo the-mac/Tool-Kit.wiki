@@ -71,16 +71,16 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 ### 3.1 Examine Interface Builder
 
-When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class. If you click on this Main.storyboard file, XCode will change the Editor Area to the Interface Builder designer.
+When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class. If you click on this Main.storyboard file, XCode will change the Editor Area to the Interface Builder Designer:
 
-Within this designer, we’ll drag and drop our UI elements onto the screen and then expose those elements to the code so that we can access and manipulate these elements from ViewController.m.
-
-First of all, let’s make sure we’re all on the same page. You should see something like this when you highlight Main.storyboard in the XCode Project Navigator:
-
-![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.45.40%20PM.png)
 
 
-### 3.2 XCode 5 Interface Builder Designer View
+### 3.2 Adding Interface Builder Designer Views
+
+Within this designer,  you will drag 3 UI elements onto the screen. These UI elements will consist of a "UILabel", a "UITextField" and a "UIButton". These elements to the code so that we can access and manipulate these elements from ViewController.m.
+
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.56.36%20PM.png)
 
 Don’t worry if you see two panes instead of one. You can toggle it with the Assistant Editor view button in the upper right hand corner of XCode.
 
