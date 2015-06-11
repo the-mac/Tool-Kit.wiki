@@ -153,7 +153,7 @@ Note: On the iPhone 6 the views are not fully on screen. In the next section we 
 
 ## 5 Converting UI To Universal
 
-The easiest way to add, edit, or remove constraints is to use the visual layout tools in Interface Builder. Creating a constraint is as simple as Control-dragging between two views, or to add multiple constraints at once, you simply use the various pop-up windows.
+The easiest way make you UI Universal is by using constraints. And the easiest way to add, edit, or remove constraints is to use the visual layout tools in Interface Builder. Creating a constraint is as simple as Control-dragging between two views, which includes the default view provided.
 
 ### 5.1 Working with Constraints
 
