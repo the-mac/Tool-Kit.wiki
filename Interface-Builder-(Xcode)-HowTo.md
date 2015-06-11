@@ -268,18 +268,18 @@ There are several ways to add constraints depending on the level of precision yo
 ## 7 Connecting UI To Source Code
 When connecting the UI (View) to the Source (Controller), we will use Actions, and Outlets. These IB items can be added to the source files by dragging and dropping. The first step to allowing this to happen is showing multiple editing panes. We do this by clicking the "Show the Assistant Editor" icon:
 
-![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.19.29%20PM.png)
+![Show the Assistant Editor](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.19.29%20PM.png)
 
 #### Actions
-Commonly known as IBActions handle user interaction in UIViewControllers
+Commonly known as IBActions, handle user interaction in UIViewControllers
 
 #### Outlets
-Commonly known as IBOutlets expose interface elements as properties in UIViewControllers
+Commonly known as IBOutlets, expose interface elements as properties in UIViewControllers
 
 ### 7.1 Creating an IBAction
 Our first step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by dragging from a component in IB to the source file:
 
-![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%209.16.36%20PM.png)
+![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
 
 The difference lies within the syntax that is generated.
 
@@ -297,6 +297,12 @@ With Objective-C it will look as follows:
 	- (IBAction)dropText { //INSIDE OF ViewController.m
     	...
     }
+
+The second step to creating this action is to declare its properties:
+
+![Adding Action Properties](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.24.58%20PM.png)
+
+Note: We choose to make the connection Type "Action" and set the arguments to "None".
 
 ![Adding Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
 
