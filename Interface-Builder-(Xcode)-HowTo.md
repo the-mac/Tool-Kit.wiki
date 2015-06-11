@@ -304,7 +304,7 @@ The second step to creating this action is to declare its properties:
 
 Note: We choose to make the connection Type "Action" and set the arguments to "None".
 
-![Adding Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
+![Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
 
 Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tell us that the marked item is connected to IB.
 
@@ -322,21 +322,6 @@ With Swift it will look as follows:
 With Objective-C it will look as follows:
     
     @property (weak, nonatomic) IBOutlet UITextField *droppedText;
-
-Now all we have to do is to hook up the user interface elements to our code so we can change what is displayed via code. This is a two step process:
-
--First we have to expose these elements to ViewController.m as properties and give them names so that we can refer to these elements from ViewController.m.
-
--Secondly, we have to handle the action of the user clicking the button and changing the images in the DieViews.
-
-Ok, so let’s do the first:
-
-We can expose the UI elements we’ve created through Interface Builder by simply dragging and dropping. In the Navigator Pane, make sure that you’ve got ViewController.XIB selected so you should be seeing your user interface in the Editor Area. Next, make sure you have the Assistant Editor turned on so that your Editor Area is split into two panes.
-
-The left pane is the user interface and the right pane is ViewController.h.
-
-You’ll end up with something like this on your screen:
-![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 
 ### 7.2 XCode Adding IBOutlet in Assistant Editor View
