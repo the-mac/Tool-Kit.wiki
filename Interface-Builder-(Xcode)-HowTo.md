@@ -264,11 +264,9 @@ There are several ways to add constraints depending on the level of precision yo
 ## 4 Connecting UI To Source Code
 When connecting the UI (View) to the Source (Controller), we will use Actions, and Outlets.
 
-#### Actions
-Commonly known as IBActions, handle user interaction in UIViewControllers
+#### Actions: _Commonly known as IBActions, handle user interaction in UIViewControllers_
 
-#### Outlets
-Commonly known as IBOutlets, expose interface elements as properties in UIViewControllers
+#### Outlets: _Commonly known as IBOutlets, expose interface elements as properties in UIViewControllers_
 
 These IB items can be added to the source files by dragging and dropping. The first step to allowing this to happen is showing multiple editing panes. We do this by clicking the "Show the Assistant Editor" icon:
 
@@ -330,7 +328,7 @@ With Objective-C it will look as follows:
     @property (weak, nonatomic) IBOutlet UITextField *droppedText;
     @property (weak, nonatomic) IBOutlet UILabel *dropZone;
 
-Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed. Also, not that the drag and drop technique that we used here to create Actions and Outlets, is just one of a few ways in which we can create references to Interface Builder elements.
+Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed. Also, the drag and drop technique that we used here to create Actions and Outlets, is just one of a few ways in which we can create references to Interface Builder elements.
 
 ### 4.3 Completing Interfaces
 
