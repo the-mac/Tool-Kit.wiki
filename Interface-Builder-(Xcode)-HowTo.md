@@ -268,12 +268,14 @@ There are several ways to add constraints depending on the level of precision yo
 ## 7 Connecting UI To Source Code
 When connecting the UI (View) to the Source (Controller), we will use Actions, and Outlets.
 
-    Actions: Commonly known as IBActions handle user interaction in UIViewControllers
+#### Actions
+Commonly known as IBActions handle user interaction in UIViewControllers
 
-    Outlets: Commonly known as IBOutlets expose interface elements as properties in UIViewControllers
+#### Outlets
+Commonly known as IBOutlets expose interface elements as properties in UIViewControllers
 
 ### 7.1 Creating an IBAction
-The first step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by dragging from a component in IB to the source file:
+Our first step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by dragging from a component in IB to the source file:
 
 ![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%209.16.36%20PM.png)
 
