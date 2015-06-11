@@ -90,10 +90,10 @@ We can then begin dragging the first element onto the IB, which will look as fol
 
 Note: The Label is lined up horizontally within the ViewController during the drag, and this will be very important in a later step.
 
-https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.57.05%20PM.png
+
 Lastly, we can double click and edit the first element's text to say "All text will be dropped here", which will initially look as follows:
 
-![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.56.36%20PM.png)
+![Edit Label](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.57.05%20PM.png)
 
 ### 3.3 Adding Text Field To Interface Builder Designer
 
