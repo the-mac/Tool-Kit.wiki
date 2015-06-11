@@ -90,12 +90,6 @@ We can then begin dragging the first element onto the IB, which will look as fol
 
 Note: The Label is lined up horizontally within the ViewController during the drag, and this will be very important in a later step.
 
-Don’t worry if you see two panes instead of one. You can toggle it with the Assistant Editor view button in the upper right hand corner of XCode.
-
-If you don’t see the library pane with the UI elements in the lower right hand corner, you may be looking at the wrong tab of the library pane.
-
-![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
-
 
 ### 3.3 Adding the background
 
