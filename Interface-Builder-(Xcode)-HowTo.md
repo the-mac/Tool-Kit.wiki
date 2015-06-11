@@ -121,6 +121,11 @@ Note: The Button will also be lined up horizontally within the ViewController, b
 
 ![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.01.55%20PM.png)
 
+
+Lastly, we can double click and edit the last element's text to say "Drop Text", which will look as follows:
+
+![Drop Text](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.02.12%20PM.png)
+
 ### 3.4 XCode Interface Builder Designer View
 
 If you can’t drop the UIImageView element onto the view, you may be in “zoomed out” mode. Double click any empty area on the storyboard to zoom back in and you should be able to drop elements onto the view.
