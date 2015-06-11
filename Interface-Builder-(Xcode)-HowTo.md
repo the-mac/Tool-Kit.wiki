@@ -75,11 +75,11 @@ When we created the project, XCode added a Main.storyboard file to our project. 
 
 ![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.45.40%20PM.png)
 
-Note: On the right hand side of Xcode and IB is the Identity Inspector. You may notice the reference  to the Main.storyboard is the name of the currently selected Storyboard. At the bottom of the Identity Inspector is the library of Views/Components that can be added to the Storyboard.
+Note: On the right hand side of Xcode and IB is the Identity Inspector. You may notice the reference  to the Main.storyboard is the name of the currently selected Storyboard. At the bottom of the Identity Inspector is the library of Views/Components that can be added to the Storyboard. Soon, you will drag 3 UI elements onto the StoryBoard. These UI elements will consist of a "UILabel", a "UITextField" and a "UIButton". 
 
-### 3.2 Adding Views To Interface Builder Designer
+### 3.2 Adding Label To Interface Builder Designer
 
-Within this designer, you will drag 3 UI elements onto the screen. These UI elements will consist of a "UILabel", a "UITextField" and a "UIButton". We can find the first component in the library faster by typing "Label" in the search box.
+ We can find the first component in the library faster by typing "Label" in the search box.
 
 ![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.58.33%20PM.png)
 
@@ -90,8 +90,12 @@ We can then begin dragging the first element onto the IB, which will look as fol
 
 Note: The Label is lined up horizontally within the ViewController during the drag, and this will be very important in a later step.
 
+https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.57.05%20PM.png
+Lastly, we can double click and edit the first element's text to say "All text will be dropped here", which will initially look as follows:
 
-### 3.3 Adding the background
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.56.36%20PM.png)
+
+### 3.3 Adding Text Field To Interface Builder Designer
 
 Let’s change the background of this view. You should’ve added the image assets to your asset catalog from an earlier step.
 
