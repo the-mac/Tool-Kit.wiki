@@ -159,7 +159,7 @@ The easiest way make you UI Universal is by using constraints. And the easiest w
 
 When you drag out an element from the Object Library and drop it on the Interface Builder canvas, it starts out unconstrained to make it easy to prototype your interface by dragging elements around. If you build and run without adding any constraints to an element, you’ll find that Interface Builder fixes the element’s width and height, and pins its position relative to the top left corner of the superview; this means that resizing the window doesn’t move or resize the elements. To make your interface react correctly to changes in size or orientation, you need to start adding constraints.
 
-#### Adding Constraints with Control-Drag
+#### Adding Spacing Constraints with Control-Drag
 The fastest way to add a constraint is by holding down the Control key and dragging from a view on the canvas. You can Control-drag from an element to itself, to its container, or to another element.
 
 In the case of the Button and the Text Field (below), we will Control-drag to another element, to make the spacing between them a constraint:
@@ -173,7 +173,7 @@ Note: Here, we are draging between two elements, to pin the element’s to each 
 Note: This Control-drag method is a quick, precise tool for creating a single constraint when you know exactly what type of constraint you want and where you want it.
 
 
-#### Adding Remaining Constraints
+#### Adding Remaining Spacing Constraints
 In the case of the Label and the Text Field (below), we will again Control-drag between elements, to make the spacing between them a constraint:
 
 ![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.04%20AM.png)
@@ -184,23 +184,13 @@ Once this operation is complete, all three views will be vertically aligned with
 
 Note: This set of constraints brings us one step close to completing the UI design in IB.
 
-
-#### Editing Constraints
-
-You can change the constant, relation, and priority of a constraint. You can edit these properties either by double-clicking the constraint on the canvas and editing the value, or by selecting the constraint and using the Attributes inspector. You cannot, however, change the type of a constraint (for example, you can’t change a width constraint into a height constraint).
-
-Note: Although Xcode does not generate a warning or an error when you build a user interface that does not have appropriate constraints, you should not ship your application in such a state.
-There are several ways to add constraints depending on the level of precision you want and the number of constraints you want to add at a time. Check out [Working with Constraints in Interface Builder](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AutolayoutPG/WorkingwithConstraints/WorkingwithConstraints.html) for more detail on this configuration process (or for troubleshooting).
-
-## 6 Run iOS Interfaces project on Simulator
-
-### 6.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 5.2 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 6.2 Start Simulator and Run iOS Interfaces
+### 5.3 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
@@ -215,6 +205,28 @@ The Interfaces Application running on the Simulator will currently look as follo
 ![Running on Simulator](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.04.23%20PM.png)
 
 Note: On the iPhone 6 the views are not fully on screen. In the next section we will take care of this iOS Universal layout problem by adding constraints.
+
+
+### 5.4 Adding Alignment Constraints with Control-Drag
+
+#### Adding Alignment Constraints
+In the case of the Button and the Background View (below), we will Control-drag to the background, to make the alignment within the background view a constraint:
+
+![Button and the Background](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.51.35%20AM.png)
+
+Note: Here, we are draging between the button and the view it sits on, to pin the element to the view  horizontally centered in the container.
+
+![Button and the Background Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.51.48%20AM.png)
+
+
+#### Adding Remaining Alignment Constraints
+
+#### Editing Constraints
+
+You can change the constant, relation, and priority of a constraint. You can edit these properties either by double-clicking the constraint on the canvas and editing the value, or by selecting the constraint and using the Attributes inspector. You cannot, however, change the type of a constraint (for example, you can’t change a width constraint into a height constraint).
+
+Note: Although Xcode does not generate a warning or an error when you build a user interface that does not have appropriate constraints, you should not ship your application in such a state.
+There are several ways to add constraints depending on the level of precision you want and the number of constraints you want to add at a time. Check out [Working with Constraints in Interface Builder](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AutolayoutPG/WorkingwithConstraints/WorkingwithConstraints.html) for more detail on this configuration process (or for troubleshooting).
 
 ## 7 Connecting UI To Source Code
 
