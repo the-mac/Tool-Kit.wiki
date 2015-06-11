@@ -202,10 +202,35 @@ Delete any constraint at any time by selecting it on the canvas or in the outlin
 
 
 Note: Check out [Working with Constraints in Interface Builder](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AutolayoutPG/WorkingwithConstraints/WorkingwithConstraints.html) for more detail on this configuration process (or for troubleshooting).
-## 4 Connecting UI To Source Code
+
+## 6 Run iOS Interfaces project on Simulator
+
+### 6.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+
+Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
+
+The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
+
+### 6.2 Start Simulator and Run iOS Interfaces
+
+The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
+
+![Run Interfaces](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.15.47%20PM.png)
+
+Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
+
+![Build and Run](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.16.14%20PM.png)
+
+The Interfaces Application running on the Simulator will currently look as follows:
+
+![Running on Simulator](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.04.23%20PM.png)
+
+Note: On the iPhone 6 the views are not fully on screen. In the next section we will take care of this iOS Universal layout problem by adding constraints.
+
+## 7 Connecting UI To Source Code
 
 
-### 4.1 IBOutlets: exposing interface elements as properties in ViewController
+### 7.1 IBOutlets: exposing interface elements as properties in ViewController
 
 Now all we have to do is to hook up the user interface elements to our code so we can change what is displayed via code. This is a two step process:
 
@@ -223,7 +248,7 @@ You’ll end up with something like this on your screen:
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 
-### 4.2 XCode Adding IBOutlet in Assistant Editor View
+### 7.2 XCode Adding IBOutlet in Assistant Editor View
 
 If you don’t have ViewController.h in the right pane, you can use the jump bar or the button in the corner of the right pane to select it.
 
@@ -233,11 +258,11 @@ You should see something like this:
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
-### 4.3 XCode Adding IBOutlet in Assistant Editor View
+### 7.3 XCode Adding IBOutlet in Assistant Editor View
 
 When you let go, a little dialog will popup where you can name the IBOutlet that you just created. I’ve named it “sumLabel”.
 
-### 4.4 XCode Adding IBOutlet in Assistant Editor View
+### 7.4 XCode Adding IBOutlet in Assistant Editor View
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
@@ -249,7 +274,7 @@ XCode Adding IBOutlet in Assistant Editor View
 Remember to import “DieView.h” so that the class is recognized! (see below)
 Your ViewController.h file should end up looking something like this:
 
-### 4.5 XCode Adding IBOutlet in Assistant Editor View
+### 7.5 XCode Adding IBOutlet in Assistant Editor View
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 IBOutlets
@@ -263,12 +288,12 @@ IBActions: Handling user interaction in ViewController
 
 In order to add an event handler to our code to handle the button click, we can use the drag and drop technique again except this time, make sure that ViewController.m is opened on the right pane because remember, implementation code goes in the implementation file.
 
-### 4.6 XCode Adding IBAction in Assistant Editor View
+### 7.6 XCode Adding IBAction in Assistant Editor View
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 Once you have ViewController.xib opened on the left pane and ViewController.m opened on the right pane, you can once again hold down the ‘control’ key, click the button in the Objects list and drag to the right pane. Let go in a free area and you’ll get a popup to give your IBAction a name. I named mine “rollButtonClicked”.
 
-### 4.7 XCode Adding IBAction in Assistant Editor View
+### 7.7 XCode Adding IBAction in Assistant Editor View
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 IBActions
@@ -276,15 +301,15 @@ Just like IBOutlets are just properties specifically labeled to work with Interf
 So now we’ve created a method to handle the scenario of a user clicking the button. Let’s write the code for our method!
 
 
-## 5 Run Interfaces project (on iPhone OR iPad)
+## 8 Run Interfaces project (on iPhone OR iPad)
 
-### 5.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 8.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 5.2 Start Simulator and Run iOS Interfaces
+### 8.2 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
