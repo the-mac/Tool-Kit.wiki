@@ -232,7 +232,7 @@ And, finally in the case of the Label and the Background View (below), we will C
 
 ![Label and the Background](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.42.51%20AM.png)
 
-Note: Here, we are dragging between the Label and the view it sits on (or container), to pin the element within the view horizontally centered.
+Note: Here, we are dragging between the Label and the view it sits on (or container), to pin the element within the view horizontally centered (in any Orientation/Rotation).
 
 ![Label and the Background Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.43.09%20AM.png)
 
