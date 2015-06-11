@@ -32,7 +32,7 @@ Select the "Create a new Xcode Project" option. Then select under the iOS sectio
 
 Finally provide a Name in the box labeled Product Name, by the name "iOS Interfaces", the Language can be "Objective-C OR Swift" and the Devices set to "Universal".
 
-![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.43%20AM.png)
+![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.42.02%20PM.png)
 
 Click Next to move on to selecting a location for the Application source code.
 
@@ -50,7 +50,7 @@ The most relevant section is [#3 Run sample implementation on Simulator](https:/
 
 Once you have a working Simulator, you can start the iOS Application.
 
-### 2.2 Start Simulator and Run Interfaces
+### 2.2 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the UICatalog App, but you need to select which one you would like to use:
 
