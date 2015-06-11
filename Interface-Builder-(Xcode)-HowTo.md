@@ -316,8 +316,8 @@ With Objective-C it will look as follows:
 
 Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tell us that the marked item is connected to IB.
 
-### 7.2 Creating an IBOutlet
-Our second step to connecting the UI (View) to the Source (Controller), is to create an Outlet. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
+### 7.2 Creating IBOutlets
+Our second step to connecting the UI (View) to the Source (Controller), is to create Outlets. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
 
 ![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
 
@@ -334,55 +334,28 @@ With Objective-C it will look as follows:
     @property (weak, nonatomic) IBOutlet UITextField *droppedText;
     @property (weak, nonatomic) IBOutlet UILabel *dropZone;
 
-Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed.
+Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed. The drag and drop technique that we used to create Actions and Outlets, is just one of a few ways in which we can create references to Interface Builder elements.
 
-### 7.2 XCode Adding IBOutlet in Assistant Editor View
+### 7.1 Completing Interfaces
 
-If you don’t have ViewController.h in the right pane, you can use the jump bar or the button in the corner of the right pane to select it.
+The final step in the "iOS Interfaces" project is to handle the dropText UIButton Action.
 
-Once you see that on your screen, it’s time to hold the “control” key, click on the sum UILabel item in the Objects list of Interface Builder and drag it over to the right pane, letting go right underneath the “@interface” heading.
+The difference between Swift and Objective-C implementations lies within the syntax that was generated.
 
-You should see something like this:
+With Swift it will look as follows:
+    
+    @IBAction func dropText() { //INSIDE OF ViewController.swift
+        if let text = droppedText.text {
+            dropZone.text = text
+        }
+    }
+    
+With Objective-C it will look as follows:
 
-![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+    - (IBAction)dropText { //INSIDE OF ViewController.m
+        [self.dropZone setText:self.droppedText.text];
+    }
 
-### 7.3 XCode Adding IBOutlet in Assistant Editor View
-
-When you let go, a little dialog will popup where you can name the IBOutlet that you just created. I’ve named it “sumLabel”.
-
-### 7.4 XCode Adding IBOutlet in Assistant Editor View
-
-![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
-
-Repeat the steps above to create an IBOutlet for both DieViews.
-
-XCode Adding IBOutlet in Assistant Editor View
-![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
-
-Remember to import “DieView.h” so that the class is recognized! (see below)
-Your ViewController.h file should end up looking something like this:
-
-### 7.5 XCode Adding IBOutlet in Assistant Editor View
-![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
-
-IBOutlets
-You just created some IBOutlets to expose the Interface Builder elements to code. Essentially, you’re creating some properties that has an IBOutlet designation to indicate that they’re to be assigned from Interface Builder.
-
-The drag and drop technique that you used to create them is just one of a few ways in which you can hook up Interface Builder elements to IBOutlet properties. An alternative is that you can manually type out the IBOutlet properties in ViewController.h and then just assign the UI Elements to these outlets through Interface Builder.
-
-The next step is to handle the scenario when the user taps the “Roll” button.
-
-IBActions: Handling user interaction in ViewController
-
-In order to add an event handler to our code to handle the button click, we can use the drag and drop technique again except this time, make sure that ViewController.m is opened on the right pane because remember, implementation code goes in the implementation file.
-
-### 7.6 XCode Adding IBAction in Assistant Editor View
-![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
-
-Once you have ViewController.xib opened on the left pane and ViewController.m opened on the right pane, you can once again hold down the ‘control’ key, click the button in the Objects list and drag to the right pane. Let go in a free area and you’ll get a popup to give your IBAction a name. I named mine “rollButtonClicked”.
-
-### 7.7 XCode Adding IBAction in Assistant Editor View
-![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
 
 IBActions
 Just like IBOutlets are just properties specifically labeled to work with Interface Builder, IBActions are methods that are specially labeled to work with Interface Builder.
