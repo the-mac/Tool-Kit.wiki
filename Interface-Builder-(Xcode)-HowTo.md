@@ -277,7 +277,7 @@ Commonly known as IBActions, handle user interaction in UIViewControllers
 Commonly known as IBOutlets, expose interface elements as properties in UIViewControllers
 
 ### 7.1 Creating an IBAction
-Our first step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by dragging from a component in IB to the source file:
+Our first step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by Control-Dragging from a component in IB to the source file:
 
 ![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
 
@@ -308,10 +308,10 @@ Note: We choose to make the connection Type "Action" and set the arguments to "N
 
 Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tell us that the marked item is connected to IB.
 
-### 7.2 IBOutlets: exposing interface elements as properties in ViewController
-The first step to connecting the UI (View) to the Source (Controller), is to create an Outlet. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can be created simply by dragging from IB to the source file:
+### 7.2 Creating an IBOutlet
+Our second step to connecting the UI (View) to the Source (Controller), is to create an Outlet. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
 
-![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%209.16.36%20PM.png)
+![Adding Outlets](#)
 
 The difference lies within the syntax that is generated.
 
