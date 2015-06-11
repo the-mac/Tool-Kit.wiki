@@ -266,7 +266,19 @@ Note: Although Xcode does not generate a warning or an error when you build a us
 There are several ways to add constraints depending on the level of precision you want and the number of constraints you want to add at a time. Check out [Working with Constraints in Interface Builder](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AutolayoutPG/WorkingwithConstraints/WorkingwithConstraints.html) for more detail on this configuration process (or for troubleshooting).
 
 ## 7 Connecting UI To Source Code
+The first step to connecting the UI (View) to the Source (Controller), is to create an Outlet. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can be created simply by dragging from IB to the source file:
 
+![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%209.16.36%20PM.png)
+
+The difference lies within the syntax that is generated.
+
+With Swift it will look as follows:
+    
+    @IBOutlet weak var droppedText: UITextField!
+    
+With Objective-C it will look as follows:
+    
+    @property (weak, nonatomic) IBOutlet UITextField *droppedText;
 
 ### 7.1 IBOutlets: exposing interface elements as properties in ViewController
 
