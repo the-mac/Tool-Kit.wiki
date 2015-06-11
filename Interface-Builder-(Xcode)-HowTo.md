@@ -166,9 +166,7 @@ In the case of the Label and the Text Field (below), we will Control-drag to ano
 
 ![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.29.39%20AM.png)
 
-Depending on what you drag to and which direction you drag in, Auto Layout limits the possibilities of constraints appropriately.
-
-For example, we are draging vertically between the elements, to pin the element’s to each other vertically in the container.
+Note: Depending on what you drag to and which direction you drag in, Auto Layout limits the possibilities of constraints appropriately. For example, we are draging between two elements, to pin the element’s to each other vertically in the container.
 
 ![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.52.26%20AM.png)
 
