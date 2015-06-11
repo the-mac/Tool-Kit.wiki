@@ -321,7 +321,7 @@ With Swift it will look as follows:
     
 With Objective-C it will look as follows:
     
-    @property (weak, nonatomic) IBOutlet UITextField *droppedText;
+    @property (weak, nonatomic) IBOutlet UITextField *droppedText; //INSIDE OF ViewController.h
 
 
 ### 7.2 XCode Adding IBOutlet in Assistant Editor View
