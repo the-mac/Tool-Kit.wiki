@@ -150,7 +150,7 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.17.33%20PM.png)
 
-## 5 Converting UI To Be Universal
+## 5 Converting UI To Universal
 
 ### 5.1 Working with Constraints
 
