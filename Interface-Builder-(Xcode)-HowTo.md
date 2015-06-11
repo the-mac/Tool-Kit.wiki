@@ -76,9 +76,9 @@ When we created the project, XCode added a Main.storyboard file to our project. 
 ![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.45.40%20PM.png)
 
 
-### 3.2 Adding Interface Builder Designer Views
+### 3.2 Adding Views To Interface Builder Designer
 
-Within this designer,  you will drag 3 UI elements onto the screen. These UI elements will consist of a "UILabel", a "UITextField" and a "UIButton". These elements to the code so that we can access and manipulate these elements from ViewController.m.
+Within this designer, you will drag 3 UI elements onto the screen. These UI elements will consist of a "UILabel", a "UITextField" and a "UIButton". Dragging the first element onto the IB will look as follows:
 
 ![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.56.36%20PM.png)
 
