@@ -153,7 +153,7 @@ Note: On the iPhone 6 the views are not fully on screen. In the next section we 
 
 ## 5 Converting UI To Universal
 
-The easiest way make you UI Universal is by using constraints. And the easiest way to add, edit, or remove constraints is to use the visual layout tools in Interface Builder. Creating a constraint is as simple as Control-dragging between two views, which includes the default view provided.
+The easiest way make you UI Universal is by using constraints. And the easiest way to add, edit, or remove constraints is to use the visual layout tools in Interface Builder. Creating a constraint is as simple as Control-dragging between two views, which includes the default (container/background) view provided.
 
 ### 5.1 Working with Constraints
 
@@ -326,11 +326,14 @@ The difference lies within the syntax that is generated.
 With Swift it will look as follows:
     
     @IBOutlet weak var droppedText: UITextField!
+    @IBOutlet weak var dropZone: UILabel!
     
 With Objective-C it will look as follows:
-    
-    @property (weak, nonatomic) IBOutlet UITextField *droppedText; //INSIDE OF ViewController.h
+    //INSIDE OF ViewController.h
+    @property (weak, nonatomic) IBOutlet UITextField *droppedText;
+    @property (weak, nonatomic) IBOutlet UILabel *dropZone;
 
+Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text. If we had an Outlet for the UIButton it would only be redundant, because the text from the UIButton is not needed, nor changed.
 
 ### 7.2 XCode Adding IBOutlet in Assistant Editor View
 
