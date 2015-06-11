@@ -84,7 +84,7 @@ Within this designer, you will drag 3 UI elements onto the screen. These UI elem
 ![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.58.33%20PM.png)
 
 
-Dragging the first element onto the IB will look as follows:
+We can then begin dragging the first element onto the IB, which will look as follows:
 
 ![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.56.36%20PM.png)
 
