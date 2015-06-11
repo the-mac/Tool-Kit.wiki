@@ -162,20 +162,32 @@ When you drag out an element from the Object Library and drop it on the Interfac
 #### Adding Constraints with Control-Drag
 The fastest way to add a constraint is by holding down the Control key and dragging from a view on the canvas. You can Control-drag from an element to itself, to its container, or to another element.
 
-In the case of the Label and the Text Field (below), we will Control-drag to another element, to make the spacing between them a constraint:
+In the case of the Button and the Text Field (below), we will Control-drag to another element, to make the spacing between them a constraint:
 
-![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.29.39%20AM.png)
+![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.29.39%20AM.png)
 
 Note: Depending on what you drag to and which direction you drag in, Auto Layout limits the possibilities of constraints appropriately. For example, we are draging between two elements, to pin the element’s to each other vertically in the container.
 
-![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.52.26%20AM.png)
+![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.52.26%20AM.png)
 
 Note: This Control-drag method is a quick, precise tool for creating a single constraint when you know exactly what type of constraint you want and where you want it.
+
+
+#### Adding Remaining Constraints
+In the case of the Label and the Text Field (below), we will again Control-drag between elements, to make the spacing between them a constraint:
+
+![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.04%20AM.png)
+
+Once this operation is complete, all three views will be vertically aligned with each other:
+
+![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.18%20AM.png)
+
+Note: This set of constraints brings us one step close to completing the UI design in IB.
+
 
 #### Editing Constraints
 
 You can change the constant, relation, and priority of a constraint. You can edit these properties either by double-clicking the constraint on the canvas and editing the value, or by selecting the constraint and using the Attributes inspector. You cannot, however, change the type of a constraint (for example, you can’t change a width constraint into a height constraint).
-
 
 Note: Although Xcode does not generate a warning or an error when you build a user interface that does not have appropriate constraints, you should not ship your application in such a state.
 There are several ways to add constraints depending on the level of precision you want and the number of constraints you want to add at a time. Check out [Working with Constraints in Interface Builder](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AutolayoutPG/WorkingwithConstraints/WorkingwithConstraints.html) for more detail on this configuration process (or for troubleshooting).
