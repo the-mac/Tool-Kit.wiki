@@ -75,6 +75,7 @@ When we created the project, XCode added a Main.storyboard file to our project. 
 
 ![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.45.40%20PM.png)
 
+Note: On the right hand side of Xcode and IB is the Identity Inspector. You may notice the reference  to the Main.storyboard is the name of the currently selected Storyboard. At the bottom of the Identity Inspector is the library of Views/Components that can be added to the Storyboard.
 
 ### 3.2 Adding Views To Interface Builder Designer
 
@@ -87,7 +88,6 @@ Don’t worry if you see two panes instead of one. You can toggle it with the As
 If you don’t see the library pane with the UI elements in the lower right hand corner, you may be looking at the wrong tab of the library pane.
 
 ![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
-
 
 
 ### 3.3 Adding the background
