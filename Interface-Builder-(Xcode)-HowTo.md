@@ -182,7 +182,7 @@ Once this operation is complete, all three views will be vertically spaced from 
 
 ![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.18%20AM.png)
 
-Note: This set of constraints brings us one step close to completing the UI design in IB.
+Note: This set of constraints brings us one step closer to completing the UI design in IB.
 
 ### 5.2 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
@@ -204,7 +204,7 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 ![Running on Simulator](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.04.23%20PM.png)
 
-Note: On the iPhone 6 the views are not fully on screen. In the next section we will take care of this iOS Universal layout problem by adding alignment constraints.
+Note: On the iPhone 6 the views are not fully on screen. We are now ready to take care of this iOS Universal layout problem by adding alignment constraints.
 
 
 ### 5.4 Adding Alignment Constraints with Control-Drag
@@ -224,7 +224,7 @@ In the case of the Text Field and the Background View (below), we will Control-d
 
 ![Text Field and the Background](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.56.25%20AM.png)
 
-Note: Here, we are dragging between the Text Field and the view it sits on (or container), to pin the element within the view horizontally centered.
+Note: Here, we drag between the Text Field and the view it sits on (or container), to make it horizontally centered.
 
 ![Text Field and the Background Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.56.45%20AM.png)
 
@@ -293,7 +293,7 @@ The second step to creating this action is to declare its properties:
 
 ![Adding Action Properties](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.24.58%20PM.png)
 
-Note: We choose to make the connection Type "Action" and set the arguments to "None".
+Note: We choose to make the Connection type "Action" and set the Arguments to "None".
 
 The difference between Swift and Objective-C lies within the syntax that is generated.
 
@@ -314,10 +314,10 @@ With Objective-C it will look as follows:
 
 ![Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
 
-Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tell us that the marked item is connected to IB.
+Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tells us that the marked item is connected to IB.
 
 ### 7.2 Creating IBOutlets
-Our second step to connecting the UI (View) to the Source (Controller), is to create Outlets. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
+Our second step to connecting the UI (View) to the Source (Controller), is to create Outlets to the droppedText (UITextField) and dropZone (UILabel) IB components. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
 
 ![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
 
@@ -334,7 +334,7 @@ With Objective-C it will look as follows:
     @property (weak, nonatomic) IBOutlet UITextField *droppedText;
     @property (weak, nonatomic) IBOutlet UILabel *dropZone;
 
-Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed. The drag and drop technique that we used to create Actions and Outlets, is just one of a few ways in which we can create references to Interface Builder elements.
+Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed. Also, not that the drag and drop technique that we used here to create Actions and Outlets, is just one of a few ways in which we can create references to Interface Builder elements.
 
 ### 7.1 Completing Interfaces
 
