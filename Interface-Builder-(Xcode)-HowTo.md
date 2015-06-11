@@ -52,7 +52,7 @@ Once you have a working Simulator, you can start the iOS Application.
 
 ### 2.2 Start Simulator and Run iOS Interfaces
 
-The Simulators are ready to be started for the UICatalog App, but you need to select which one you would like to use:
+The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
 ![Run Interfaces](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.15.47%20PM.png)
 
@@ -138,7 +138,7 @@ Once you have a working Simulator, you can start the iOS Application.
 
 ### 4.2 Start Simulator and Run iOS Interfaces
 
-The Simulators are ready to be started for the UICatalog App, but you need to select which one you would like to use:
+The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
 ![Run Interfaces](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.15.47%20PM.png)
 
