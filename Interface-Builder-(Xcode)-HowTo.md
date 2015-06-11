@@ -48,8 +48,6 @@ Note: With this guide you can learn the basics of how to work with iOS Xcode pro
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-Once you have a working Simulator, you can start the iOS Application.
-
 ### 2.2 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
@@ -133,8 +131,6 @@ Lastly, we can double click and edit the last element's text to say "Drop Text",
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
-
-Once you have a working Simulator, you can start the iOS Application.
 
 ### 4.2 Start Simulator and Run iOS Interfaces
 
@@ -287,8 +283,6 @@ So now we’ve created a method to handle the scenario of a user clicking the bu
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
-
-Once you have a working Simulator, you can start the iOS Application.
 
 ### 5.2 Start Simulator and Run iOS Interfaces
 
