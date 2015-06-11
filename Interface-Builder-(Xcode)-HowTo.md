@@ -148,7 +148,7 @@ Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at 
 
 The Interfaces Application running on the Simulator will currently look as follows:
 
-![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.17.33%20PM.png)
+![Running on Simulator](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.04.23%20PM.png)
 
 ## 5 Converting UI To Universal
 
