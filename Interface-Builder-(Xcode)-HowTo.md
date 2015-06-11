@@ -255,7 +255,7 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 ![Running on Simulators](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%209.16.36%20PM.png)
 
-Note: On all devices the views show on screen as expected, and this is exactly what is means to use iOS' Universal layout configuration.
+Note: On all devices the views show on screen as expected, and this is exactly what it means to use iOS' Universal layout configuration.
 
 #### Editing Constraints
 
