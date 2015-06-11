@@ -295,9 +295,7 @@ The second step to creating this action is to declare its properties:
 
 Note: We choose to make the connection Type "Action" and set the arguments to "None".
 
-![Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
-
-The difference lies within the syntax that is generated.
+The difference between Swift and Objective-C lies within the syntax that is generated.
 
 With Swift it will look as follows:
     
@@ -313,6 +311,8 @@ With Objective-C it will look as follows:
 	- (IBAction)dropText { //INSIDE OF ViewController.m
     	...
     }
+
+![Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
 
 Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tell us that the marked item is connected to IB.
 
