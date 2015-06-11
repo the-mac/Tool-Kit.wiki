@@ -280,7 +280,7 @@ These IB items can be added to the source files by dragging and dropping. The fi
 
 Note: Clicking on the icon above will open two editor panes.
 
-![Show the Assistant Editor](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.20.28%20PM.png)
+![Showing Assistant Editor](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.20.28%20PM.png)
 
 
 
