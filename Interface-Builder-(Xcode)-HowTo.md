@@ -42,16 +42,13 @@ Click Next to move on to selecting a location for the Application source code.
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.25.10%20AM.png)
 
 
-
-## 2 Run iOS Interfaces project on Simulator
-
-### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 1.2 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 2.2 Start Simulator and Run iOS Interfaces
+### 1.3 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
@@ -67,10 +64,10 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 
 
-## 3 Creating User Interface (UI)
+## 2 Creating User Interface (UI)
 
 
-### 3.1 Examine Interface Builder (IB)
+### 2.1 Examine Interface Builder (IB)
 
 When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class. If you click on this Main.storyboard file, XCode will change the Editor Area to the Interface Builder Designer:
 
@@ -78,7 +75,7 @@ When we created the project, XCode added a Main.storyboard file to our project. 
 
 Note: On the right hand side of Xcode and IB is the Identity Inspector. You may notice the reference  to the Main.storyboard is the name of the currently selected Storyboard. At the bottom of the Identity Inspector is the library of Views/Components that can be added to the Storyboard. Soon, you will drag 3 UI elements onto the StoryBoard. These UI elements will consist of a "UILabel", a "UITextField" and a "UIButton". 
 
-### 3.2 Adding Label To Interface Builder Designer
+### 2.2 Adding Label To Interface Builder Designer
 
  We can find the first component in the library faster by typing "Label" in the search box.
 
@@ -97,7 +94,7 @@ Lastly, we can double click and edit the first element's text to say "All text w
 
 ![Edit Label](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.57.05%20PM.png)
 
-### 3.3 Adding Text Field To Interface Builder Designer
+### 2.3 Adding Text Field To Interface Builder Designer
 
  We can find the second component in the library faster by typing "Text" in the search box. What you may also notice is that when clicking on the element in the library there is a note/documentation attached to components.
 
@@ -112,7 +109,7 @@ Note: The Label is also lined up horizontally within the ViewController during t
 
 
 
-### 3.4 Adding Button To Interface Builder Designer
+### 2.4 Adding Button To Interface Builder Designer
 
 The last component can also be searched for in the library by typing "Button" in the search box. Once found, we can begin dragging the last element onto the IB, which will look as follows:
 
@@ -127,15 +124,14 @@ Lastly, we can double click and edit the last element's text to say "Drop Text",
 
 ![Drop Text](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.02.12%20PM.png)
 
-## 4 Run iOS Interfaces project on Simulator
 
-### 4.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 2.5 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 4.2 Start Simulator and Run iOS Interfaces
+### 2.6 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
@@ -151,11 +147,11 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 Note: On the iPhone 6 the views are not fully on screen. In the next section we will take care of this iOS Universal layout problem by adding constraints.
 
-## 5 Converting UI To Universal
+## 3 Converting UI To Universal
 
 The easiest way make you UI Universal is by using constraints. And the easiest way to add, edit, or remove constraints is to use the visual layout tools in Interface Builder. Creating a constraint is as simple as Control-dragging between two views, which includes the default (container/background) view provided.
 
-### 5.1 Working with Constraints
+### 3.1 Working with Constraints
 
 When you drag out an element from the Object Library and drop it on the Interface Builder canvas, it starts out unconstrained to make it easy to prototype your interface by dragging elements around. If you build and run without adding any constraints to an element, you’ll find that Interface Builder fixes the element’s width and height, and pins its position relative to the top left corner of the superview; this means that resizing the window doesn’t move or resize the elements. To make your interface react correctly to changes in size or orientation, you need to start adding constraints.
 
@@ -184,13 +180,13 @@ Once this operation is complete, all three views will be vertically spaced from 
 
 Note: This set of constraints brings us one step closer to completing the UI design in IB.
 
-### 5.2 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 3.2 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 5.3 Start Simulator and Run iOS Interfaces
+### 3.3 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
@@ -207,7 +203,7 @@ The Interfaces Application running on the Simulator will currently look as follo
 Note: On the iPhone 6 the views are not fully on screen. We are now ready to take care of this iOS Universal layout problem by adding alignment constraints.
 
 
-### 5.4 Adding Alignment Constraints with Control-Drag
+### 3.4 Adding Alignment Constraints with Control-Drag
 
 #### Adding Alignment Constraint
 In the case of the Button and the Background View (below), we will Control-drag to the background, to make the alignment within the container a constraint:
@@ -236,13 +232,13 @@ Note: Here, we are dragging between the Label and the view it sits on (or contai
 
 ![Label and the Background Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.43.09%20AM.png)
 
-### 5.5 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 3.5 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 5.6 Start Simulator and Run iOS Interfaces
+### 3.6 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
@@ -265,7 +261,7 @@ You can change the constant, relation, and priority of a constraint. You can edi
 Note: Although Xcode does not generate a warning or an error when you build a user interface that does not have appropriate constraints, you should not ship your application in such a state.
 There are several ways to add constraints depending on the level of precision you want and the number of constraints you want to add at a time. Check out [Working with Constraints in Interface Builder](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AutolayoutPG/WorkingwithConstraints/WorkingwithConstraints.html) for more detail on this configuration process (or for troubleshooting).
 
-## 7 Connecting UI To Source Code
+## 4 Connecting UI To Source Code
 When connecting the UI (View) to the Source (Controller), we will use Actions, and Outlets.
 
 #### Actions
@@ -284,7 +280,7 @@ Note: Clicking on the icon above will open two editor panes.
 
 
 
-### 7.1 Creating an IBAction
+### 4.1 Creating an IBAction
 Our first step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by Control-Dragging from a component in IB to the source file:
 
 ![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
@@ -316,7 +312,7 @@ With Objective-C it will look as follows:
 
 Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tells us that the marked item is connected to IB.
 
-### 7.2 Creating IBOutlets
+### 4.2 Creating IBOutlets
 Our second step to connecting the UI (View) to the Source (Controller), is to create Outlets to the droppedText (UITextField) and dropZone (UILabel) IB components. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
 
 ![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
@@ -336,7 +332,7 @@ With Objective-C it will look as follows:
 
 Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed. Also, not that the drag and drop technique that we used here to create Actions and Outlets, is just one of a few ways in which we can create references to Interface Builder elements.
 
-### 7.1 Completing Interfaces
+### 4.3 Completing Interfaces
 
 The final step in the "iOS Interfaces" project is to handle the dropText UIButton Action.
 
@@ -357,15 +353,13 @@ With Objective-C it will look as follows:
     }
 
 
-## 8 Run Interfaces project (on iPhone OR iPad)
-
-### 8.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 4.4 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 8.2 Start Simulator and Run iOS Interfaces
+### 4.5 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
