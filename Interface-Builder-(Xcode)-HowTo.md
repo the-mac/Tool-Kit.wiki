@@ -12,7 +12,7 @@ In this guide, you will be covering the following topics:
 * [Connecting UI To Source Code](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#4-connecting-ui-to-source-code)
 * [Run Interfaces project (on iPhone OR iPad)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#5-run-interfaces-project-on-iphone-or-ipad)
 
-The source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guide%20-%20Networking/iOS%20Interfaces.zip).
+The source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guides%20-%20Wiki%20Resources/iOS%20Interfaces.zip).
 
 The guide concludes with an iOS IB project that displays UI components on the screen (for iPhone, iPod,  and iPad devices).
 
@@ -308,3 +308,6 @@ The device is now ready for the iOS Client App, so you can go to the "Product" M
 The iOS Client Application running on the device will look as follows:
 
 ![Running on Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/IMG_0002.PNG)
+
+
+Once again, the source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guides%20-%20Wiki%20Resources/iOS%20Interfaces.zip).
