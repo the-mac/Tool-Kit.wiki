@@ -178,7 +178,7 @@ In the case of the Label and the Text Field (below), we will again Control-drag 
 
 ![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.04%20AM.png)
 
-Once this operation is complete, all three views will be vertically aligned with each other:
+Once this operation is complete, all three views will be vertically spaced from each other:
 
 ![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.18%20AM.png)
 
@@ -204,22 +204,58 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 ![Running on Simulator](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.04.23%20PM.png)
 
-Note: On the iPhone 6 the views are not fully on screen. In the next section we will take care of this iOS Universal layout problem by adding constraints.
+Note: On the iPhone 6 the views are not fully on screen. In the next section we will take care of this iOS Universal layout problem by adding alignment constraints.
 
 
 ### 5.4 Adding Alignment Constraints with Control-Drag
 
-#### Adding Alignment Constraints
-In the case of the Button and the Background View (below), we will Control-drag to the background, to make the alignment within the background view a constraint:
+#### Adding Alignment Constraint
+In the case of the Button and the Background View (below), we will Control-drag to the background, to make the alignment within the container a constraint:
 
 ![Button and the Background](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.51.35%20AM.png)
 
-Note: Here, we are draging between the button and the view it sits on, to pin the element to the view  horizontally centered in the container.
+Note: Here, we are dragging between the button and the view it sits on (or container), to pin the element within the view horizontally centered.
 
 ![Button and the Background Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.51.48%20AM.png)
 
 
 #### Adding Remaining Alignment Constraints
+In the case of the Text Field and the Background View (below), we will Control-drag to the background, to make the alignment within the container a constraint:
+
+![Text Field and the Background](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.51.35%20AM.png)
+
+Note: Here, we are dragging between the Text Field and the view it sits on (or container), to pin the element within the view horizontally centered.
+
+![Text Field and the Background Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.51.48%20AM.png)
+
+And, finally in the case of the Label and the Background View (below), we will Control-drag to the background, to make the alignment within the container a constraint:
+
+![Label and the Background](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.51.35%20AM.png)
+
+Note: Here, we are dragging between the Label and the view it sits on (or container), to pin the element within the view horizontally centered.
+
+![Label and the Background Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.51.48%20AM.png)
+### 5.2 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+
+Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
+
+The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
+
+### 5.5 Start Simulator and Run iOS Interfaces
+
+The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
+
+![Run Interfaces](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.15.47%20PM.png)
+
+Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
+
+![Build and Run](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.16.14%20PM.png)
+
+The Interfaces Application running on the Simulator will currently look as follows:
+
+![Running on Simulator](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.04.23%20PM.png)
+
+Note: On the iPhone 6 the views are not fully on screen. In the next section we will take care of this iOS Universal layout problem by adding alignment constraints.
 
 #### Editing Constraints
 
