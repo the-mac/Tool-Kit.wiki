@@ -357,11 +357,6 @@ With Objective-C it will look as follows:
     }
 
 
-IBActions
-Just like IBOutlets are just properties specifically labeled to work with Interface Builder, IBActions are methods that are specially labeled to work with Interface Builder.
-So now we’ve created a method to handle the scenario of a user clicking the button. Let’s write the code for our method!
-
-
 ## 8 Run Interfaces project (on iPhone OR iPad)
 
 ### 8.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
