@@ -30,7 +30,7 @@ Select the "Create a new Xcode Project" option. Then select under the iOS sectio
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.31.35%20AM.png)
 
-Finally provide a Name in the box labeled Product Name, by the name "Interfaces", the Language can be "Objective-C OR Swift" and the Devices set to "Universal".
+Finally provide a Name in the box labeled Product Name, by the name "iOS Interfaces", the Language can be "Objective-C OR Swift" and the Devices set to "Universal".
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.43%20AM.png)
 
