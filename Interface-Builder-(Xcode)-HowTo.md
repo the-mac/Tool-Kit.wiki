@@ -150,6 +150,8 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 ![Running on Simulator](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.04.23%20PM.png)
 
+Note: On the iPhone 6 the views are not fully on screen. In the next section we will take care of this iOS Universal layout problem by adding constraints.
+
 ## 5 Converting UI To Universal
 
 ### 5.1 Working with Constraints
