@@ -253,9 +253,9 @@ Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at 
 
 The Interfaces Application running on the Simulator will currently look as follows:
 
-![Running on Simulator](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.04.23%20PM.png)
+![Running on Simulators](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%209.16.36%20PM.png)
 
-Note: On the iPhone 6 the views are not fully on screen. In the next section we will take care of this iOS Universal layout problem by adding alignment constraints.
+Note: On all devices the views show on screen as expected, and this is exactly what is means to use iOS' Universal layout configuration.
 
 #### Editing Constraints
 
