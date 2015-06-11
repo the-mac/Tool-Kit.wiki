@@ -91,17 +91,33 @@ We can then begin dragging the first element onto the IB, which will look as fol
 Note: The Label is lined up horizontally within the ViewController during the drag, and this will be very important in a later step.
 
 
+
 Lastly, we can double click and edit the first element's text to say "All text will be dropped here", which will initially look as follows:
 
 ![Edit Label](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.57.05%20PM.png)
 
 ### 3.3 Adding Text Field To Interface Builder Designer
 
-Let’s change the background of this view. You should’ve added the image assets to your asset catalog from an earlier step.
+ We can find the second component in the library faster by typing "Text" in the search box. What you may also notice is that when clicking on the element in the library there is a note/documentation attached to components.
 
-Type in “UIImageView” into the library search bar in the lower right hand corner (see screenshot below). This will filter the library for the UIImageView element and you can drag that element and drop it into your view. The UIElement will adjust to encompass the entire area and you should end up with a UIImageView like in the screenshot below:
+![Find Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.59.25%20PM.png)
 
-![Create a project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/XCodeProjectCreation.png)
+
+We can now begin dragging the second element onto the IB, which will look as follows:
+
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.56.36%20PM.png)
+
+Note: The Label is also lined up horizontally within the ViewController during the drag, but this time we make sure the Text Field is the same width as the Label with the note, by dragging the right edge to align with the right edge of the Label.
+
+
+
+### 3.4 Adding Button To Interface Builder Designer
+
+The last component can also be searched for in the library by typing "Button" in the search box. Once found, we can begin dragging the last element onto the IB, which will look as follows:
+
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.01.46%20PM.png)
+
+Note: The Label is also lined up horizontally within the ViewController during the drag, but this time we make sure the Text Field is the same width as the Label with the note, by dragging the right edge to align with the right edge of the Label.
 
 
 ### 3.4 XCode Interface Builder Designer View
