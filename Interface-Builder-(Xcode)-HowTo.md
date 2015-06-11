@@ -266,15 +266,23 @@ Note: Although Xcode does not generate a warning or an error when you build a us
 There are several ways to add constraints depending on the level of precision you want and the number of constraints you want to add at a time. Check out [Working with Constraints in Interface Builder](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AutolayoutPG/WorkingwithConstraints/WorkingwithConstraints.html) for more detail on this configuration process (or for troubleshooting).
 
 ## 7 Connecting UI To Source Code
-When connecting the UI (View) to the Source (Controller), we will use Actions, and Outlets. These IB items can be added to the source files by dragging and dropping. The first step to allowing this to happen is showing multiple editing panes. We do this by clicking the "Show the Assistant Editor" icon:
-
-![Show the Assistant Editor](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.19.29%20PM.png)
+When connecting the UI (View) to the Source (Controller), we will use Actions, and Outlets.
 
 #### Actions
 Commonly known as IBActions, handle user interaction in UIViewControllers
 
 #### Outlets
 Commonly known as IBOutlets, expose interface elements as properties in UIViewControllers
+
+These IB items can be added to the source files by dragging and dropping. The first step to allowing this to happen is showing multiple editing panes. We do this by clicking the "Show the Assistant Editor" icon:
+
+![Show the Assistant Editor](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.19.29%20PM.png)
+
+Note: Clicking on the icon above will open two editor panes.
+
+![Show the Assistant Editor](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.20.28%20PM.png)
+
+
 
 ### 7.1 Creating an IBAction
 Our first step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by Control-Dragging from a component in IB to the source file:
