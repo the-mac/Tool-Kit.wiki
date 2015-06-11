@@ -289,6 +289,14 @@ Our first step to connecting the UI (View) to the Source (Controller), is to cre
 
 ![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
 
+The second step to creating this action is to declare its properties:
+
+![Adding Action Properties](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.24.58%20PM.png)
+
+Note: We choose to make the connection Type "Action" and set the arguments to "None".
+
+![Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
+
 The difference lies within the syntax that is generated.
 
 With Swift it will look as follows:
@@ -305,14 +313,6 @@ With Objective-C it will look as follows:
 	- (IBAction)dropText { //INSIDE OF ViewController.m
     	...
     }
-
-The second step to creating this action is to declare its properties:
-
-![Adding Action Properties](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.24.58%20PM.png)
-
-Note: We choose to make the connection Type "Action" and set the arguments to "None".
-
-![Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
 
 Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tell us that the marked item is connected to IB.
 
