@@ -160,13 +160,17 @@ The easiest way make you UI Universal is by using constraints. And the easiest w
 When you drag out an element from the Object Library and drop it on the Interface Builder canvas, it starts out unconstrained to make it easy to prototype your interface by dragging elements around. If you build and run without adding any constraints to an element, you’ll find that Interface Builder fixes the element’s width and height, and pins its position relative to the top left corner of the superview; this means that resizing the window doesn’t move or resize the elements. To make your interface react correctly to changes in size or orientation, you need to start adding constraints.
 
 #### Adding Constraints with Control-Drag
-The fastest way to add a constraint is by holding down the Control key and dragging from a view on the canvas, much like the way you create links to outlets or actions. This Control-drag method is a quick, precise tool for creating a single constraint when you know exactly what type of constraint you want and where you want it.
+The fastest way to add a constraint is by holding down the Control key and dragging from a view on the canvas. You can Control-drag from an element to itself, to its container, or to another element. In the case of the Label and the Text Field, we will be making the spacing between them a constraint:
 
-You can Control-drag from an element to itself, to its container, or to another element. Depending on what you drag to and which direction you drag in, Auto Layout limits the possibilities of constraints appropriately. For example, if you drag horizontally to the right from an element to its container, you have the options to pin the element’s trailing space or to center it vertically in the container.
+![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.29.39%20AM.png)
 
-../Art/trailing_2x.png
-tip icon
-Tip: To select multiple constraints at a time from the Control-drag menu, hold down the Command or Shift key.
+Depending on what you drag to and which direction you drag in, Auto Layout limits the possibilities of constraints appropriately.
+
+For example, we are draging vertically between the elements, to pin the element’s to each other vertically in the container.
+
+![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.52.26%20AM.png)
+
+Note: This Control-drag method is a quick, precise tool for creating a single constraint when you know exactly what type of constraint you want and where you want it.
 
 #### Editing Constraints
 
