@@ -334,7 +334,7 @@ With Objective-C it will look as follows:
     @property (weak, nonatomic) IBOutlet UITextField *droppedText;
     @property (weak, nonatomic) IBOutlet UILabel *dropZone;
 
-Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text. If we had an Outlet for the UIButton it would only be redundant, because the text from the UIButton is not needed, nor changed.
+Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed.
 
 ### 7.2 XCode Adding IBOutlet in Assistant Editor View
 
