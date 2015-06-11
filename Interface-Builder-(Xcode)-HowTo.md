@@ -329,6 +329,7 @@ With Swift it will look as follows:
     @IBOutlet weak var dropZone: UILabel!
     
 With Objective-C it will look as follows:
+
     //INSIDE OF ViewController.h
     @property (weak, nonatomic) IBOutlet UITextField *droppedText;
     @property (weak, nonatomic) IBOutlet UILabel *dropZone;
