@@ -65,7 +65,7 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 ### 2.1 Examine Interface Builder (IB)
 
-When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class. If you click on this Main.storyboard file, XCode will change the Editor Area to the Interface Builder Designer:
+When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class to display. If you click on this Main.storyboard file, XCode will change the Editor Area to the Interface Builder Designer:
 
 ![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.45.40%20PM.png)
 
