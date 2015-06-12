@@ -262,6 +262,12 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 ## 2 Set up the Front End (UI Configuration)
 
+When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class to display. If you click on this Main.storyboard file, XCode will change the Editor Area to the Interface Builder Designer:
+
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.45.40%20PM.png)
+
+Note: On the right hand side of Xcode and IB is the Identity Inspector. You may notice the reference  to the Main.storyboard is the name of the currently selected Storyboard. At the bottom of the Identity Inspector is the library of Views/Components that can be added to the Storyboard. Soon, you will drag 3 UI elements onto the StoryBoard. These UI elements will consist of a "UITextView", 2 "UITextField"s and 2 "UIButton"s.
+
 ### 2.1 Follow HowTo [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
 Note: With this guide you can learn the basics of how to work with Xcode Interface Builder and some of its nifty features.
 
@@ -270,6 +276,62 @@ The most relevant section is [#2 Creating User Interface (UI)](https://github.co
 
 ### 2.2 Set up the NetworkClient (inside the Interface Builder)
 
+We can find the first component in the library faster by typing "Text" in the search box.
+
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.58.33%20PM.png)
+
+
+We can then begin dragging the first element onto the IB, which will look as follows:
+
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.56.36%20PM.png)
+
+Note: The Text View is lined up horizontally within the ViewController during the drag, and this will be very important in a later step.
+
+
+
+Lastly, we can double click and edit the first element's text to say "All text will be dropped here", which will initially look as follows:
+
+![Edit UITextView](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.57.05%20PM.png)
+
+### 2.3 Adding Text Fields To Interface Builder Designer
+
+We can find the second component in the library faster by typing "Text" in the search box. What you may also notice is that when clicking on the element in the library there is a note/documentation attached to components.
+
+![Find Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.59.25%20PM.png)
+
+
+We can now begin dragging the second element onto the IB, which will look as follows:
+
+![Adding Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.01.10%20PM.png)
+
+
+We will need two Text Fields, so we can now begin dragging the third element onto the IB, which will look as follows:
+
+![Adding Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.01.10%20PM.png)
+
+Note: The Text Field is also lined up horizontally within the ViewController during the drag, but this time we make sure the Text Field is the same width as the Label with the note, by dragging the right edge to align with the right edge of the Label.
+
+
+
+### 2.4 Adding Buttons To Interface Builder Designer
+
+The last components can also be searched for in the library by typing "Button" in the search box. Once found, we can begin dragging the last elements onto the IB, which will look as follows:
+
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.01.46%20PM.png)
+
+Note: The Buttons will also be lined up horizontally within the ViewController, but this time we make sure the Buttons are the same width as the Text Field. We do this by dragging the right edge to align with the right edge of the Text Field, which would look as follows:
+
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.01.55%20PM.png)
+
+
+Lastly, we can double click and edit the last element's text to say "Send", which will look as follows:
+
+![Send Text](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.02.12%20PM.png)
+
+
+
+
+--------
 ![Set up the NetworkClient xib](#)
 
 Select an UIEditText from the Object Library to the Xib file.
