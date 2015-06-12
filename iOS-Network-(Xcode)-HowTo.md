@@ -413,7 +413,7 @@ Using the setUpAllViews method allows for the assignment of all the UI object da
 
 
 ### 4.1 Creating an IBAction
-Our first step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by Control-Dragging from a component in IB to the source file:
+Our second step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by Control-Dragging from a component in IB to the source file:
 
 ![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
 
@@ -421,22 +421,14 @@ The second step to creating this action is to declare its properties:
 
 ![Adding Action Properties](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.24.58%20PM.png)
 
-Note: We choose to make the Connection type "Action" and set the Arguments to "None".
+Note: In this case we name the Action "onClick", and notice that we choose to make the Connection type "Action" and set the Arguments to "None".
 
-The difference between Swift and Objective-C lies within the syntax that is generated.
-
-With Swift it will look as follows:
+The source addition will look as follows:
     
-    @IBAction func dropText() { //INSIDE OF ViewController.swift
-        ...
-    }
-    
-With Objective-C it will look as follows:
-    
-    - (IBAction)dropText; //INSIDE OF ViewController.h
+    - (IBAction)onClick; //INSIDE OF NetworkClient.h
 
 
-	- (IBAction)dropText { //INSIDE OF ViewController.m
+    - (IBAction)onClick { //INSIDE OF NetworkClient.m
     	...
     }
 
