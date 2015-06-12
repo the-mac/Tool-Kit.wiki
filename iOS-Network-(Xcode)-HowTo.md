@@ -235,6 +235,7 @@ These changes will provide the following directory structure:
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/PostNetworkClientRefactor.png)
 
+Note: After adding the file above, you will need to add a reference to "disableConnection" inside NetworkClient.h (as a method declaration).
 
 ### 1.3 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
