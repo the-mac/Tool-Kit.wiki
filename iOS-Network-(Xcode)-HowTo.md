@@ -365,7 +365,49 @@ After making the connections the source will have the following references:
     @property (weak, nonatomic) IBOutlet UIButton * connect;
     @property (weak, nonatomic) IBOutlet UIButton * send;
 
-### 3.2 Set up all views for the application
+### 3.2 Completing the view states management for the application
+
+Adding the following two methods enhances your application, resulting in more control of app UI states (and cleaner code for beginner iOS Developers to use).
+
+     /** References all views that have text changes (e.g, text.setText("some text")).
+     * @param view the id for the view to be changed
+     * @param content the data to be sent to the view
+     **/
+     private void setText(int view, String content)
+     {
+         switch(view)
+        {
+            case R.id.ipBox: ipBox.setText(content); break;
+            case R.id.msgBox: msgBox.setText(content); break;
+            case R.id.text: text.setText(content+"\n\n"); break;
+            case appendText: text.append(content+"\n\n"); break;
+            case msgBoxHint: msgBox.setHint(content); break;
+        }
+     }
+    
+     /**
+     * References all views that have boolean changes (e.g, ipBox.setEnabled(true)).
+     * @param view the id for the view to be changed
+     * @param value the boolean value to be sent to the view
+     **/
+     private void setValues(int view, boolean value)
+     {
+        switch(view)
+        {
+            case R.id.ipBox: ipBox.setEnabled(value); break;
+            case R.id.msgBox: msgBox.setEnabled(value); break;
+            case R.id.send: send.setEnabled(value); break;
+            case R.id.connect: connect.setChecked(value); break;
+        }
+     }
+     
+
+To complete the UI design, you will need to set the msgBox EditText and send Button enabled properties to false. This allows the sending of a message when connected, but excludes errors of when not connected.
+
+![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_3.png)
+
+
+### 3.3 Set up all views for the application
 
 Using the setUpAllViews method allows for the assignment of all the UI object data in one place. The UI objects have outlets to the views that were drug onto the Interface Builder file (e.g., UITextView, UITextField and UIButton).
 	
@@ -413,7 +455,7 @@ Using the setUpAllViews method allows for the assignment of all the UI object da
 
 
 
-### 4.1 Creating an IBAction
+### 3.4 Creating an IBAction
 Our second step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by Control-Dragging from a component in IB to the source file:
 
 ![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
@@ -455,13 +497,13 @@ Note: This change will help with determining whether we are connected to the WiF
 ![Toggle Connect](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
 
 
-### 4.2 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 3.5 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 4.3 Start Simulator and Run iOS Interfaces
+### 3.6 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
@@ -476,54 +518,12 @@ The Interfaces Application running on the Simulator will currently look as follo
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.17.33%20PM.png)
 
 
-### 4.4 Completing the view states management for the application
 
-Adding the following two methods enhances your application, resulting in more control of app UI states (and cleaner code for beginner iOS Developers to use).
-
-     /** References all views that have text changes (e.g, text.setText("some text")).
-     * @param view the id for the view to be changed
-     * @param content the data to be sent to the view
-     **/
-     private void setText(int view, String content)
-     {
-         switch(view)
-        {
-            case R.id.ipBox: ipBox.setText(content); break;
-            case R.id.msgBox: msgBox.setText(content); break;
-            case R.id.text: text.setText(content+"\n\n"); break;
-            case appendText: text.append(content+"\n\n"); break;
-            case msgBoxHint: msgBox.setHint(content); break;
-        }
-     }
-    
-     /**
-     * References all views that have boolean changes (e.g, ipBox.setEnabled(true)).
-     * @param view the id for the view to be changed
-     * @param value the boolean value to be sent to the view
-     **/
-     private void setValues(int view, boolean value)
-     {
-        switch(view)
-        {
-            case R.id.ipBox: ipBox.setEnabled(value); break;
-            case R.id.msgBox: msgBox.setEnabled(value); break;
-            case R.id.send: send.setEnabled(value); break;
-            case R.id.connect: connect.setChecked(value); break;
-        }
-     }
-     
-
-To complete the UI design, you will need to set the msgBox EditText and send Button enabled properties to false. This allows the sending of a message when connected, but excludes errors of when not connected.
-
-![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_3.png)
-
-
-
-## 5 Complete Back End (Network Configuration)
+## 4 Complete Back End (Network Configuration)
 The following methods are to be added to the NetworkClient.Objective-C file to allow for Wifi Network connectivity.
 
 
-### 5.1 Client Connection Management
+### 4.1 Client Connection Management
 
 The WifiManager object retrieves the IP Address for the current Wifi connection.
 
@@ -539,7 +539,7 @@ The WifiManager object retrieves the IP Address for the current Wifi connection.
     }
 	
 	
-### 5.2 Set up I/O Streams
+### 4.2 Set up I/O Streams
 
 The Input and Output set up method needed to send data to the Server.
 
@@ -559,7 +559,7 @@ The Input and Output set up method needed to send data to the Server.
     }
     
     
-### 5.3 Enable the socket connection
+### 4.3 Enable the socket connection
 
 This serves as an on switch to the server connection. The methods setText and setValues are used here to set up the application's connected state.
 
@@ -587,7 +587,7 @@ This serves as an on switch to the server connection. The methods setText and se
 	}
 	
 	
-### 5.4 Disable the socket connection
+### 4.4 Disable the socket connection
 
 This serves as an off switch to the server connection. The methods setText and setValues are used here to set up the application's disconnected state.
 	
@@ -617,7 +617,7 @@ This serves as an off switch to the server connection. The methods setText and s
 	}
 
 
-### 5.5 Send the data over the Socket connection
+### 4.5 Send the data over the Socket connection
 
 The DataOutputStream object (outToServer) sends messages. The BufferedReader object (inFromServer) reads in a line from the server connection. The methods setText and setValues are used here to set up the application's sending state, which resets to the disconnected state if the app is not able to send.
 	
@@ -647,7 +647,7 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 	}
 
 
-### 5.6 Set Up onClick State Management
+### 4.6 Set Up onClick State Management
 
 The following method allows the user to manage the UI/Connection states for the NetworkClient.
 
@@ -672,9 +672,9 @@ When the user clicks the connect button it toggles between the enableConnection 
 
 
 
-## 6 Run Client application with Wifi Server
+## 5 Run Client application with Wifi Server
 
-### 6.1 Follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
+### 5.1 Follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
 Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features. The Server is also written in Java source, but runs on a regular [Java Virtual Machine (JVM)](http://en.wikipedia.org/wiki/Java_virtual_machine) instead of Android's [Dalvik Virtual Machine](http://en.wikipedia.org/wiki/Dalvik_(software)). This TCP Server implementation has the following features:  
 
@@ -684,13 +684,13 @@ Note: With this guide you can learn the basics of how to run Java TCP Server pro
 * Communicates using the I/O Streams via client by reading/writing from/to socket.
 
 
-### 6.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#3-run-sample-implementation-on-actual-device)
+### 5.2 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#3-run-sample-implementation-on-actual-device)
 Note: With this guide you can learn the basics of how to run iOS Xcode projects on an actual hardware device and some other nifty features.
 
 All sections are relevant because of how Apple devices are set up for Developers, but if you already have a registered device then [#3.5 Run UICatalog sample on Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#35-run-uicatalog-sample-on-device) is most relevant.
 
 
-### 6.4 Run Client application on Device
+### 5.3 Run Client application on Device
 The device is now ready to be started for the iOS Client App, but you need to select it from the device list:
 
 ![Run iOS Client](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%201.40.16%20PM.png)
