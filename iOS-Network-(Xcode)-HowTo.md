@@ -260,11 +260,7 @@ The Interfaces Application running on the Simulator will currently look as follo
 
 ## 2 Set up the Front End (UI Configuration)
 
-When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class to display. If you click on this Main.storyboard file, XCode will change the Editor Area to the Interface Builder Designer:
-
-![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.45.40%20PM.png)
-
-Note: On the right hand side of Xcode and IB is the Identity Inspector. You may notice the reference  to the Main.storyboard is the name of the currently selected Storyboard. At the bottom of the Identity Inspector is the library of Views/Components that can be added to the Storyboard. Soon, you will drag 3 UI elements onto the StoryBoard. These UI elements will consist of a "UITextView", 2 "UITextField"s and 2 "UIButton"s.
+When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class to display. Next, we will drag 3 UI elements onto the StoryBoard. These UI elements will consist of a "UITextView", 2 "UITextField"s and 2 "UIButton"s.
 
 ### 2.1 Follow HowTo [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
 Note: With this guide you can learn the basics of how to work with Xcode Interface Builder and some of its nifty features.
