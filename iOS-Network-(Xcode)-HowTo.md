@@ -453,60 +453,6 @@ Note: This change will help with determining whether we are connected to the WiF
 
 ![Toggle Connect](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
 
------
-The "implements OnClickListener", "connect.setOnClickListener" and "public void onClick" portions below allow for button interaction.
-
-	
-	package us.the.mac.networking;
-	
-	import iOS.app.Activity;
-	import iOS.os.Bundle;
-	import iOS.view.View;
-	import iOS.view.View.OnClickListener;
-	import iOS.widget.Button;
-	import iOS.widget.EditText;
-	import iOS.widget.TextView;
-	import iOS.widget.Toast;
-	import iOS.widget.ToggleButton;
-	
-	public class NetworkClient extends Activity implements OnClickListener {
-	   
-	    // Used to reference UI elements of main.xml
-	    private TextView text;
-	    private EditText msgBox;
-	    private EditText ipBox;
-	    private ToggleButton connect;
-	    private Button send;
-	   
-	    /** Creates all UI Elements and reference them locally.*/
-	    private void setUpAllViews(int layout)
-	    {
-	        // layout serves as the reference id for main.xml
-	        setContentView(layout);
-	       
-	        text = (TextView) findViewById(R.id.text);
-	        msgBox = (EditText) findViewById(R.id.msgBox);
-	        ipBox =  (EditText) findViewById(R.id.ipBox);
-	       
-	        connect = (ToggleButton) findViewById(R.id.connect);
-	        send = (Button) findViewById(R.id.send);
-	       
-	        connect.setOnClickListener(this);
-	    }
-	   
-	    /** Called when the activity is first created. */
-	    @Override
-	    public void onCreate(Bundle savedInstanceState) {
-	        super.onCreate(savedInstanceState);
-	        setUpAllViews(R.layout.main);
-	    }
-	
-	    /** Manages all button clicks from the screen */
-	    @Override
-	    public void onClick(View v) {
-	        Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
-	    }
-	}
 
 ### 4.2 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
