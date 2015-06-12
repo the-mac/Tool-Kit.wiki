@@ -437,7 +437,7 @@ The source addition will look as follows:
 Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tells us that the marked item is connected to IB.
 
 
-Lastly, wee need to test whether the button state can be controlled. Next we will change the state of the Button and view the state changes on the Simulator.
+Lastly, we need to test whether the button state can be controlled. Next we will change the state of the Button and view the state changes on the Simulator.
 
 The source changes will look as follows:
 
@@ -449,7 +449,7 @@ The source changes will look as follows:
 
 ![Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
 
-Note: This change will help with determining whether we are connected to the WiFi Network or not, and will as follows.
+Note: This change will help with determining whether we are connected to the WiFi Network or not, and will look as follows:
 
 ![Toggle Connect](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
 
