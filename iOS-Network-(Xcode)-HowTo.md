@@ -529,13 +529,6 @@ The Interfaces Application running on the Simulator will currently look as follo
 ![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.17.33%20PM.png)
 
 
-The most relevant pre-requisite is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#3-run-sample-implementation-on-Simulator), and the remaining sections help to familiarize with iOS projects in Xcode.
-
-Select your project, right click on it, Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. With the new changes you can now input anythting you like into the ipBox EditText. The iOS Application will now allow you to click on the Connect Button and show the contents of the ipBox as a Toast (Pop-Up). You should get the result in following image:
-
-![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_1.png)
-
-
 ### 4.4 Completing the view states management for the application
 
 Adding the following two methods enhances your application, resulting in more control of app UI states (and cleaner code for beginner iOS Developers to use).
@@ -734,17 +727,9 @@ When the user clicks the connect button it toggles between the enableConnection 
 
 ## 6 Run Client application with Wifi Server
 
+### 6.1 Follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
-### 6.1 iOS Application Network Permissions
-The following two lines need to be added to the iOS Manifest (as children to the manifest tag) in order to acquire Wifi config states and any network (Wifi or otherwise).
-
-    <uses-permission iOS:name="iOS.permission.INTERNET" />
-    <uses-permission iOS:name="iOS.permission.ACCESS_WIFI_STATE" />
-
-
-### 6.2 Follow HowTo [Build a Objective-C Server Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-Server-(Xcode)---HowTo)
-
-Note: With this guide you can learn the basics of how to run Objective-C TCP Server projects and some other nifty features. The Server is also written in Objective-C source, but runs on a regular [Objective-C Virtual Machine (JVM)](http://en.wikipedia.org/wiki/Objective-C_virtual_machine) instead of iOS's [Dalvik Virtual Machine](http://en.wikipedia.org/wiki/Dalvik_(software)). This TCP Server implementation has the following features:  
+Note: With this guide you can learn the basics of how to run Java TCP Server projects and some other nifty features. The Server is also written in Java source, but runs on a regular [Java Virtual Machine (JVM)](http://en.wikipedia.org/wiki/Java_virtual_machine) instead of Android's [Dalvik Virtual Machine](http://en.wikipedia.org/wiki/Dalvik_(software)). This TCP Server implementation has the following features:  
 
 * Initializes the ServerSocket on port 8888, and retrieves the Server's IP Address.
 * Calls the accept() method and waits for the client to connect to the socket.
