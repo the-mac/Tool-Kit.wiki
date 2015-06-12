@@ -351,28 +351,22 @@ Note: With this guide you can learn the basics of how to work with Xcode's Inter
 The most relevant section is [#4 Connecting UI To Source Code](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#4-connecting-ui-to-source-code), and the remaining sections help to familiarize with iOS projects in Xcode.
 
 ### 3.1 Creating IBOutlets
-Our second step to connecting the UI (View) to the Source (Controller), is to create Outlets to the droppedText (UITextField) and dropZone (UILabel) IB components. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
+Our first step to connecting the UI (View) to the Source (Controller), is to create Outlets to the droppedText (UITextField) and dropZone (UILabel) IB components. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
 
 ![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
-
-The difference lies within the syntax that is generated.
-
-With Swift it will look as follows:
     
-    @IBOutlet weak var droppedText: UITextField!
-    @IBOutlet weak var dropZone: UILabel!
-    
-With Objective-C it will look as follows:
+After making the connections the source will have the following references:
 
-    //INSIDE OF ViewController.h
-    @property (weak, nonatomic) IBOutlet UITextField *droppedText;
-    @property (weak, nonatomic) IBOutlet UILabel *dropZone;
-
-Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed. Also, the drag and drop technique that we used here to create Actions and Outlets, is just one of a few ways in which we can create references to Interface Builder elements.
+    //INSIDE OF NetworkClient.h
+    @property (weak, nonatomic) IBOutlet UITextView * text;
+    @property (weak, nonatomic) IBOutlet UITextField * msgBox;
+    @property (weak, nonatomic) IBOutlet UITextField * ipBox;
+    @property (weak, nonatomic) IBOutlet UIButton * connect;
+    @property (weak, nonatomic) IBOutlet UIButton * send;
 
 ### 3.2 Set up all views for the application
 
-Using the setUpAllViews method allows for the assignment of all the UI object references in one place. The UI objects can be mapped to the views that were drug onto the main.xml file (e.g., TextView, EditText, ToggleButton and more).
+Using the setUpAllViews method allows for the assignment of all the UI object data in one place. The UI objects have outlets to the views that were drug onto the Interface Builder file (e.g., UITextView, UITextField and UIButton).
 	
 	package us.the.mac.networking;
 	
