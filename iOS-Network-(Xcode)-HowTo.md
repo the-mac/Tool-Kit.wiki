@@ -738,7 +738,7 @@ Note: With this guide you can learn the basics of how to run Java TCP Server pro
 
 
 ### 6.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#3-run-sample-implementation-on-actual-device)
-Note: With this guide you can learn the basics of how to run iOS Xcode projects and some other nifty features.
+Note: With this guide you can learn the basics of how to run iOS Xcode projects on an actual hardware device and some other nifty features.
 
 All sections are relevant because of how Apple devices are set up for Developers, but if you already have a registered device then [#3.5 Run UICatalog sample on Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#35-run-uicatalog-sample-on-device) is most relevant.
 
