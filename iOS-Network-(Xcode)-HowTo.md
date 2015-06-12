@@ -244,7 +244,7 @@ Note: With this guide you can learn the basics of how to work with iOS Xcode pro
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 1.3 Start Simulator and Run iOS Interfaces
+### 1.4 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
