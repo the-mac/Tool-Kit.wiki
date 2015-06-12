@@ -353,7 +353,28 @@ The "iOS Client" Application running on the Simulator will currently look as fol
 Note: With this guide you can learn the basics of how to work with Xcode's Interface Builder and some of Xcode's nifty features. 
 
 The most relevant section is [#4 Connecting UI To Source Code](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#4-connecting-ui-to-source-code), and the remaining sections help to familiarize with iOS projects in Xcode.
-### 3.1 Set up all views for the application
+
+### 3.1 Creating IBOutlets
+Our second step to connecting the UI (View) to the Source (Controller), is to create Outlets to the droppedText (UITextField) and dropZone (UILabel) IB components. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
+
+![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
+
+The difference lies within the syntax that is generated.
+
+With Swift it will look as follows:
+    
+    @IBOutlet weak var droppedText: UITextField!
+    @IBOutlet weak var dropZone: UILabel!
+    
+With Objective-C it will look as follows:
+
+    //INSIDE OF ViewController.h
+    @property (weak, nonatomic) IBOutlet UITextField *droppedText;
+    @property (weak, nonatomic) IBOutlet UILabel *dropZone;
+
+Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed. Also, the drag and drop technique that we used here to create Actions and Outlets, is just one of a few ways in which we can create references to Interface Builder elements.
+
+### 3.2 Set up all views for the application
 
 Using the setUpAllViews method allows for the assignment of all the UI object references in one place. The UI objects can be mapped to the views that were drug onto the main.xml file (e.g., TextView, EditText, ToggleButton and more).
 	
@@ -400,22 +421,6 @@ Using the setUpAllViews method allows for the assignment of all the UI object re
 	}
 
 
-### 3.2 Connecting UI To Source Code
-When connecting the UI (View) to the Source (Controller), we will use Actions, and Outlets.
-
-#### Actions: _Commonly known as IBActions, handle user interaction in UIViewControllers_
-
-#### Outlets: _Commonly known as IBOutlets, expose interface elements as properties in UIViewControllers_
-
-These IB items can be added to the source files by dragging and dropping. The first step to allowing this to happen is showing multiple editing panes. We do this by clicking the "Show the Assistant Editor" icon:
-
-![Show the Assistant Editor](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.19.29%20PM.png)
-
-Note: Clicking on the icon above will open two editor panes.
-
-![Showing Assistant Editor](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.20.28%20PM.png)
-
-
 
 ### 4.1 Creating an IBAction
 Our first step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by Control-Dragging from a component in IB to the source file:
@@ -449,25 +454,6 @@ With Objective-C it will look as follows:
 
 Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tells us that the marked item is connected to IB.
 
-### 4.2 Creating IBOutlets
-Our second step to connecting the UI (View) to the Source (Controller), is to create Outlets to the droppedText (UITextField) and dropZone (UILabel) IB components. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
-
-![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
-
-The difference lies within the syntax that is generated.
-
-With Swift it will look as follows:
-    
-    @IBOutlet weak var droppedText: UITextField!
-    @IBOutlet weak var dropZone: UILabel!
-    
-With Objective-C it will look as follows:
-
-    //INSIDE OF ViewController.h
-    @property (weak, nonatomic) IBOutlet UITextField *droppedText;
-    @property (weak, nonatomic) IBOutlet UILabel *dropZone;
-
-Note: We only need Outlets to the droppedText (UITextField) and dropZone (UILabel), because these components are the text to be dropped and the place to drop the text (respectively). If we had an Outlet for the UIButton it would be redundant, because the text from the UIButton is not needed, nor changed. Also, the drag and drop technique that we used here to create Actions and Outlets, is just one of a few ways in which we can create references to Interface Builder elements.
 
 -----
 The "implements OnClickListener", "connect.setOnClickListener" and "public void onClick" portions below allow for button interaction.
