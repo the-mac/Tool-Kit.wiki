@@ -60,8 +60,8 @@ Next create a file by right clicking on the "iOS Client" Folder/Group.
 
 Name that file "Communicator.h" and inside of the file paste the contents below:
 	
-	#ifndef AClient_Communicator_h
-	#define AClient_Communicator_h
+	#ifndef iOS_Client_Communicator_h
+	#define iOS_Client_Communicator_h
 	
 	#import <Foundation/Foundation.h>
 	#include <ifaddrs.h>
@@ -196,7 +196,7 @@ Name that file "Communicator.m" and inside of the file paste the contents below:
 	            break;
 	        }
 	        default: {
-	            NSLog(@"Stream is sending an Event: %i", event);
+	            NSLog(@"Stream is sending an Event: %ul", event);
 	            if(event == NSStreamEventErrorOccurred) [networkClient disableConnection];
 	            break;
 	        }
