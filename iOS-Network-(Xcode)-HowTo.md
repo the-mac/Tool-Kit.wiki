@@ -706,6 +706,11 @@ The iOS Client Application running on the device will look as follows:
 
 Note: The IP Address that shows in the ipBox after starting the client is the client's IP Address. With both the Client and Server on the same Wifi Network the IP Address prefix (i.e, 192.168.5.* OR 10.0.0.*) will be the same.
 
+
+After connecting the to the [Java Server](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo) and sending a message, the iOS Client running on the device will look as follows:
+
+![Running on Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/IMG_0002.PNG)
+
 To complete the Client/Server guide follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
 Once again, the source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guide%20-%20Networking/iOS%20Client.zip).
