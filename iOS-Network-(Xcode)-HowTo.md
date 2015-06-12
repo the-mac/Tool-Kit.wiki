@@ -237,28 +237,38 @@ These changes will provide the following directory structure:
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/PostNetworkClientRefactor.png)
 
-## 2 Run the template project on an Simulator
 
-
-### 2.1 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 1.3 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-Once you have a working Simulator, you can start the iOS Application. First select your project, or right click on it, then select Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. You should get a blank screen, but the application will run.
+### 1.3 Start Simulator and Run iOS Interfaces
+
+The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
+
+![Run Interfaces](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.15.47%20PM.png)
+
+Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
+
+![Build and Run](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.16.14%20PM.png)
+
+The Interfaces Application running on the Simulator will currently look as follows:
+
+![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.17.33%20PM.png)
 
 
 
-## 3 Set up the Front End (UI Configuration)
+## 2 Set up the Front End (UI Configuration)
 
-### 3.1 Follow HowTo [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
+### 2.1 Follow HowTo [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
 Note: With this guide you can learn the basics of how to work with Xcode Interface Builder and some of its nifty features.
 
-The most relevant section is [#1 Inserting objects, and Setting Constraints](#), and the remaining sections help to familiarize with Xcode.
+The most relevant section is [#2 Creating User Interface (UI)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#2-creating-user-interface-ui), and the remaining sections help to familiarize with Interface Builder in Xcode.
 
 
-### 3.2 Set up the NetworkClient.xib file (inside the Interface Builder)
+### 2.2 Set up the NetworkClient (inside the Interface Builder)
 
 ![Set up the NetworkClient xib](#)
 
@@ -286,7 +296,7 @@ The Xib files are normally embedded in the "Main.storyboard" file of the iOS pro
 
 Note: While "Main.storyboard" will contain default ViewController Xib files, they can also contain custom ViewController Xib files. Also, in Objective-C you can access the Xib files anywhere in your application, including other Storyboards or Applications, which makes them high reusable.
 	
-### 3.2 Open XML Layout File
+### 2.2 Open XML Layout File
 The iOS SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
 
 Add the first view (a TextView) to your LinearLayout from the “Palette” view. First, select Text Fields and locate “Plain Text” in the “Palette” view. Drag this object onto the main Linear Layout (orange section) to create our first text field.
