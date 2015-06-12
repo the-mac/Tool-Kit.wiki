@@ -508,8 +508,27 @@ The "implements OnClickListener", "connect.setOnClickListener" and "public void 
 	    }
 	}
 
+### 4.2 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
-### 3.3 Restart the iOS Application
+Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
+
+The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
+
+### 4.3 Start Simulator and Run iOS Interfaces
+
+The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
+
+![Run Interfaces](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.15.47%20PM.png)
+
+Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
+
+![Build and Run](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.16.14%20PM.png)
+
+The Interfaces Application running on the Simulator will currently look as follows:
+
+![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.17.33%20PM.png)
+
+
 The most relevant pre-requisite is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#3-run-sample-implementation-on-Simulator), and the remaining sections help to familiarize with iOS projects in Xcode.
 
 Select your project, right click on it, Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. With the new changes you can now input anythting you like into the ipBox EditText. The iOS Application will now allow you to click on the Connect Button and show the contents of the ipBox as a Toast (Pop-Up). You should get the result in following image:
@@ -517,138 +536,7 @@ Select your project, right click on it, Run-As-> iOS Application and be patient,
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_1.png)
 
 
-### 3.4 Add Button listener to application (through xml code)
-
-Here is where you can do the same as Section 5.2, but with one added line of code in the main.xml file and no reference to an OnClickListener in Objective-C code.
-	
-	package us.the.mac.networking;
-	
-	import iOS.app.Activity;
-	import iOS.os.Bundle;
-	import iOS.view.View;
-	import iOS.widget.Button;
-	import iOS.widget.EditText;
-	import iOS.widget.TextView;
-	import iOS.widget.Toast;
-	import iOS.widget.ToggleButton;
-	
-	public class NetworkClient extends Activity{
-	   
-	    // Used to reference UI elements of main.xml
-	    private TextView text;
-	    private EditText msgBox;
-	    private EditText ipBox;
-	    private ToggleButton connect;
-	    private Button send;
-	   
-	    /** Creates all UI Elements and reference them locally.*/
-	    private void setUpAllViews(int layout)
-	    {
-	        // layout serves as the reference id for main.xml
-	        setContentView(layout);
-	       
-	        text = (TextView) findViewById(R.id.text);
-	        msgBox = (EditText) findViewById(R.id.msgBox);
-	        ipBox =  (EditText) findViewById(R.id.ipBox);
-	       
-	        connect = (ToggleButton) findViewById(R.id.connect);
-	        send = (Button) findViewById(R.id.send);
-	       
-	    }
-	   
-	    /** Called when the activity is first created. */
-	    @Override
-	    public void onCreate(Bundle savedInstanceState) {
-	        super.onCreate(savedInstanceState);
-	        setUpAllViews(R.layout.main);
-	    }
-	
-	    /** Manages all button clicks from the screen */
-	    @Override
-	    public void onClick(View v) {
-	        Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
-	    }
-	}
-
-In the case of the onClick method in NetworkClient.Objective-C, if you use the main.xml file instead to reference the click you minimize the code from three added lines in NetworkClient to one added line in main.xml.
-
-![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_2.png)
-
-Here is main.xml file with the addition of the onClick property on the "connect" ToggleButton:
-	
-	<?xml version="1.0" encoding="utf-8"?>
-	<LinearLayout xmlns:iOS="http://schemas.iOS.com/apk/res/iOS"
-	    iOS:layout_width="match_parent"
-	    iOS:layout_height="match_parent"
-	    iOS:orientation="vertical" >
-	
-	    <LinearLayout
-	        iOS:id="@+id/linearLayout1"
-	        iOS:layout_width="match_parent"
-	        iOS:layout_height="wrap_content"
-	        iOS:orientation="horizontal" >
-	
-	        <EditText
-	            iOS:id="@+id/ipBox"
-	            iOS:layout_width="fill_parent"
-	            iOS:layout_height="wrap_content"
-	            iOS:layout_weight="1"
-	            iOS:hint="@string/ip_address" >
-	
-	            <requestFocus />
-	        </EditText>
-	
-	        <ToggleButton
-	            iOS:id="@+id/connect"
-	            iOS:onClick="onClick"
-	            iOS:layout_width="fill_parent"
-	            iOS:layout_height="match_parent"
-	            iOS:layout_weight="1"
-	            iOS:textOn="@string/disconnected"
-	            iOS:textOff="@string/connected" />
-	    </LinearLayout>
-	
-	    <LinearLayout
-	        iOS:id="@+id/linearLayout2"
-	        iOS:layout_width="match_parent"
-	        iOS:layout_height="wrap_content" >
-	
-	        <EditText
-	            iOS:id="@+id/msgBox"
-	            iOS:layout_width="fill_parent"
-	            iOS:layout_height="wrap_content"
-	            iOS:enabled="false"
-	            iOS:layout_weight="1" />
-	
-	        <Button
-	            iOS:id="@+id/send"
-	            iOS:layout_width="fill_parent"
-	            iOS:layout_height="wrap_content"
-	            iOS:enabled="false"
-	            iOS:layout_weight="1"
-	            iOS:text="@string/send" />
-	    </LinearLayout>
-	   
-	    <TextView
-	        iOS:id="@+id/text"
-	        iOS:layout_width="fill_parent"
-	        iOS:layout_height="wrap_content"
-	        iOS:text="@string/connect_prompt" />
-	
-	</LinearLayout>
-
-
-### 3.5 Restart the iOS Application
-The most relevant pre-requisite is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)--HowTo#3-run-sample-implementation-on-Simulator), and the remaining sections help to familiarize with iOS projects in Xcode.
-
-Select your project, right click on it, Run-As-> iOS Application and be patient, because the Simulator starts up very slowly. You should get the result in the following image:
-
-![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_1.png)
-
-Again, the iOS Application will allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up).
-
-
-### 3.6 Completing the view states management for the application
+### 4.4 Completing the view states management for the application
 
 Adding the following two methods enhances your application, resulting in more control of app UI states (and cleaner code for beginner iOS Developers to use).
 
@@ -691,11 +579,11 @@ To complete the UI design, you will need to set the msgBox EditText and send But
 
 
 
-## 4 Complete Back End (Network Configuration)
+## 5 Complete Back End (Network Configuration)
 The following methods are to be added to the NetworkClient.Objective-C file to allow for Wifi Network connectivity.
 
 
-### 4.1 Client Connection Management
+### 5.1 Client Connection Management
 
 The WifiManager object retrieves the IP Address for the current Wifi connection.
 
@@ -711,7 +599,7 @@ The WifiManager object retrieves the IP Address for the current Wifi connection.
     }
 	
 	
-### 4.2 Set up I/O Streams
+### 5.2 Set up I/O Streams
 
 The Input and Output set up method needed to send data to the Server.
 
@@ -731,7 +619,7 @@ The Input and Output set up method needed to send data to the Server.
     }
     
     
-### 4.3 Enable the socket connection
+### 5.3 Enable the socket connection
 
 This serves as an on switch to the server connection. The methods setText and setValues are used here to set up the application's connected state.
 
@@ -759,7 +647,7 @@ This serves as an on switch to the server connection. The methods setText and se
 	}
 	
 	
-### 4.4 Disable the socket connection
+### 5.4 Disable the socket connection
 
 This serves as an off switch to the server connection. The methods setText and setValues are used here to set up the application's disconnected state.
 	
@@ -789,7 +677,7 @@ This serves as an off switch to the server connection. The methods setText and s
 	}
 
 
-### 4.5 Send the data over the Socket connection
+### 5.5 Send the data over the Socket connection
 
 The DataOutputStream object (outToServer) sends messages. The BufferedReader object (inFromServer) reads in a line from the server connection. The methods setText and setValues are used here to set up the application's sending state, which resets to the disconnected state if the app is not able to send.
 	
@@ -819,7 +707,7 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 	}
 
 
-### 4.6 Set Up onClick State Management
+### 5.6 Set Up onClick State Management
 
 The following method allows the user to manage the UI/Connection states for the NetworkClient.
 
@@ -844,17 +732,17 @@ When the user clicks the connect button it toggles between the enableConnection 
 
 
 
-## 5 Run Client application with Wifi Server
+## 6 Run Client application with Wifi Server
 
 
-### 5.1 iOS Application Network Permissions
+### 6.1 iOS Application Network Permissions
 The following two lines need to be added to the iOS Manifest (as children to the manifest tag) in order to acquire Wifi config states and any network (Wifi or otherwise).
 
     <uses-permission iOS:name="iOS.permission.INTERNET" />
     <uses-permission iOS:name="iOS.permission.ACCESS_WIFI_STATE" />
 
 
-### 5.2 Follow HowTo [Build a Objective-C Server Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-Server-(Xcode)---HowTo)
+### 6.2 Follow HowTo [Build a Objective-C Server Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-Server-(Xcode)---HowTo)
 
 Note: With this guide you can learn the basics of how to run Objective-C TCP Server projects and some other nifty features. The Server is also written in Objective-C source, but runs on a regular [Objective-C Virtual Machine (JVM)](http://en.wikipedia.org/wiki/Objective-C_virtual_machine) instead of iOS's [Dalvik Virtual Machine](http://en.wikipedia.org/wiki/Dalvik_(software)). This TCP Server implementation has the following features:  
 
@@ -864,13 +752,13 @@ Note: With this guide you can learn the basics of how to run Objective-C TCP Ser
 * Communicates using the I/O Streams via client by reading/writing from/to socket.
 
 
-### 5.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#3-run-sample-implementation-on-actual-device)
+### 6.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#3-run-sample-implementation-on-actual-device)
 Note: With this guide you can learn the basics of how to run iOS Xcode projects and some other nifty features.
 
 All sections are relevant because of how Apple devices are set up for Developers, but if you already have a registered device then [#3.5 Run UICatalog sample on Device](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#35-run-uicatalog-sample-on-device) is most relevant.
 
 
-### 5.4 Run Client application on Device
+### 6.4 Run Client application on Device
 The device is now ready to be started for the iOS Client App, but you need to select it from the device list:
 
 ![Run iOS Client](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%201.40.16%20PM.png)
