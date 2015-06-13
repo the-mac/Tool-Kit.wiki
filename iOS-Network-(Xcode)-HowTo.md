@@ -314,7 +314,7 @@ We can find the second component in the library faster by typing "Text" in the s
 
 We can now begin dragging the second element type onto the IB. After placing it on the top left we can drag it about half the width of the container, which will look as follows:
 
-![Adding Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%208.21.35%20PM.png)
+![Adding Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%208.38.36%20PM.png)
 
 
 We will need two Text Fields, so we can now begin dragging the third element onto the IB and make sure its width is aligned to the first Text Field, which will initially look as follows:
