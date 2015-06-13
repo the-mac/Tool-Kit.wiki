@@ -17,6 +17,7 @@ The source code for this project can be found [here](https://github.com/the-mac/
 
 The guide concludes with an iOS Swift Client that connects to a Java Server's TCP connection (ServerSocket).
 
+**Disclaimer**: There are Screenshots in this guide left for legacy purposes, that include Objective-C references. This should not be a problem because the needed source code (for copying) is available in Swift syntax.
 
 ## 1 Set Up iOS Project
 
