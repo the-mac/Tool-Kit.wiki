@@ -358,7 +358,7 @@ The most relevant section is [#3 Converting UI To Universal](https://github.com/
 
 ### 2.6 Adding Constraints
 
-#### Adding Spacing Constraints with Control-Drag
+#### Adding Trailing Space Constraints with Control-Drag
 In the case of the Buttons, Text Fields and the Text Views (below), we will Control-drag to the background (or container), to make the spacing between the view and the "Container Margin" a constraint:
 
 ![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2010.09.08%20PM.png)
@@ -366,6 +366,55 @@ In the case of the Buttons, Text Fields and the Text Views (below), we will Cont
 Note: Here, we are dragging between the element and the container, to pin the element’s "Trailing Space" to the Container Margin.
 
 ![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2010.12.50%20PM.png)
+
+Note: This Control-drag method is a quick, precise tool for creating a single constraint when you know exactly what type of constraint you want and where you want it.
+
+
+#### Adding Remaining Trailing Space Constraints
+In the case of the Label and the Text Field (below), we will again Control-drag between elements, to make the spacing between them a constraint:
+
+![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.04%20AM.png)
+
+Once this operation is complete, all three views will be vertically spaced from each other:
+
+![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.18%20AM.png)
+
+Note: This set of constraints completes a basic Universal iOS design in IB for the Network Client.
+
+#### Adding Leading Space Constraints with Control-Drag
+In the case of the Buttons, Text Fields and the Text Views (below), we will Control-drag to the background (or container), to make the spacing between the view and the "Container Margin" a constraint:
+
+![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2010.09.08%20PM.png)
+
+Note: Here, we are dragging between the element and the container, to pin the element’s "Trailing Space" to the Container Margin.
+
+![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2010.12.50%20PM.png)
+
+Note: This Control-drag method is a quick, precise tool for creating a single constraint when you know exactly what type of constraint you want and where you want it.
+
+
+#### Adding Remaining Leading Space Constraints
+In the case of the Label and the Text Field (below), we will again Control-drag between elements, to make the spacing between them a constraint:
+
+![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.04%20AM.png)
+
+Once this operation is complete, all three views will be vertically spaced from each other:
+
+![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.18%20AM.png)
+
+Note: This set of constraints completes a basic Universal iOS design in IB for the Network Client.
+
+
+#### Adding Spacing Constraints with Control-Drag
+The fastest way to add a constraint is by holding down the Control key and dragging from a view on the canvas. You can Control-drag from an element to itself, to its container, or to another element.
+
+In the case of the Button and the Text Field (below), we will Control-drag to another element, to make the spacing between them a constraint:
+
+![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.29.39%20AM.png)
+
+Note: Here, we are draging between two elements, to pin the element’s to each other vertically in the container.
+
+![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.52.26%20AM.png)
 
 Note: This Control-drag method is a quick, precise tool for creating a single constraint when you know exactly what type of constraint you want and where you want it.
 
@@ -379,7 +428,8 @@ Once this operation is complete, all three views will be vertically spaced from 
 
 ![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.18%20AM.png)
 
-Note: This set of constraints completes a basic Universal iOS design in IB for the Network Client.
+Note: This set of constraints brings us one step closer to completing the UI design in IB.
+
 
 ### 2.5 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
