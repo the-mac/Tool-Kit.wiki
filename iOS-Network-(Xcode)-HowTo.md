@@ -392,11 +392,11 @@ Note: This Control-drag method is a quick, precise tool for creating a single co
 
 
 #### Adding Remaining Leading Space Constraints
-In the case of the Label and the Text Field (below), we will again Control-drag between elements, to make the spacing between them a constraint:
+In the case of the Text Fields (below), we will again Control-drag between the element and the container to make the leading space a constraint:
 
 ![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2010.51.40%20PM.png)
 
-Once this operation is complete, all three views will be vertically spaced from each other:
+Once these operations are complete, all three views will be evenly spaced with "Leading Space" to the Container Margin:
 
 ![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.01.00%20PM.png)
 
@@ -404,11 +404,11 @@ Once this operation is complete, all three views will be vertically spaced from 
 #### Adding Remaining Spacing Constraints with Control-Drag
 The fastest way to add a constraint is by holding down the Control key and dragging from a view on the canvas. You can Control-drag from an element to itself, to its container, or to another element.
 
-In the case of the Button and the Text Field (below), we will Control-drag to another element, to make the spacing between them a constraint:
+Note: Here, we are draging between the element and the container to make the top space a constraint:
 
 ![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.06.11%20PM.png)
 
-Note: Here, we are draging between two elements, to pin the element’s to each other vertically in the container.
+Note: Here, we are draging between the element and the container to make the bottom space a constraint:
 
 ![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.08.53%20PM.png)
 
