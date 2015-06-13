@@ -691,7 +691,7 @@ This serves as an off switch to the server connection. The methods setText and s
 
 ### 4.5 Send the data over the Socket connection
 
-The mCommunicator reference internally uses NSOutputStream object (outputStream) to send messages. The NSInputStream object (inputStream) reads in a line from the server connection. The methods setText and setValues are used here to set up the application's sending state, which resets to the disconnected state if the app is not able to send.
+The mCommunicator reference internally uses NSOutputStream object (outputStream) to send messages. The mCommunicator reference internally uses NSInputStream object (inputStream) to read in a line from the server connection. The methods setText and setValues are used here to set up the application's sending state, which resets to the disconnected state if the app is not able to send.
 	
 	- (IBAction)sendDatOverConnection
 	{
@@ -718,6 +718,10 @@ The mCommunicator reference internally uses NSOutputStream object (outputStream)
 	    [self setText:appendTextID with: sentence];
 	    [self.msgBox endEditing:YES];
 	}
+
+Note: This method is an IBAction method, and at this point we have not connected it to an IB component. We can make this connection by Control-dragging from the send Button to the sendDatOverConnection method like follows:
+
+![Run iOS Client](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-13%20at%201.16.29%20AM.png)
 
 ### 4.6 Set Up onClick State Management
 
@@ -736,40 +740,6 @@ When the user clicks the connect button it toggles between the enableConnection 
 	    else
 	        [self disableConnection];
 	}
-
-The following method allows the user to manage the UI/Send states for the NetworkClient.
-
-When the user is allowed to click the Send button it calls to the sendDatOverConnection method.
-	
-	- (IBAction)sendDatOverConnection
-	{
-	    NSString * sentence = [self.msgBox.text stringByAppendingString:@"\r\n"];
-	    [self setText:msgBoxID with: @""];
-	    @try {
-	        
-	        if(self.mCommunicator == nil) [self setUpIOStreams];
-	        [self.mCommunicator writeOut:sentence];
-	        
-	        NSString *modifiedSentence = [self.mCommunicator readIn];
-	        self.mCommunicator = nil;
-	        
-	        sentence = [NSString stringWithFormat:@"%@%@%@%@",@"OUT TO SERVER: ",sentence, @"\nIN FROM SERVER: ", modifiedSentence];
-	        
-	    } @catch (NSException *e) {
-	        
-	        [self setValues:ipBoxID with:true];
-	        [self setValues:connectID with:false];
-	        [self setValues:sendID with:false];
-	        [self setValues:msgBoxID with:false];
-	    }
-	    
-	    [self setText:appendTextID with: sentence];
-	    [self.msgBox endEditing:YES];
-	}
-
-Note: This method is an IBAction method, and at this point we have not connected to an IB component. We can do this by Control-dragging from the send Button to the sendDatOverConnection method like follows:
-
-![Run iOS Client](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-13%20at%201.16.29%20AM.png)
 
 ## 5 Run Client application with Wifi Server
 
