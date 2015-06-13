@@ -693,7 +693,7 @@ This serves as an off switch to the server connection. The methods setText and s
 
 The mCommunicator reference internally uses NSOutputStream object (outputStream) to send messages. The mCommunicator reference internally uses NSInputStream object (inputStream) to read in a line from the server connection. The methods setText and setValues are used here to set up the application's sending state, which resets to the disconnected state if the app is not able to send.
 	
-	- (IBAction)sendDatOverConnection
+	- (IBAction)sendDataOverConnection
 	{
 	    NSString * sentence = [self.msgBox.text stringByAppendingString:@"\r\n"];
 	    [self setText:msgBoxID with: @""];
@@ -719,7 +719,7 @@ The mCommunicator reference internally uses NSOutputStream object (outputStream)
 	    [self.msgBox endEditing:YES];
 	}
 
-Note: This method is an IBAction method, and at this point we have not connected it to an IB component. We can make this connection by Control-dragging from the send Button to the sendDatOverConnection method like follows:
+Note: This method is an IBAction method, and at this point we have not connected it to an IB component. We can make this connection by Control-dragging from the send Button to the sendDataOverConnection method like follows:
 
 ![Run iOS Client](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-13%20at%201.16.29%20AM.png)
 
