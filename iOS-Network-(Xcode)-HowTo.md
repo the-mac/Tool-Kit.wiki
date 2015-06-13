@@ -371,13 +371,13 @@ Note: This Control-drag method is a quick, precise tool for creating a single co
 
 
 #### Adding Remaining Trailing Space Constraints
-In the case of the Label and the Text Field (below), we will again Control-drag between elements, to make the spacing between them a constraint:
+In the case of the other Button and the Text View (below), we will again Control-drag to the background (or container), to make the spacing between the view and the "Container Margin" a constraint:
 
-![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.04%20AM.png)
+![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2010.35.33%20PM.png)
 
-Once this operation is complete, all three views will be vertically spaced from each other:
+Once these operations are complete, all three views will be evenly spaced with "Trailing Space" to the Container Margin:
 
-![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.18%20AM.png)
+![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2010.38.14%20PM.png)
 
 Note: This set of constraints completes the Network Client's Universal iOS design in IB.
 
