@@ -414,7 +414,7 @@ Note: Here, we are draging between two elements, to pin the element’s to each 
 
 ![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.52.26%20AM.png)
 
-Note: This set of constraints completes a basic Universal iOS design in IB for the Network Client.
+Note: This set of constraints completes the Network Client's Universal iOS design in IB.
 
 
 ### 2.5 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
