@@ -459,7 +459,7 @@ Our first step to connecting the UI (View) to the Source (Controller), is to cre
 
 ![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
     
-After making the connections the source will have the following references:
+After making the connections, the source will have the following references:
 
     //INSIDE OF NetworkClient.h
     @property (weak, nonatomic) IBOutlet UITextView * text;
