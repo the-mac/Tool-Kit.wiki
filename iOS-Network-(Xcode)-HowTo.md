@@ -441,9 +441,9 @@ Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at 
 
 ![Build and Run](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.16.14%20PM.png)
 
-The "iOS Client" Application running on the Simulator will currently look as follows:
+The "iOS Client" Application running on the iPad Air, iPhone 6 and iPhone 4S Simulators will look as follows:
 
-![Running on Simulator](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.37.46%20PM.png)
+![Running on Simulator](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.54.46%20PM.png)
 
 
 ## 3 Complete Front End (Control View States)
