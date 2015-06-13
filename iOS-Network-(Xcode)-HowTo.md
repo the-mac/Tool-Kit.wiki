@@ -359,13 +359,13 @@ The most relevant section is [#3 Converting UI To Universal](https://github.com/
 ### 2.6 Adding Constraints
 
 #### Adding Spacing Constraints with Control-Drag
-In the case of the Buttons and the Text Fields (below), we will Control-drag to another element, to make the spacing between them a constraint:
+In the case of the Buttons, Text Fields and the Text Views (below), we will Control-drag to the background (or container), to make the spacing between the view and the "Container Margin" a constraint:
 
-![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.29.39%20AM.png)
+![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2010.09.08%20PM.png)
 
-Note: Here, we are draging between two elements, to pin the element’s to each other vertically in the container.
+Note: Here, we are dragging between the element and the container, to pin the element’s "Trailing Space" to the Container Margin.
 
-![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.52.26%20AM.png)
+![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2010.12.50%20PM.png)
 
 Note: This Control-drag method is a quick, precise tool for creating a single constraint when you know exactly what type of constraint you want and where you want it.
 
