@@ -325,7 +325,7 @@ We will need two Text Fields, so we can now begin dragging the third element ont
 
 The last components can also be searched for in the library by typing "Button" in the search box. Once found, we can begin dragging the last elements onto the IB, which will look as follows:
 
-![Find Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%208.53.35%20PM.png)
+![Find Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%209.04.17%20PM.png)
 
 
 We can now begin dragging the fourth element type onto the IB. After placing it on the top right we can drag it about half the width of the container, which will look as follows:
@@ -335,7 +335,7 @@ We can now begin dragging the fourth element type onto the IB. After placing it 
 
 We will need two Buttons, so we can simply copy the last element (Using CMD + C) from the previous button creating the fifth element in the IB and this copy makes sure its width is the same as the first Button, which will initially look as follows:
 
-![Adding Second Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%208.58.46%20PM.png)
+![Adding Second Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%209.02.44%20PM.png)
 
 ### 2.4 Adding Buttons To Interface Builder Designer
 
