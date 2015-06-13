@@ -359,9 +359,7 @@ The most relevant section is [#3 Converting UI To Universal](https://github.com/
 ### 2.6 Adding Constraints
 
 #### Adding Spacing Constraints with Control-Drag
-The fastest way to add a constraint is by holding down the Control key and dragging from a view on the canvas. You can Control-drag from an element to itself, to its container, or to another element.
-
-In the case of the Button and the Text Field (below), we will Control-drag to another element, to make the spacing between them a constraint:
+In the case of the Buttons and the Text Fields (below), we will Control-drag to another element, to make the spacing between them a constraint:
 
 ![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.29.39%20AM.png)
 
@@ -381,52 +379,7 @@ Once this operation is complete, all three views will be vertically spaced from 
 
 ![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.18%20AM.png)
 
-Note: This set of constraints brings us one step closer to completing the UI design in IB.
-
-#### Adding Alignment Constraint
-In the case of the Button and the Background View (below), we will Control-drag to the background, to make the alignment within the container a constraint:
-
-![Button and the Background](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.51.35%20AM.png)
-
-Note: Here, we are dragging between the button and the view it sits on (or container), to pin the element within the view horizontally centered.
-
-![Button and the Background Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.51.48%20AM.png)
-
-
-#### Adding Remaining Alignment Constraints
-In the case of the Text Field and the Background View (below), we will Control-drag to the background, to make the alignment within the container a constraint:
-
-![Text Field and the Background](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.56.25%20AM.png)
-
-Note: Here, we drag between the Text Field and the view it sits on (or container), to make it horizontally centered.
-
-![Text Field and the Background Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.56.45%20AM.png)
-
-And, finally in the case of the Label and the Background View (below), we will Control-drag to the background, to make the alignment within the container a constraint:
-
-![Label and the Background](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.42.51%20AM.png)
-
-Note: Here, we are dragging between the Label and the view it sits on (or container), to pin the element within the view horizontally centered (in any Orientation/Rotation).
-
-![Label and the Background Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.43.09%20AM.png)
-
-
--------
-
-### 2.4 Adding Buttons To Interface Builder Designer
-
-The last components can also be searched for in the library by typing "Button" in the search box. Once found, we can begin dragging the last elements onto the IB, which will look as follows:
-
-![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.01.46%20PM.png)
-
-Note: The Buttons will also be lined up horizontally within the ViewController, but this time we make sure the Buttons are the same width as the Text Field. We do this by dragging the right edge to align with the right edge of the Text Field, which would look as follows:
-
-![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.01.55%20PM.png)
-
-
-Lastly, we can double click and edit the last element's text to say "Send", which will look as follows:
-
-![Send Text](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2011.02.12%20PM.png)
+Note: This set of constraints completes a basic Universal iOS design in IB for the Network Client.
 
 ### 2.5 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
