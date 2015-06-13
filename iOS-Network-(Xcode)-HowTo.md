@@ -619,9 +619,10 @@ Note: This change will help with determining whether we are connected to the WiF
 
 
 ## 4 Complete Back End (Network Configuration)
-The following methods are to be added to the NetworkClient.Objective-C file to allow for Wifi Network connectivity.
+The following methods are to be added to the NetworkClient.m file to allow for Wifi Network connectivity. There also needs to be a property reference to the mCommunicator object inside of the NetworkClient.h file similar to the following:
 
-
+	@property (strong, retain) Communicator *mCommunicator;
+	
 ### 4.1 Set up I/O Streams
 
 The Input and Output set up method needed to send data to the Server.
