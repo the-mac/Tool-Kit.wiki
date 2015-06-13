@@ -412,7 +412,7 @@ Note: Here, we are draging between two elements, to pin the element’s to each 
 
 ![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.08.53%20PM.png)
 
-Next we need to drag between each of the elements in Main.storyboard, to pin the element’s to each other vertically and horizontally in the container.
+Next we need to drag between each of the elements in Main.storyboard, to pin the element’s to each other vertically and horizontally in the container (similar to in the [Interface Builder Guide](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#adding-spacing-constraints-with-control-drag)).
 
 ![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.12.43%20PM.png)
 
