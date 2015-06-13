@@ -35,7 +35,7 @@ Select the "Create a new Xcode Project" option. Then select under the iOS sectio
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.31.35%20AM.png)
 
-Finally provide an "App Name" of "iOS Client" in the box labeled Product Name and ensure the Language selected is "Objective-C" and the Devices set to Universal.
+Finally provide an App Name of "iOS Client" in the box labeled Product Name and ensure the Language selected is "Objective-C" and the Devices set to Universal.
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.43%20AM.png)
 
@@ -457,7 +457,7 @@ The most relevant section is [#4 Connecting UI To Source Code](https://github.co
 ### 3.1 Creating IBOutlets
 Our first step to connecting the UI (View) to the Source (Controller), is to create Outlets to the droppedText (UITextField) and dropZone (UILabel) IB components. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
 
-![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
+![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-13%20at%202.13.29%20AM.png)
     
 After making the connections, the source will have the following references:
 
