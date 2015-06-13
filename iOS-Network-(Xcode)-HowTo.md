@@ -455,7 +455,7 @@ Note: With this guide you can learn the basics of how to work with Xcode's Inter
 The most relevant section is [#4 Connecting UI To Source Code](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo#4-connecting-ui-to-source-code), and the remaining sections help to familiarize with iOS projects in Xcode.
 
 ### 3.1 Creating IBOutlets
-Our first step to connecting the UI (View) to the Source (Controller), is to create Outlets to the droppedText (UITextField) and dropZone (UILabel) IB components. In .swift and .m source files for Swift and Objective-C applications (respectively) an Outlet can also be created simply by Control-Dragging from a component in IB to the source file:
+Our first step to connecting the UI (View) to the Source (Controller), is to create Outlets to the existing IB components. We do that by Control-Dragging from a component in IB to the source file:
 
 ![Adding Outlets](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-13%20at%202.13.29%20AM.png)
     
