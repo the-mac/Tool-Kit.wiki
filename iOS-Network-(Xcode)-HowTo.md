@@ -527,49 +527,42 @@ To complete the UI design, you will need to set the msgBox EditText and send But
 
 Using the setUpAllViews method allows for the assignment of all the UI object data in one place. The UI objects have outlets to the views that were drug onto the Interface Builder file (e.g., UITextView, UITextField and UIButton).
 	
-	package us.the.mac.networking;
 	
-	import iOS.app.Activity;
-	import iOS.os.Bundle;
-	import iOS.view.View;
-	import iOS.widget.Button;
-	import iOS.widget.EditText;
-	import iOS.widget.TextView;
-	import iOS.widget.Toast;
-	import iOS.widget.ToggleButton;
+	#import "NetworkClient.h"
 	
-	public class NetworkClient extends Activity{
-	   
-	    // Used to reference UI elements of main.xml
-	    private TextView text;
-	    private EditText msgBox;
-	    private EditText ipBox;
-	    private ToggleButton connect;
-	    private Button send;
-	   
-	    /** Creates all UI Elements and reference them locally.*/
-	    private void setUpAllViews(int layout)
-	    {
-	        // layout serves as the reference id for main.xml
-	        setContentView(layout);
-	       
-	        text = (TextView) findViewById(R.id.text);
-	        msgBox = (EditText) findViewById(R.id.msgBox);
-	        ipBox =  (EditText) findViewById(R.id.ipBox);
-	       
-	        connect = (ToggleButton) findViewById(R.id.connect);
-	        send = (Button) findViewById(R.id.send);	       
-	    }
-	   
-	    /** Called when the activity is first created. */
-	    @Override
-	    public void onCreate(Bundle savedInstanceState) {
-	        super.onCreate(savedInstanceState);
-	        setUpAllViews(R.layout.main);
-	    }
+	@interface NetworkClient ()
+	
+	@end
+	
+	@implementation NetworkClient
+	NSString* ipAddress;
+	
+	- (void)viewDidAppear:(BOOL)animated {
+	    [super viewDidAppear:animated];
+	    [self setUpAllViews];
 	}
-
-
+	
+	- (void)setUpAllViews {
+	    
+	    [self.connect setTitle:@"Connect" forState:UIControlStateNormal];
+	    [self.connect setTitle:@"Disconnect" forState:UIControlStateSelected];
+	    
+	    if([ipAddress isEqualToString:@"error"]) {
+	        [self setText:ipHintID with: @"Check Wifi"];
+	        [self setValues:ipBoxID with:false];
+	    }
+	    else {
+	        [self setText:ipBoxID with: ipAddress];
+	        [self setValues:ipBoxID with:true];
+	    }
+	    
+	    [self setText:textID with: @"To start the client press the connect button"];
+	    [self setValues:msgBoxID with:false];
+	    [self setValues:sendID with:false];
+	}
+	
+	@end
+	
 
 ### 3.4 Creating an IBAction
 Our second step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by Control-Dragging from a component in IB to the source file:
