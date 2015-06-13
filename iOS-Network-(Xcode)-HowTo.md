@@ -35,7 +35,7 @@ Select the "Create a new Xcode Project" option. Then select under the iOS sectio
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.31.35%20AM.png)
 
-Finally provide an "App Name" in the box labeled Product Name and ensure the Language selected is "Swift" and the Devices set to iPhone.
+Finally provide an "App Name" of "iOS Client" in the box labeled Product Name and ensure the Language selected is "Objective-C" and the Devices set to Universal.
 
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.22.43%20AM.png)
 
