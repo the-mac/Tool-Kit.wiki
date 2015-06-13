@@ -47,7 +47,7 @@ Click Next to move on to selecting a location for the Application source code.
 
 ### 1.3 Set Up NetworkClient files
 
-Rename the "ViewController" files to "NetworkClient" files, by right clicking on the @interface name "ViewController" inside of "ViewController.h" and select the Refactor -> Rename option.
+Rename the "ViewController" file to "NetworkClient", by right clicking on the class name "ViewController" inside of "ViewController.swift" and select the Refactor -> Rename option.
 
 ![Refactor -> Rename](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%205.20.36%20PM.png)
 
