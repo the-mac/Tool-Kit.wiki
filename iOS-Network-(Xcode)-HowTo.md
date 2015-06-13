@@ -622,6 +622,13 @@ Note: This change will help with determining whether we are connected to the WiF
 The following methods are to be added to the NetworkClient.m file to allow for Wifi Network connectivity. There also needs to be a property reference to the mCommunicator object inside of the NetworkClient.h file similar to the following:
 
 	@property (strong, retain) Communicator *mCommunicator;
+
+Also, we need to revisit the setUpAllViews Method and add a Communicator reference for the ipAddress.
+
+	- (void)setUpAllViews {
+	    ipAddress = [Communicator getLocalIpAddress];
+        ...
+	}
 	
 ### 4.1 Set up I/O Streams
 
