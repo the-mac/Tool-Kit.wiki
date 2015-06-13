@@ -18,7 +18,7 @@ Here you will find mid-level guides such as How-To:
 * [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 * [Build an Android Network Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
 * [Build an iOS (Objective-C) Network Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)-HowTo)
-* [Build an iOS (Swift) Network Application (in Xcode)]()
+* [Build an iOS (Swift) Network Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-Swift-Network-(Xcode)-HowTo)
 
 ###PHP JSON Client
 * Build a PHP Server API (in Eclipse)
