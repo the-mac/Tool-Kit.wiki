@@ -778,7 +778,7 @@ Note: The IP Address that shows in the ipBox after starting the client is the cl
 
 After connecting the to the [Java Server](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo) and sending a message, the iOS Client running on the device will look as follows:
 
-![Running on Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/IMG_0002.PNG)
+![Running on Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/IMG_0012.jpg)
 
 To complete the Client/Server guide follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
