@@ -416,6 +416,12 @@ Next we need to drag between each of the elements in Main.storyboard, to pin the
 
 ![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.12.43%20PM.png)
 
+
+#### Adding Equal Width Constraint with Pin Menu
+In the case of the Buttons and the Text Fields (below), we will Select the Pin Menu (on the bottom right), to make equal widths a constraint:
+
+![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.30.27%20PM.png)
+
 Note: This set of constraints completes the Network Client's Universal iOS design in IB.
 
 
