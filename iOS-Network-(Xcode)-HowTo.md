@@ -468,46 +468,59 @@ After making the connections, the source will have the following references:
     @property (weak, nonatomic) IBOutlet UIButton * connect;
     @property (weak, nonatomic) IBOutlet UIButton * send;
 
+At this point we will need the following Constants from here on out:
+	
+	#define connectID 1232
+	#define sendID 1233
+	#define ipBoxID 1234
+	#define ipHintID 1134
+	#define msgBoxID 1235
+	#define textID 1236
+	#define appendTextID 1237
+	#define msgBoxHintID 1238
+	
+Note: We can place these Constants above or below the properties created above (for organization) in the NetworkClient.h file.
+
 ### 3.2 Completing the view states management for the application
 
 Adding the following two methods enhances your application, resulting in more control of app UI states (and cleaner code for beginner iOS Developers to use).
-
-     /** References all views that have text changes (e.g, text.setText("some text")).
-     * @param view the id for the view to be changed
-     * @param content the data to be sent to the view
-     **/
-     private void setText(int view, String content)
-     {
-         switch(view)
-        {
-            case R.id.ipBox: ipBox.setText(content); break;
-            case R.id.msgBox: msgBox.setText(content); break;
-            case R.id.text: text.setText(content+"\n\n"); break;
-            case appendText: text.append(content+"\n\n"); break;
-            case msgBoxHint: msgBox.setHint(content); break;
-        }
-     }
-    
-     /**
-     * References all views that have boolean changes (e.g, ipBox.setEnabled(true)).
-     * @param view the id for the view to be changed
-     * @param value the boolean value to be sent to the view
-     **/
-     private void setValues(int view, boolean value)
-     {
-        switch(view)
-        {
-            case R.id.ipBox: ipBox.setEnabled(value); break;
-            case R.id.msgBox: msgBox.setEnabled(value); break;
-            case R.id.send: send.setEnabled(value); break;
-            case R.id.connect: connect.setChecked(value); break;
-        }
-     }
-     
-
+	
+	/** References all views that have text changes (e.g, text.setText("some text")).
+	 * @param view the id for the view to be changed
+	 * @param content the data to be sent to the view
+	 **/
+	- (void) setText:(int) view with:(NSString*) content
+	{
+	    switch(view)
+	    {
+	        case ipBoxID: [self.ipBox setText:content]; break;
+	        case ipHintID: [self.ipBox setPlaceholder:content]; break;
+	        case msgBoxID: [self.msgBox setText:content]; break;
+	        case textID: [self.text setText:[content stringByAppendingString:@"\n\n"]]; break;
+	        case appendTextID: [self.text setText:[NSString stringWithFormat:@"%@%@\n\n",self.text.text,content]]; break;
+	        case msgBoxHintID: [self.msgBox setPlaceholder:content]; break;
+	    }
+	}
+	
+	/**
+	 * References all views that have boolean changes (e.g, ipBox.setEnabled(true)).
+	 * @param view the id for the view to be changed
+	 * @param value the boolean value to be sent to the view
+	 * */
+	- (void) setValues:(int) view with:(BOOL) value
+	{
+	    switch(view)
+	    {
+	        case ipBoxID: [self.ipBox setEnabled:value]; break;
+	        case msgBoxID: [self.msgBox setEnabled:value]; break;
+	        case sendID: [self.send setEnabled:value]; break;
+	        case connectID: self.connect.selected = value; break;
+	    }
+	}
+	
 To complete the UI design, you will need to set the msgBox EditText and send Button enabled properties to false. This allows the sending of a message when connected, but excludes errors of when not connected.
 
-![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_3.png)
+![Edit UITextView](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%208.06.18%20PM.png)
 
 
 ### 3.3 Set up all views for the application
