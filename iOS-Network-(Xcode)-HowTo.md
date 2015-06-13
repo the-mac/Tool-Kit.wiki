@@ -345,9 +345,9 @@ Edit the last element's text to say "Send" for the second button, which will loo
 
 ![Adding Second Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%209.13.13%20PM.png)
 
-Lastly, edit the last element's text to say "Send" for the second button, which will look as follows:
+Lastly, edit the first Text Field element's Placeholder text in the Identity Inspector to say "IP Address", which will look as follows:
 
-![Adding Second Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%209.13.13%20PM.png)
+![Placeholder for Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%209.24.50%20PM.png)
 
 ### 2.4 Adding Buttons To Interface Builder Designer
 
