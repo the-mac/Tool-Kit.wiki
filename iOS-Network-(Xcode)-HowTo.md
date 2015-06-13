@@ -288,7 +288,7 @@ The most relevant section is [#2 Creating User Interface (UI)](https://github.co
 
 We can find the first component in the library faster by typing "Text" in the search box.
 
-![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%207.55.22%20PM.png)
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%208.15.43%20PM.png)
 
 
 We can then begin dragging the first element onto the IB, which will look as follows:
