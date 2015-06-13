@@ -44,24 +44,28 @@ Click Next to move on to selecting a location for the Application source code.
 ![Create an iOS Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%202.25.10%20AM.png)
 
 
-### 1.2 Set Up NetworkClient files
+### 1.3 Set Up NetworkClient files
 
 Rename the "ViewController" files to "NetworkClient" files, by right clicking on the @interface name "ViewController" inside of "ViewController.h" and select the Refactor -> Rename option.
 
-![Refactor -> Rename](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%2011.05.14%20AM.png)
+![Refactor -> Rename](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%205.20.36%20PM.png)
 
 It will prompt you that you will be changing the related files names as well.
 
-![Refactor -> Rename](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%2011.05.19%20AM.png)
+![Refactor -> Rename](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%205.25.02%20PM.png)
 
 Verify that the Story Board has a reference to the UIViewController class named "NetworkClient" in the File Inspector on the right.
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-08%20at%2011.06.46%20AM.png)
 
 
-Next create a file by right clicking on the "iOS Client" Folder/Group.
+Next create a new file by right clicking on the "iOS Client" Folder/Group.
 
-![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSFile.png)
+![Create Communicator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSFile.png)
+
+Select "Header File" as the type.
+
+![Create Communicator.h](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%207.10.44%20PM.png)
 
 Name that file "Communicator.h" and inside of the file paste the contents below:
 	
@@ -95,6 +99,10 @@ Name that file "Communicator.h" and inside of the file paste the contents below:
 Next create another file by right clicking on the "iOS Client" Folder/Group.
 
 ![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateiOSFile.png)
+
+Select "Objective-C File" as the type.
+
+![Create NetworkClient](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%207.06.24%20PM.png)
 
 Name that file "Communicator.m" and inside of the file paste the contents below:
 	
@@ -242,13 +250,15 @@ These changes will provide the following directory structure:
 
 Note: After adding the file above, you will need to add a reference to "disableConnection" inside NetworkClient.h (as a method declaration).
 
-### 1.3 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+![Add disableConnection](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%204.21.53%20AM.png)
+
+### 1.4 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 1.4 Start Simulator and Run iOS Interfaces
+### 1.5 Start Simulator and Run iOS Interfaces
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
@@ -260,13 +270,13 @@ Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at 
 
 The Interfaces Application running on the Simulator will currently look as follows:
 
-![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.17.33%20PM.png)
+![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%207.22.21%20PM.png)
 
 
 
 ## 2 Set up the Front End (UI Configuration)
 
-When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class to display. Next, we will drag 3 UI elements onto the StoryBoard. These UI elements will consist of a "UITextView", 2 "UITextField"s and 2 "UIButton"s.
+When we created the project, XCode added a Main.storyboard file to our project. The StoryBoard contains the views for the ViewController class to display. Next, we will drag 5 UI elements onto the StoryBoard. These UI elements will consist of a "UITextView", 2 "UITextField"s and 2 "UIButton"s.
 
 ### 2.1 Follow HowTo [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
 Note: With this guide you can learn the basics of how to work with Xcode Interface Builder and some of its nifty features.
@@ -278,20 +288,20 @@ The most relevant section is [#2 Creating User Interface (UI)](https://github.co
 
 We can find the first component in the library faster by typing "Text" in the search box.
 
-![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.58.33%20PM.png)
+![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%207.55.22%20PM.png)
 
 
 We can then begin dragging the first element onto the IB, which will look as follows:
 
-![Examine Interface Builder](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.56.36%20PM.png)
+![Drag Text View](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%207.56.58%20PM.png)
 
 Note: The Text View is lined up horizontally within the ViewController during the drag, and this will be very important in a later step.
 
 
 
-Lastly, we can double click and edit the first element's text to say "All text will be dropped here", which will initially look as follows:
+Lastly, we can edit the first element's enabled property, which will looks as follows:
 
-![Edit UITextView](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-10%20at%2010.57.05%20PM.png)
+![Edit UITextView](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%208.06.18%20PM.png)
 
 ### 2.3 Adding Text Fields To Interface Builder Designer
 
