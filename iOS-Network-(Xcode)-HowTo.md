@@ -622,67 +622,44 @@ Note: This change will help with determining whether we are connected to the WiF
 The following methods are to be added to the NetworkClient.Objective-C file to allow for Wifi Network connectivity.
 
 
-### 4.1 Client Connection Management
-
-The WifiManager object retrieves the IP Address for the current Wifi connection.
-
-
-    private String getLocalIpAddress() {
-
-        WifiManager wifi = (WifiManager) getSystemService(Context.WIFI_SERVICE);
-
-        // Get WiFi status
-        WifiInfo info = wifi.getConnectionInfo();
-
-        return Formatter.formatIpAddress(info.getIpAddress());
-    }
-	
-	
-### 4.2 Set up I/O Streams
+### 4.1 Set up I/O Streams
 
 The Input and Output set up method needed to send data to the Server.
 
-    private void setUpIOStreams() throws IOException
-    {
-        InetAddress addr = InetAddress.getByName(
-            ipBox.getText().toString());
-   
-        client = new Socket(addr, 8888);
+	
+	- (void)setUpIOStreams {
+	    NSLog(@"setUpIOStreams");
+	    
+	    self.mCommunicator = [[Communicator alloc] init];
+	    
+	    self.mCommunicator->host = [NSString stringWithFormat:@"http://%@",self.ipBox.text];
+	    self.mCommunicator->port = 8888;
+	    
+	    [self.mCommunicator setup: self];
+	    
+	}
 
-        outToServer = new DataOutputStream(
-            client.getOutputStream());
-       
-        inFromServer = new BufferedReader(
-            new InputStreamReader(
-                client.getInputStream()));
-    }
-    
     
 ### 4.3 Enable the socket connection
 
 This serves as an on switch to the server connection. The methods setText and setValues are used here to set up the application's connected state.
-
-	private void enableConnection()
-	{
-	    try {
-	        setUpIOStreams();
-	        String ip = client.getInetAddress().toString();
-	       
-	        setText(R.id.text,"Device's IP Address: " + ipAddress);
-	        setText(appendText,"Server's IP Address: " + ip.substring(1));
-	        setText(msgBoxHint, "Say something...");
-	        setText(appendText, "Enter your message then press the send button");
-	       
-	        setValues(R.id.connect,true);
-	        setValues(R.id.send,true);
-	        setValues(R.id.ipBox,false);
-	        setValues(R.id.msgBox,true);
-	    } catch (IOException e) {
 	
-	        setValues(R.id.connect,false);
-	        Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
+	- (void)enableConnection {
+	    @try {
+	        if(self.mCommunicator == nil) [self setUpIOStreams];
+	        
+	        [self setText:textID with:[NSString stringWithFormat:@"%@%@",@"Device's IP Address: ",ipAddress]];
+	        [self setText:appendTextID with:[NSString stringWithFormat:@"%@%@",@"Server's IP Address: ",self.ipBox.text]];
+	        [self setText:msgBoxHintID with: @"Say something..."];
+	        [self setText:appendTextID with: @"Enter your message then press the send button"];
+	        
+	        [self setValues:sendID with:true];
+	        [self setValues:msgBoxID with:true];
+	        [self setValues:ipBoxID with:false];
+	        
+	    } @catch (NSException * e) {
+	        [self setValues:connectID with:false];
 	    }
-	   
 	}
 	
 	
@@ -690,61 +667,56 @@ This serves as an on switch to the server connection. The methods setText and se
 
 This serves as an off switch to the server connection. The methods setText and setValues are used here to set up the application's disconnected state.
 	
-	private void disableConnection()
+	- (void) disableConnection
 	{
-	    if(client != null)
+	    if(self.mCommunicator != nil)
 	    {
-	        try {
-	            client.close();
-	        } catch (IOException e) {
-	            Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
-	        }
-	       
-	        setText(R.id.text,"Press the connect button to start the client");
-	        setText(R.id.msgBox,"");
-	        setText(msgBoxHint,"");
-	       
-	        setValues(R.id.connect,false);
-	        setValues(R.id.ipBox,true);
-	        setValues(R.id.msgBox,false);
-	        setValues(R.id.send,false);
-	    }   
-	    else
-	    {
-	        setValues(R.id.connect,false);
+	        @try {
+	            [self.mCommunicator close];
+	            self.mCommunicator = nil;
+	        } @catch (NSException * e) {}
+	        
 	    }
+	    
+	    [self setText:textID with:@"Press the connect button to start the client"];
+	    [self setText:msgBoxID with: @""];
+	    [self setText:msgBoxHintID with: @""];
+	    
+	    [self setValues:ipBoxID with:true];
+	    [self setValues:msgBoxID with:false];
+	    [self setValues:sendID with:false];
+	    [self setValues:connectID with:false];
 	}
-
 
 ### 4.5 Send the data over the Socket connection
 
 The DataOutputStream object (outToServer) sends messages. The BufferedReader object (inFromServer) reads in a line from the server connection. The methods setText and setValues are used here to set up the application's sending state, which resets to the disconnected state if the app is not able to send.
 	
-	private void sendDataOverConnection()
+	- (IBAction)sendDatOverConnection
 	{
-	    String sentence = msgBox.getText().toString() + "\n";
-	    setText(R.id.msgBox, "");
-	    try {
-	        if(client.isClosed()) setUpIOStreams();
-	       
-	        outToServer.writeBytes(sentence);
-	        String modifiedSentence = inFromServer.readLine();
-	
-	        sentence = ("OUT TO SERVER: " + sentence);
-	        sentence += "\n" +("IN FROM SERVER: " + modifiedSentence);
-	        client.close();
-	
-	    } catch (IOException e) {
-	        Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
-	
-	        setValues(R.id.ipBox,true);
-	        setValues(R.id.connect,false);
-	        setValues(R.id.send,false);
-	        setValues(R.id.msgBox,false);
+	    NSString * sentence = [self.msgBox.text stringByAppendingString:@"\r\n"];
+	    [self setText:msgBoxID with: @""];
+	    @try {
+	        
+	        if(self.mCommunicator == nil) [self setUpIOStreams];
+	        [self.mCommunicator writeOut:sentence];
+	        
+	        NSString *modifiedSentence = [self.mCommunicator readIn];
+	        self.mCommunicator = nil;
+	        
+	        sentence = [NSString stringWithFormat:@"%@%@%@%@",@"OUT TO SERVER: ",sentence, @"\nIN FROM SERVER: ", modifiedSentence];
+	        
+	    } @catch (NSException *e) {
+	        
+	        [self setValues:ipBoxID with:true];
+	        [self setValues:connectID with:false];
+	        [self setValues:sendID with:false];
+	        [self setValues:msgBoxID with:false];
 	    }
-	    setText(appendText, sentence);
+	    
+	    [self setText:appendTextID with: sentence];
+	    [self.msgBox endEditing:YES];
 	}
-
 
 ### 4.6 Set Up onClick State Management
 
@@ -752,23 +724,17 @@ The following method allows the user to manage the UI/Connection states for the 
 
 When the user clicks the connect button it toggles between the enableConnection and disableConnection methods, and when the user is able to send a message it calls to the sendDataOverConnection method.
 	
-
-    public void onClick(View v)
-    {
-        switch(v.getId())
-        {
-            case R.id.connect:
-                if(connect.isChecked())
-                    enableConnection();
-                else
-                    disableConnection();
-                break;
-            case R.id.send:
-                sendDataOverConnection();
-                break;
-        }
-    }
-
+	- (IBAction)onClick {
+	    
+	    //  TOGGLE THE STATE/TEXT FOR BUTTON
+	    self.connect.selected = !self.connect.selected;
+	    
+	    //  TOGGLE THE STATE FOR CONNECTION
+	    if(self.connect.selected)
+	        [self enableConnection];
+	    else
+	        [self disableConnection];
+	}
 
 
 ## 5 Run Client application with Wifi Server
