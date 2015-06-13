@@ -419,13 +419,13 @@ Next we need to drag between each of the elements in Main.storyboard, to pin the
 Note: This set of constraints completes the Network Client's Universal iOS design in IB.
 
 
-### 2.5 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+### 2.7 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with iOS Xcode projects and some of Xcode's nifty features. 
 
 The most relevant section is [#3 Run sample implementation on Simulator](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo#23-starting-simulator-and-running-uicatalog), and the remaining sections help to familiarize with iOS projects in Xcode.
 
-### 2.6 Restart the iOS Application
+### 2.8 Restart the iOS Application
 
 The Simulators are ready to be started for the iOS Interfaces App, but you need to select which one you would like to use:
 
