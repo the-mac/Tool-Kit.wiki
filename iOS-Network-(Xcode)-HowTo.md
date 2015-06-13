@@ -337,9 +337,13 @@ We will need two Buttons, so we can simply copy the last element (Using CMD + C)
 
 ![Adding Second Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%209.02.44%20PM.png)
 
-Lastly, we can double click and edit the last element's text to say "Connect" for the top right button and "Send" for the second button, which will look as follows:
+Lastly, we can double click and edit the second to last element's text to say "Connect" for the top right button, which will look as follows:
 
-![Adding Second Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%209.02.44%20PM.png)
+![Adding Second Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%209.12.38%20PM.png)
+
+And edit the last element's text to say "Send" for the second button, which will look as follows:
+
+![Adding Second Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%209.13.13%20PM.png)
 
 ### 2.4 Adding Buttons To Interface Builder Designer
 
