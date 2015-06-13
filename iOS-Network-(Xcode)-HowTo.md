@@ -727,7 +727,7 @@ Note: This method is an IBAction method, and at this point we have not connected
 
 The following method allows the user to manage the UI/Connection states for the NetworkClient.
 
-When the user clicks the connect button it toggles between the enableConnection and disableConnection methods, and when the user is able to send a message it calls to the sendDataOverConnection method.
+When the user clicks the connect button it toggles between the enableConnection and disableConnection methods.
 	
 	- (IBAction)onClick {
 	    
