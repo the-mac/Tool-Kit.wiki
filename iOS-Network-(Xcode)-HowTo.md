@@ -518,7 +518,7 @@ Adding the following two methods enhances your application, resulting in more co
 	    }
 	}
 	
-To complete the UI design, you will need to set the msgBox EditText and send Button enabled properties to false. This allows the sending of a message when connected, but excludes errors of when not connected.
+To complete the UI design, you will need to set the msgBox (UITextField) and send (UIButton) enabled properties to false. This allows the sending of a message when connected, but excludes errors of when not connected.
 
 ![Edit UITextView](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%208.06.18%20PM.png)
 
