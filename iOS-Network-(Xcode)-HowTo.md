@@ -567,24 +567,21 @@ Using the setUpAllViews method allows for the assignment of all the UI object da
 ### 3.4 Creating an IBAction
 Our second step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by Control-Dragging from a component in IB to the source file:
 
-![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
+![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-13%20at%2012.35.50%20AM.png)
 
 The second step to creating this action is to declare its properties:
 
-![Adding Action Properties](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.24.58%20PM.png)
+![Adding Action Properties](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-13%20at%2012.36.49%20AM.png)
 
 Note: In this case we name the Action "onClick", and notice that we choose to make the Connection type "Action" and set the Arguments to "None".
 
 The source addition will look as follows:
-    
-    - (IBAction)onClick; //INSIDE OF NetworkClient.h
-
 
     - (IBAction)onClick { //INSIDE OF NetworkClient.m
     	...
     }
 
-![Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
+![Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-13%20at%2012.39.16%20AM.png)
 
 Note: You may also notice that the Action that is generated is accompanied by a marker on the left. This marker (or dot) tells us that the marked item is connected to IB.
 
@@ -598,12 +595,6 @@ The source changes will look as follows:
     	//  TOGGLE THE STATE/TEXT FOR BUTTON
     	self.connect.selected = !self.connect.selected;
     }
-
-![Action Marker](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.25.50%20PM.png)
-
-Note: This change will help with determining whether we are connected to the WiFi Network or not, and will look as follows:
-
-![Toggle Connect](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.22.28%20PM.png)
 
 
 ### 3.5 Follow HowTo [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
@@ -622,10 +613,9 @@ Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at 
 
 ![Build and Run](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.16.14%20PM.png)
 
-The Interfaces Application running on the Simulator will currently look as follows:
+Note: This change will help with determining whether we are connected to the WiFi Network or not, and will look as follows:
 
-![Running on Simulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-04%20at%207.17.33%20PM.png)
-
+![Toggle Connect](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-13%20at%2012.42.26%20AM.png)
 
 
 ## 4 Complete Back End (Network Configuration)
