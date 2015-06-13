@@ -581,7 +581,7 @@ Using the setUpAllViews method allows for the assignment of all the UI object da
 	
 
 ### 3.4 Creating an IBAction
-Our second step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift and .m source files for Swift and Objective-C applications (respectively) an Action can be created simply by Control-Dragging from a component in IB to the source file:
+Our second step to connecting the UI (View) to the Source (Controller), is to create an Action. In .swift source files for Swift applications an Action can be created simply by Control-Dragging from a component in IB to the source file:
 
 ![Adding Actions](https://github.com/the-mac/Tool-Kit/blob/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-13%20at%2012.35.50%20AM.png)
 
@@ -593,7 +593,7 @@ Note: In this case we name the Action "onClick", and notice that we choose to ma
 
 The source addition will look as follows:
 
-    - (IBAction)onClick { //INSIDE OF NetworkClient.swift
+    @IBAction func onClick() {
     	...
     }
 
@@ -606,10 +606,10 @@ Lastly, we need to test whether the button state can be controlled. Next we will
 
 The source changes will look as follows:
 
-    - (IBAction)onClick { //INSIDE OF NetworkClient.swift
+    @IBAction func onClick() {
     	
     	//  TOGGLE THE STATE/TEXT FOR BUTTON
-    	self.connect.selected = !self.connect.selected;
+        connect.selected = !connect.selected;
     }
 
 
@@ -637,7 +637,7 @@ Note: This change will help with determining whether we are connected to the WiF
 ## 4 Complete Back End (Network Configuration)
 The following methods are to be added to the NetworkClient.swift file to allow for Wifi Network connectivity. There also needs to be a property reference to the mCommunicator object inside of the NetworkClient.swift file similar to the following:
 
-	@property (strong, retain) Communicator *mCommunicator;
+    var mCommunicator: Communicator?
 	
 Also, we need to revisit the setUpAllViews Method and add a Communicator reference for the ipAddress.
 	 
