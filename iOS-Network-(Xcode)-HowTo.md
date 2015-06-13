@@ -394,11 +394,11 @@ Note: This Control-drag method is a quick, precise tool for creating a single co
 #### Adding Remaining Leading Space Constraints
 In the case of the Label and the Text Field (below), we will again Control-drag between elements, to make the spacing between them a constraint:
 
-![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.04%20AM.png)
+![Label and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2010.51.40%20PM.png)
 
 Once this operation is complete, all three views will be vertically spaced from each other:
 
-![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.53.18%20AM.png)
+![Label and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.01.00%20PM.png)
 
 
 #### Adding Remaining Spacing Constraints with Control-Drag
@@ -406,11 +406,11 @@ The fastest way to add a constraint is by holding down the Control key and dragg
 
 In the case of the Button and the Text Field (below), we will Control-drag to another element, to make the spacing between them a constraint:
 
-![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%203.29.39%20AM.png)
+![Button and the Text Field](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.06.11%20PM.png)
 
 Note: Here, we are draging between two elements, to pin the element’s to each other vertically in the container.
 
-![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-11%20at%202.52.26%20AM.png)
+![Button and the Text Field Constraint](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-12%20at%2011.08.53%20PM.png)
 
 Note: This set of constraints completes the Network Client's Universal iOS design in IB.
 
