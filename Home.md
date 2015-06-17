@@ -21,10 +21,10 @@ Here you will find mid-level guides such as How-To:
 * [Build an iOS (Objective-C) Network Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)-HowTo)
 * [Build an iOS (Swift) Network Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-Swift-Network-(Xcode)-HowTo)
 
-###PHP JSON Client
-* Build a PHP Server API (in Eclipse)
-* Build an Android PHP API Client (in Eclipse)
-* Build an iOS (Swift) PHP API Client (in Xcode) - [Note](http://stackoverflow.com/questions/277055/remove-html-tags-from-an-nsstring-on-the-iphone)
+###JSON Web Service Client
+* Build a PHP JSON API (in Eclipse)
+* Build an Android JSON API Client (in Eclipse)
+* Build an iOS (Swift) JSON API Client (in Xcode)
 
 Advanced ToolKit How To Guides
 ====
