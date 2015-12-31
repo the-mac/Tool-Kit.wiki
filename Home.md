@@ -1,6 +1,9 @@
 Welcome to the Tool-Kit wiki where you can find HowTo Guides on mobile development!
+====
+![MAC](https://media.licdn.com/mpr/mpr/jc/AAEAAQAAAAAAAAJ3AAAAJGIyY2NmZDk0LWFhODAtNDRlZi1hZGRhLWNkODhlNzQ2ZTFkZA.png)
 
-ToolKit How To Guides
+
+ToolKit Beginner How To Guides
 ====
 Here you will find beginner guides such as How-To:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---HowTo)
