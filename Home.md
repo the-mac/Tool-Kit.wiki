@@ -1,6 +1,8 @@
-Welcome to the Tool-Kit wiki where you can find HowTo Guides on mobile development!
+Welcome to the Tool-Kit wiki
 ====
 ![MAC](https://media.licdn.com/mpr/mpr/jc/AAEAAQAAAAAAAAJ3AAAAJGIyY2NmZDk0LWFhODAtNDRlZi1hZGRhLWNkODhlNzQ2ZTFkZA.png)
+
+Welcome to the Tool-Kit wiki where you can find HowTo Guides on mobile development!
 
 
 ToolKit Beginner How To Guides
