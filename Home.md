@@ -5,7 +5,7 @@ Welcome to the Tool-Kit Wiki
 Welcome to the Tool-Kit wiki where you can find HowTo Guides on mobile development!
 
 
-ToolKit Beginner How To Guides
+Tool-Kit Beginner How To Guides
 ====
 Here you will find beginner guides such as How-To:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---HowTo)
@@ -16,7 +16,7 @@ Here you will find beginner guides such as How-To:
 * [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
 
 
-ToolKit Mid-Level How To Guides
+Tool-Kit Mid-Level How To Guides
 ====
 Here you will find mid-level guides such as How-To:
 ###WiFi Network Client
@@ -31,7 +31,7 @@ Here you will find mid-level guides such as How-To:
 * Build an Android JSON API Client (in Eclipse)
 * Build an iOS (Swift) JSON API Client (in Xcode)
 
-ToolKit Advanced How To Guides
+Tool-Kit Advanced How To Guides
 ====
 Here you will find advanced guides such as How-To:
 ###Locations SDKs
