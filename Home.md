@@ -14,7 +14,7 @@ Here you will find beginner guides such as How-To:
 * [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
 
 
-Mid-Level ToolKit How To Guides
+ToolKit Mid-Level How To Guides
 ====
 Here you will find mid-level guides such as How-To:
 ###WiFi Network Client
@@ -29,7 +29,7 @@ Here you will find mid-level guides such as How-To:
 * Build an Android JSON API Client (in Eclipse)
 * Build an iOS (Swift) JSON API Client (in Xcode)
 
-Advanced ToolKit How To Guides
+ToolKit Advanced How To Guides
 ====
 Here you will find advanced guides such as How-To:
 ###Locations SDKs
