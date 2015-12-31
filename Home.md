@@ -1,4 +1,4 @@
-Welcome to the Tool-Kit wiki
+Welcome to the Tool-Kit Wiki
 ====
 ![MAC](https://media.licdn.com/mpr/mpr/jc/AAEAAQAAAAAAAAJ3AAAAJGIyY2NmZDk0LWFhODAtNDRlZi1hZGRhLWNkODhlNzQ2ZTFkZA.png)
 
