@@ -1,5 +1,6 @@
 ### This MAC Guide describes how to create your first Java application using the Eclipse IDE.
 
+##NOTE: THE IMAGES WERE PART OF THE OLDER VERSION OF THIS GUIDE (@SPSU) SEE [ISSUE #4 FOR DETAILS](https://github.com/the-mac/Tool-Kit/issues/4)
 
 In this tutorial, you will be covering the following topics:
 * Download, Extract and Open Eclipse
