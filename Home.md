@@ -19,14 +19,14 @@ Here you will find beginner guides such as How-To:
 Tool-Kit Mid-Level How To Guides
 ====
 Here you will find mid-level guides such as How-To:
-###WiFi Network Client
+### WiFi Network Client
 * [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 * [Build an Android Network Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
 * Build an Android Network Application (in Android Studio)
 * [Build an iOS (Objective-C) Network Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)-HowTo)
 * [Build an iOS (Swift) Network Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-Swift-Network-(Xcode)-HowTo)
 
-###JSON Web Service Client
+### JSON Web Service Client
 * Build a PHP JSON API (in Eclipse)
 * Build an Android JSON API Client (in Eclipse)
 * Build an iOS (Swift) JSON API Client (in Xcode)
@@ -34,48 +34,48 @@ Here you will find mid-level guides such as How-To:
 Tool-Kit Advanced How To Guides
 ====
 Here you will find advanced guides such as How-To:
-###Locations SDKs
-####[Google](https://developers.google.com/maps/)
+### Locations SDKs
+#### [Google](https://developers.google.com/maps/)
 * Set Up Google Maps API Account
 * Build an Android Google Maps SDK Client (in Studio)
 * Build an iOS (Swift) Google Maps SDK Client (in Xcode) - [Note](http://www.androidpit.com/google-maps-vs-nokia-here-android-map-apps-compared)
 
-####[Here](https://developer.here.com/native-apis)
+#### [Here](https://developer.here.com/native-apis)
 * Set Up Here Maps API Account
 * Build an Android Here Maps SDK Client (in Studio)
 * Build an iOS (Swift) Here Maps SDK Client (in Xcode)
 
-###Social SDKs
-####[Facebook](https://developers.facebook.com/docs/apis-and-sdks)
+### Social SDKs
+#### [Facebook](https://developers.facebook.com/docs/apis-and-sdks)
 * Set Up Facebook API Account
 * Build an Android Facebook SDK Client (in Studio)
 * Build an iOS (Swift) Facebook SDK Client (in Xcode)
 
-####[Google+](https://developers.google.com/+/)
+#### [Google+](https://developers.google.com/+/)
 * Set Up Google+ API Account
 * Build an Android Google+ SDK Client (in Studio)
 * Build an iOS (Objective-C) Google+ SDK Client (in Xcode)
 
-####[Twitter](https://dev.twitter.com/overview/api/twitter-libraries)
+#### [Twitter](https://dev.twitter.com/overview/api/twitter-libraries)
 * Set Up Twitter API Account
 * Build an Android Twitter SDK Client (in Studio)
 * Build an iOS (Swift) Twitter SDK Client (in Xcode)
 
-####[LinkedIn](https://developer.linkedin.com/docs/android-sdk)
+#### [LinkedIn](https://developer.linkedin.com/docs/android-sdk)
 * Set Up LinkedIn API Account
 * Build an Android LinkedIn SDK Client (in Studio)
 * Build an iOS (?) LinkedIn SDK Client (in Xcode)
 
-###Financial SDKs
-####[Paypal](https://developer.paypal.com/docs/integration/mobile/mobile-sdk-overview/)
+### Financial SDKs
+#### [Paypal](https://developer.paypal.com/docs/integration/mobile/mobile-sdk-overview/)
 * Set Up Paypal API Account
 * Build an Android Paypal SDK Client (in Studio)
 * Build an iOS (Swift) Paypal SDK Client (in Xcode)
 
-####[Apple Pay](https://www.apple.com/iphone-6/apple-pay/)
+#### [Apple Pay](https://www.apple.com/iphone-6/apple-pay/)
 * Set Up Apple Pay Account
 * Build an iOS (Swift) Wallet SDK Client (in Xcode)
 
-####[Android Pay](https://www.android.com/intl/en_us/pay/)
+#### [Android Pay](https://www.android.com/intl/en_us/pay/)
 * Set Up Android Pay Account
 * Build an Android Wallet SDK Client (in Studio)
