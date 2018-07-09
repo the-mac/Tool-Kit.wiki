@@ -1,6 +1,6 @@
 Welcome to the Tool-Kit Wiki
 ====
-![MAC](https://media.licdn.com/mpr/mpr/jc/AAEAAQAAAAAAAAJ3AAAAJGIyY2NmZDk0LWFhODAtNDRlZi1hZGRhLWNkODhlNzQ2ZTFkZA.png)
+![MAC](https://avatars3.githubusercontent.com/u/4370635?s=200&v=4)
 
 Welcome to the Tool-Kit wiki where you can find HowTo Guides on mobile development!
 
