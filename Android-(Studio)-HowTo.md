@@ -111,9 +111,6 @@ There is also another bug from importing, and to fix this bug you can simply upd
         // Specifies the API level used to test the app.
         targetSdkVersion 10.
 
-![Bug Fix For app/build.gradle](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.36%20PM.png)
-
-
 
 ## 3 Run sample implementation on Emulator
 
