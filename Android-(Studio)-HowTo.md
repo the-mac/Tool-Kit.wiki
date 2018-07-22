@@ -20,7 +20,7 @@ There is a new version of Studio that can be downloaded [here](https://developer
 
 There are also many other platforms available from the Android organization listed below (CTRL + Click to open all downloads in a new window or tab).
 
-[![Download Studio](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%203.21.14%20AM.png)](https://developer.android.com/studio/#downloads)
+[![Download Studio](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%203.08.58%20AM.png)](https://developer.android.com/studio/#downloads)
 
 
 ### 1.2 Extract the zip/dmg file
