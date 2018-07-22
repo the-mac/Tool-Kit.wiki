@@ -10,7 +10,7 @@ Tool-Kit Beginner How To Guides
 Here you will find beginner guides such as How-To:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---HowTo)
 * [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
-* Build an Android Application (in Android Studio)
+* [Build an Android Application (in Android Studio)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo)
 * [Build an Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo)
 * [Build an iOS (Objective-C) Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 * [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
