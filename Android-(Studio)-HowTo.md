@@ -34,7 +34,7 @@ Once you can execute the Studio file, it will present a few options for you to s
 ![Execute Studio](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%203.59.52%20AM.png)
 
 
-## 2 Import API Demos Sample project from Android SDK
+## 2 Import API Demos Sample project and Android SDK
 
 ### 2.0 Open SDK Manager
 
@@ -49,6 +49,8 @@ There is a legacy version of the API Demos that can be downloaded [here](https:/
 
 [![Download API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%203.58.43%20AM.png)](https://android.googlesource.com/platform/development/+/master/samples/ApiDemos/)
 
+After downloading the tgz file, extract it with your archive opener (e.g., [7Zip](http://www.7-zip.org/), [WinRar](http://www.win-rar.com/download.html), etc.).
+
 
 
 
@@ -59,8 +61,6 @@ The SDK Manager will open and you can then select "Android 6.0 (API 23)".
 Note: If you do not have "Android 6.0 (API 23)", "SDK Platform" you will need it as well for the sample to work.
 
 ![Select SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%204.51.40%20AM.png)
-
-After downloading the tgz file, extract it with your archive opener (e.g., [7Zip](http://www.7-zip.org/), [WinRar](http://www.win-rar.com/download.html), etc.).
 
 
 ### 2.3 Import API Demos Sample
