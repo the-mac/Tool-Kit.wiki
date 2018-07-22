@@ -87,7 +87,7 @@ The image below links to a video that provides an example of how to run an Andro
 
 [![Run API Demos](http://share.gifyoutube.com/v9Dgaa.gif)](http://www.youtube.com/embed/7YkEVkkWJ_w?feature=player_embedded)
 
-The steps from the video can be followed in section 4.1+
+The steps from the video can be followed in section 3.1+
 
 
 
