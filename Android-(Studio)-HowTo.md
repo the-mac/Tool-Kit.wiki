@@ -43,7 +43,15 @@ Click the icon on the Menu bar that resembles an arrow (with an Android on it).
 ![Open SDK Manager](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%201.18.56%20PM.png)
 
 
-### 2.1 Open Android Source Code Page
+### 2.1 Download Android Version 6.0 SDK
+
+The SDK Manager will open and you can then select "Android 6.0 (API 23)".
+
+Note: If you do not have "Android 6.0 (API 23)", "SDK Platform" you will need it as well for the sample to work.
+
+![Select SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%204.51.40%20AM.png)
+
+### 2.2 Open Android Source Code Page
 
 There is a legacy version of the API Demos that can be downloaded [here](https://android.googlesource.com/platform/development/+/master/samples/ApiDemos/). 
 
@@ -51,16 +59,6 @@ There is a legacy version of the API Demos that can be downloaded [here](https:/
 
 After downloading the tgz file, extract it with your archive opener (e.g., [7Zip](http://www.7-zip.org/), [WinRar](http://www.win-rar.com/download.html), etc.).
 
-
-
-
-### 2.2 Download Android Version 6.0 SDK
-
-The SDK Manager will open and you can then select "Android 6.0 (API 23)".
-
-Note: If you do not have "Android 6.0 (API 23)", "SDK Platform" you will need it as well for the sample to work.
-
-![Select SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%204.51.40%20AM.png)
 
 
 ### 2.3 Import API Demos Sample
