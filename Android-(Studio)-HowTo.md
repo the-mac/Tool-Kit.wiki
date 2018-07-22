@@ -16,19 +16,18 @@ The guide concludes with running the Android sample source code from section 2 o
 
 There is a new version of Studio that can be downloaded [here](https://developer.android.com/studio/). There are many other platforms available from the Android organization listed below (CTRL + Click to open all downloads in a new window or tab).
 
-[![Download Studio](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_0.png)](https://developer.android.com/studio/#downloads)
+[![Download Studio](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%203.08.58%20AM.png)](https://developer.android.com/studio/#downloads)
+
 
 ### 1.2 Extract the zip/dmg file
 
 After downloading the file, extract it with your archive opener (e.g., [7Zip](http://www.7-zip.org/), [WinRar](http://www.win-rar.com/download.html), etc.).
 
-![Extract Zip containing Studio](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_0_1.png)
-
 ### 1.3 Execute the Studio Application
 
 Once you can execute the Studio file, it will present a few options for you to select.
 
-![Execute Studio](http://cse.spsu.edu/cslab/tutors/Tutorials/Java/template_imgs/shot_0_0_2.png)
+![Execute Studio](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%203.21.14%20AM.png)
 
 
 ## 2 Import API Demos Sample project from Android SDK
@@ -44,55 +43,35 @@ The steps from the video can be followed in section 3.1+
 
 
 
-### 2.1 Open SDK Manager
+### 2.1 Open Android Source Code Page
 
-Click the icon on the Menu bar that resembles a Box (with an Android in it).
+There is a legacy version of the API Demos that can be downloaded [here](https://android.googlesource.com/platform/development/+/master/samples/ApiDemos/). 
 
-![Open SDK Manager](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.53.25%20AM.png)
+![Download API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%203.58.43%20AM.png)
 
-Then click "Deselect All" on the bottom center of SDK Manager, to only download the needed content.
-
-![Deselect All](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.18.40%20AM.png)
 
 
 
 ### 2.2 Download Samples from Android Version 2.3.3
 
-The SDK Manager will open and you can then select "Android 2.3.3 (API 10)".
+The SDK Manager will open and you can then select "Android 6.0 (API 23)".
 
-Note: If you do not have "Android 2.3.3 (API 10)", "SDK Platform" you will need it as well for the sample to work.
+Note: If you do not have "Android 6.0 (API 23)", "SDK Platform" you will need it as well for the sample to work.
 
 ![Select Samples](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.09.20%20AM.png)
 
-Click "Apply" on the bottom right of SDK Manager.
-
-![Install 1 Package](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%205.16.07%20AM.png)
+After downloading the tgz file, extract it with your archive opener (e.g., [7Zip](http://www.7-zip.org/), [WinRar](http://www.win-rar.com/download.html), etc.).
 
 
+### 2.3 Select API Demos Sample
 
-### 2.3 Select API Demos Sample from Version 2.3.3
+Import Project
 
-Import New Android Project
-
-![New Android Sample Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%204.30.42%20PM.png)
-
-In the Wizard options select "Android Sample Project"
-
-![Wizard options](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectAndroidSampleProject.png)
-
-Select the SDK Version 2.3.3 for its samples
-
-![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectBuildTarget.png)
-
-Select API Demos from the list of 2.3.3 samples
-
-![Select API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/SelectSample.png)
-
-
+![Import Project (Gradle, Eclipse ADT, etc.)](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%204.03.03%20AM.png)
 
 ### 2.4 Fix Bug in Android SDK Sample
 
-Finally, there a few small bugs in the Android XML file progressbar_3.xml and build.gradle that need to be fixed.
+Finally, there a few small bugs in the Android XML file progressbar_2.xml and build.gradle that need to be fixed.
 
 ![Bug From Android SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.20%20PM.png)
 
@@ -100,22 +79,11 @@ To fix this bug you can simply replace all instances of "+android:" with "+" wit
 
 ![Bug Fix For progressbar_2](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.36%20PM.png)
 
-There is also another bug from importing, and to fix this bug you can simply update with the following in the defaultConfig section of the app/build.gradle
-
-    compileSdkVersion 10
-
-    defaultConfig {
-        // Defines the minimum API level required to run the app.
-        minSdkVersion 10
-
-        // Specifies the API level used to test the app.
-        targetSdkVersion 10.
-
 
 ## 3 Run sample implementation on Emulator
 
 
-### 3.0 Run API Demos Sample from Android 2.3 SDK on Emulator
+### 3.0 Run API Demos Sample on Emulator
 
 The image below links to a video that provides an example of how to run an Android SDK sample. (CTRL + Click to open video in a new window or tab).
 
