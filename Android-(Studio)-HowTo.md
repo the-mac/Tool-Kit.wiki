@@ -1,10 +1,10 @@
 ## This MAC Guide describes how to run your first Android application using the Studio IDE.
 
 In this guide, you will be covering the following topics:
-* [Download Android Studio Development Environment](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#1-set-up-Studio-environment-for-android)
-* [Import sample project from Android SDK](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#2-import-api-demos-sample-project-from-android-sdk)
-* [Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#3-run-sample-implementation-on-emulator)
-* [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#4-run-sample-implementation-on-actual-device)
+* [Download Android Studio Development Environment](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#1-download-extract-and-open-a-studio-version)
+* [Import sample project from Android SDK](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#2-import-api-demos-sample-project-and-android-sdk)
+* [Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#3-run-sample-implementation-on-emulator)
+* [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#4-run-sample-implementation-on-actual-device)
 
 Note: If you have Studio with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Studio in action.
 
