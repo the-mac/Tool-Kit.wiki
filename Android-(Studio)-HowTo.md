@@ -53,9 +53,9 @@ Note: If you do not have "Android 6.0 (API 23)", "SDK Platform" you will need it
 
 ### 2.2 Open Android Source Code Page
 
-There is a legacy version of the API Demos that can be downloaded [here](https://android.googlesource.com/platform/development/+/master/samples/ApiDemos/). 
+There is a legacy version of the API Demos that can be downloaded [here](https://android.googlesource.com/platform/development/+/gingerbread-release/samples/ApiDemos). 
 
-[![Download API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%203.58.43%20AM.png)](https://android.googlesource.com/platform/development/+/master/samples/ApiDemos/)
+[![Download API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%203.58.43%20AM.png)](https://android.googlesource.com/platform/development/+/gingerbread-release/samples/ApiDemos)
 
 After downloading the tgz file, extract it with your archive opener (e.g., [7Zip](http://www.7-zip.org/), [WinRar](http://www.win-rar.com/download.html), etc.).
 
