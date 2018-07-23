@@ -6,8 +6,6 @@ In this guide, you will be covering the following topics:
 * [Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#3-run-sample-implementation-on-emulator)
 * [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#4-run-sample-implementation-on-actual-device)
 
-Note: If you have Studio with the Android Plugin already you can skip to section 2, where there is a supplementary video that shows how to use Android Studio in action.
-
 The guide concludes with running the Android sample source code from section 2 on a hardware device.
 
 ## 1 Download, Extract and Open a Studio Version
@@ -34,7 +32,7 @@ Once you can execute the Studio file, it will present a few options for you to s
 ![Execute Studio](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%203.59.52%20AM.png)
 
 
-## 2 Import API Demos Sample project and Android SDK
+## 2 Import Android SDK and API Demos Sample project 
 
 ### 2.0 Open SDK Manager
 
