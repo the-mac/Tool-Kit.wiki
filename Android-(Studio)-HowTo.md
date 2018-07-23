@@ -74,15 +74,49 @@ Select the project from the directory where you saved it:
 
 ![Import Project (Gradle, Eclipse ADT, etc.)](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%202.27.05%20AM.png)
 
-### 2.4 Fix Bug in Android SDK Sample
+### 2.4 Fix Bug in build.gradle file
 
-Finally, there a few small bugs in the Android XML file progressbar_2.xml that need to be fixed.
+Finally, the app/build.gradle file needs an update to get rid of the following error:
+
+![Bug From Android SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%202.32.24%20AM.png)
+
+The old version: 
+```bash
+compileSdkVersion 26
+
+defaultConfig {
+        applicationId "com.example.android.apis"
+
+        testApplicationId "com.example.android.apis.tests"
+
+```
+
+The new version: 
+```bash
+compileSdkVersion 10
+
+defaultConfig {
+        applicationId "com.example.android.apis"
+
+        // Defines the minimum API level required to run the app.
+        minSdkVersion 10
+
+        // Specifies the API level used to test the app.
+        targetSdkVersion 10.
+
+        testApplicationId "com.example.android.apis.tests"
+```
+
+### 2.5 Fix Bug in progressbar_2.xml file
+
+There a few small bugs in the Android XML file progressbar_2.xml that need to be fixed.
 
 ![Bug From Android SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.20%20PM.png)
 
 To fix this bug you can simply replace all instances of "+android:" with "+" within progressbar_2.xml.
 
 ![Bug Fix For progressbar_2](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-27%20at%209.24.36%20PM.png)
+
 
 
 ## 3 Run sample implementation on Emulator
