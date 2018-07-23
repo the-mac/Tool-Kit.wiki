@@ -38,34 +38,41 @@ Once you can execute the Studio file, it will present a few options for you to s
 
 ### 2.0 Open SDK Manager
 
-Click the icon on the Menu bar that resembles an arrow (with an Android on it).
+Click the "Configure" option on the bottom of the Studio dialog, then click "SDK Manager".
 
-![Open SDK Manager](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%201.18.56%20PM.png)
+![Open SDK Manager](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%202.09.58%20AM.png)
 
 
-### 2.1 Download Android Version 6.0 SDK
+### 2.1 Download Android Version 2.3.3 SDK
 
-The SDK Manager will open and you can then select "Android 6.0 (API 23)".
+The SDK Manager will open and you can then select "Android 2.3.3 (Gingerbread)", and then click "Apply".
 
-Note: If you do not have "Android 6.0 (API 23)", "SDK Platform" you will need it as well for the sample to work.
+![Select SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%201.53.51%20AM.png)
 
-![Select SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%204.51.40%20AM.png)
+Note: If you do not have "Android 2.3.3 (API 10)" SDK, then you can not use the imported project (below).
 
 ### 2.2 Open Android Source Code Page
 
 There is a legacy version of the API Demos that can be downloaded [here](https://android.googlesource.com/platform/development/+/gingerbread-release/samples/ApiDemos). 
 
-[![Download API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%203.58.43%20AM.png)](https://android.googlesource.com/platform/development/+/gingerbread-release/samples/ApiDemos)
+[![Download API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%202.19.47%20AM.png)](https://android.googlesource.com/platform/development/+/gingerbread-release/samples/ApiDemos)
+
+When saving the archive file, you can shorten the name similar to the screen shot below:
+
+![Save API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%202.25.11%20AM.png)
 
 After downloading the tgz file, extract it with your archive opener (e.g., [7Zip](http://www.7-zip.org/), [WinRar](http://www.win-rar.com/download.html), etc.).
 
 
-
 ### 2.3 Import API Demos Sample
 
-Import Project
+Select "Import Project" option on the Studio dialog
 
-![Import Project (Gradle, Eclipse ADT, etc.)](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-22%20at%204.03.03%20AM.png)
+![Execute Studio](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%203.59.52%20AM.png)
+
+Select the project from the directory where you saved it:
+
+![Import Project (Gradle, Eclipse ADT, etc.)](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%202.27.05%20AM.png)
 
 ### 2.4 Fix Bug in Android SDK Sample
 
