@@ -170,15 +170,17 @@ The Emulator will launch and load (for the next minute roughly).
 
 ### 3.3 Run API Demos sample on Emulator
 
-The emulator is now ready for the API Demos App, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
+The emulator is now ready for the API Demos App, so we can click the icon on the Menu bar that resembles a play button to run the application.
 
-![Run API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.49.13%20PM.png)
+![Run the app](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%201.18.56%20PM.png)
 
-Now Right Click project for "Context Menu" -> "Run As" -> "Android Application"
+After that, you can select the emulator from the list of devices:
+
+![Run app with Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%206.27.18%20AM.png)
 
 The API Demos Application running on the emulator will look as follows:
 
-![Running on Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.50.01%20PM.png)
+![Running on Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%206.28.16%20AM.png)
 
 
 
