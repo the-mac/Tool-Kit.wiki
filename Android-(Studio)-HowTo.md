@@ -224,7 +224,7 @@ The emulator is now ready for the API Demos App, so we can click the icon on the
 
 After that, you can select the hardware device from the list of devices:
 
-![Run app with Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%206.27.18%20AM.png)
+![Run app with Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%208.51.01%20AM.png)
 
 
 The API Demos Application running on the device will look as follows:
