@@ -152,7 +152,7 @@ You will then fill in details for the AVD, please take note of the defaults used
 
 ![Android Virtual Device Details](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%206.10.59%20AM.png)
 
-Once the details are fill into the device, you can then start the emulator.
+Once the details are filled into the device details, you can then start the emulator.
 
 ### 3.2 Starting the Emulator
 
