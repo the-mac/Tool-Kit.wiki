@@ -61,7 +61,7 @@ When saving the archive file, you can shorten the name similar to the screen sho
 
 ![Save API Demos](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%202.25.11%20AM.png)
 
-After downloading the tgz file, extract it with your archive opener (e.g., [7Zip](http://www.7-zip.org/), [WinRar](http://www.win-rar.com/download.html), etc.).
+After downloading the tar.gz file, extract it with your archive opener (e.g., [7Zip](http://www.7-zip.org/), [WinRar](http://www.win-rar.com/download.html), etc.).
 
 
 ### 2.3 Import API Demos Sample
@@ -74,24 +74,30 @@ Select the project from the directory where you saved it:
 
 ![Import Project (Gradle, Eclipse ADT, etc.)](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%202.27.05%20AM.png)
 
+Name the project, click "Next", then "Finish"
+
+![Name the project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%202.27.44%20AM.png)
+
 ### 2.4 Fix Bug in build.gradle file
 
 Finally, the app/build.gradle file needs an update to get rid of the following error:
 
 ![Bug From Android SDK](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%202.32.24%20AM.png)
 
-The old version: 
+The old version of a portion of the android section in build.gradle: 
 ```bash
 compileSdkVersion 26
+buildToolsVersion "26.0.2"
 
 defaultConfig {
         applicationId "com.example.android.apis"
 
         testApplicationId "com.example.android.apis.tests"
-
+        testInstrumentationRunner "android.test.InstrumentationTestRunner"
+}
 ```
 
-The new version: 
+The new version of a portion of the android section in build.gradle:
 ```bash
 compileSdkVersion 10
 
@@ -105,6 +111,8 @@ defaultConfig {
         targetSdkVersion 10.
 
         testApplicationId "com.example.android.apis.tests"
+        testInstrumentationRunner "android.test.InstrumentationTestRunner"
+}
 ```
 
 ### 2.5 Fix Bug in progressbar_2.xml file
