@@ -142,9 +142,9 @@ The steps from the video can be followed in section 3.1+
 
 ### 3.1 Create the Emulator
 
-Click the icon on the Menu bar that resembles a phone (with an Android inside of it).
+Click the icon on the Menu bar that resembles a phone (with an Android in front of it).
 
-![Create the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.45.51%20PM.png)
+![Create the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%201.18.56%20PM.png)
 
 The AVD Manager will open and you can then select "Create" on the top right of dialog.
 
