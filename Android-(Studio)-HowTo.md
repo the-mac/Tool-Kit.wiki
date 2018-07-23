@@ -129,55 +129,42 @@ To fix this bug you can simply replace all instances of "+android:" with "+" wit
 
 ## 3 Run sample implementation on Emulator
 
-
-### 3.0 Run API Demos Sample on Emulator
-
-The image below links to a video that provides an example of how to run an Android SDK sample. (CTRL + Click to open video in a new window or tab).
-
-[![Run API Demos](http://share.gifyoutube.com/v9Dgaa.gif)](http://www.youtube.com/embed/7YkEVkkWJ_w?feature=player_embedded)
-
-The steps from the video can be followed in section 3.1+
-
-
-
 ### 3.1 Create the Emulator
 
 Click the icon on the Menu bar that resembles a phone (with an Android in front of it).
 
 ![Create the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%201.18.56%20PM.png)
 
-The AVD Manager will open and you can then select "Create" on the top right of dialog.
+The AVD Manager will open and you can then select "Create Virtual Device" on the bottom left of dialog.
 
-![Create](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.46.18%20PM.png)
+![Create Virtual Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%205.47.03%20AM.png)
 
-Note: If you do not have "Android 2.4.3 (API 10)" or higher, "SDK Platform" you will need it for the emulator to run the sample.
+Note: If you do not have "Android 2.3.3 (API 10)" or higher, then you will not be able to use that emulator/image to run the sample.
 
+You can now select one "Category and Device Type":
 
+![Category and Device Type](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%205.58.38%20AM.png)
 
-You will now see the "Create new Android Virtual Device (AVD)".
+Then select "Next", and you will then select/download one "System Image":
 
-![Create new Android Virtual Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.44.52%20PM.png)
+![System Image](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%206.10.29%20AM.png)
 
 
 You will then fill in details for the AVD, please take note of the defaults used in example.
 
-![Android Virtual Device Details](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.04%20PM.png)
+![Android Virtual Device Details](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%206.10.59%20AM.png)
 
 Once the details are fill into the device, you can then start the emulator.
 
 ### 3.2 Starting the Emulator
 
-After selecting the emulator that you created, click the Start button on the right hand side of the AVD Manager.
+After selecting the emulator that you created, click the play button on the right hand side of the AVD Manager.
 
-![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.26%20PM.png)
-
-There will be another dialog titled "Launch Options" that will show, but you can simply press "Launch" to start the emulator.
-
-![Launch the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.47.52%20PM.png)
+![Starting the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%206.13.59%20AM.png)
 
 The Emulator will launch and load (for the next minute roughly).
 
-![Loading Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.48.22%20PM.png)
+![Loading Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-23%20at%206.14.39%20AM.png)
 
 
 
