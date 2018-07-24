@@ -1,27 +1,27 @@
-## This MAC Guide describes how to run an Android Network application using the Eclipse IDE.
+## This MAC Guide describes how to run an Android Network application using the Studio IDE.
 The version of android used in this guide is 2.3.3 - Level 10 (Gingerbread to simplify Network calls). The Server that the Android Client application will connect to will be written in plain Java.
 
 Prerequisites for this guide are HowTo:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
-* [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
+* [Build an Android Application (in Studio)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo)
 
 In this guide, you will be covering the following topics:
-* [Set Up Android Project](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#1-set-up-android-project)
-* [Run the template project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#2-run-the-template-project-on-an-emulator)
-* [Set up the Front End (UI Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#3-set-up-the-front-end-ui-configuration)
-* [Run the Front End project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#4-run-the-front-end-project-on-an-emulator)
-* [Complete Front End (Control View States)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#5-complete-front-end-control-view-states)
-* [Complete Back End (Network Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#6-complete-back-end-network-configuration)
-* [Run Client application with Wifi Server](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo#7-run-client-application-with-wifi-server)
+* [Set Up Android Project](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#1-set-up-android-project)
+* [Run the template project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#2-run-the-template-project-on-an-emulator)
+* [Set up the Front End (UI Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#3-set-up-the-front-end-ui-configuration)
+* [Run the Front End project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#4-run-the-front-end-project-on-an-emulator)
+* [Complete Front End (Control View States)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#5-complete-front-end-control-view-states)
+* [Complete Back End (Network Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#6-complete-back-end-network-configuration)
+* [Run Client application with Wifi Server](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#7-run-client-application-with-wifi-server)
 
-The source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guide%20-%20Networking/AndroidEclipseClient.zip).
+The source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guide%20-%20Networking/AndroidClient.zip).
 
 The guide concludes with an Android Client that connects to a Java Server's TCP connection (ServerSocket).
 
 ## 1 Set Up Android Project
 
 ### 1.1 Create an Android Project
-Select File → New → Other → Android → Android Project and create the Android project, by entering the name "AndroidEclipseClient" in the box labeled Project Name and select SDK Version 2.3.3.
+Select File → New → Other → Android → Android Project and create the Android project, by entering the name "AndroidClient" in the box labeled Project Name and select SDK Version 2.3.3.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-03%20at%204.31.27%20AM.png)
 
@@ -29,7 +29,7 @@ Click Next to move on to the Application Info dialog, and make needed changes.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.10.10%20PM.png)
 
-The Android Eclipse Client launcher icon can be selected from the Clipart section:
+The Android Client launcher icon can be selected from the Clipart section:
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.10.29%20PM.png)
 
@@ -42,19 +42,19 @@ Press "Finish", and this then creates the following directory structure.
 Create class by the name "NetworkClient" by pasting the contents below onto the empty src folder:
 
 	package us.the.mac.networking;
-	
-	import android.app.Activity;
-	import android.os.Bundle;
-	
-	public class NetworkClient extends Activity{
-	   
-	    /** Called when the activity is first created. */
-	    @Override
-	    public void onCreate(Bundle savedInstanceState) {
-	        super.onCreate(savedInstanceState);
-	        setContentView(R.layout.main);
-	    }
-	}
+
+    import android.app.Activity;
+    import android.os.Bundle;
+
+    public class NetworkClient extends Activity {
+
+        /** Called when the activity is first created. */
+        @Override
+        public void onCreate(Bundle savedInstanceState) {
+            super.onCreate(savedInstanceState);
+            setContentView(R.layout.main);
+        }
+    }
 
 Note: There will be an error with the line containing "setContentView(R.layout.main);", but this error will be fixed after the next step by letting the Android Plugin automatically generate the R.layout.main reference.
 
@@ -72,11 +72,11 @@ Note: While "res" contains structured values which are known to the Android plat
 
 ## 2 Run the template project on an emulator
 
-### 2.1 Follow HowTo [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
+### 2.1 Follow HowTo [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo)
 
-Note: With this guide you can learn the basics of how to work with Android Eclipse projects and some of Eclipse's nifty features. 
+Note: With this guide you can learn the basics of how to work with Android projects and some of Eclipse's nifty features. 
 
-The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with Android projects in Eclipse.
+The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with Android projects in Eclipse.
 
 Once you have a working emulator, you can start the Android Application. First select your project, or right click on it, then select Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get a blank screen, but the application will run.
 
@@ -206,8 +206,7 @@ Switch to the "main.xml" view and verify that your XML looks like the following.
 	    
 	    <TextView
 	        android:layout_width="fill_parent"
-	        android:layout_height="wrap_content"
-	        android:text="@string/hello" />
+	        android:layout_height="wrap_content" />
 	
 	</LinearLayout>
 	
@@ -289,7 +288,7 @@ From now on I assume you are able to use the properties menu on the UI elements,
 ## 4 Run the Front End project on an emulator
 
 ### 4.1 Restart the Android Application
-The most relevant pre-requisite you will need here is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+The most relevant pre-requisite you will need here is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
 Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the following result:
 
@@ -312,7 +311,7 @@ Using the setUpAllViews method allows for the assignment of all the UI object re
 	import android.widget.Toast;
 	import android.widget.ToggleButton;
 	
-	public class NetworkClient extends Activity{
+	public class NetworkClient extends Activity {
 	   
 	    // Used to reference UI elements of main.xml
 	    private TextView text;
@@ -360,7 +359,7 @@ The "implements OnClickListener", "connect.setOnClickListener" and "public void 
 	import android.widget.Toast;
 	import android.widget.ToggleButton;
 	
-	public class NetworkClient extends Activity implements OnClickListener {
+	public class NetworkClient extends Activity implements View.OnClickListener {
 	   
 	    // Used to reference UI elements of main.xml
 	    private TextView text;
@@ -401,7 +400,7 @@ The "implements OnClickListener", "connect.setOnClickListener" and "public void 
 
 
 ### 5.3 Restart the Android Application
-The most relevant pre-requisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+The most relevant pre-requisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
 Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. With the new changes you can now input anythting you like into the ipBox EditText. The Android Application will now allow you to click on the Connect Button and show the contents of the ipBox as a Toast (Pop-Up). You should get the result in following image:
 
@@ -528,7 +527,7 @@ Here is main.xml file with the addition of the onClick property on the "connect"
 	</LinearLayout>
 
 ### 5.5 Restart the Android Application
-The most relevant pre-requisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+The most relevant pre-requisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
 Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the result in the following image:
 
@@ -573,7 +572,7 @@ Adding the following two methods enhances your application, resulting in more co
      }
      
 
-To complete the UI design, you will need to set the msgBox EditText and send Button enabled properties to false. This allows the sending of a message when connected, but excludes errors of when not connected.
+To complete the UI design, you will need to ensure the msgBox EditText and send Button enabled properties are false. This allows the sending of a message when connected, but excludes errors of when not connected.
 
 ![Select the SDK Version](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_3.png)
 
@@ -740,10 +739,10 @@ Note: With this guide you can learn the basics of how to run Java TCP Server pro
 * Retrieves the socket's input/output streams and opens a reader/writer on them.
 * Communicates using the I/O Streams via client by reading/writing from/to socket.
 
-### 7.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#4-run-sample-implementation-on-actual-device)
-Note: With this guide you can learn the basics of how to run Android Eclipse projects and some other nifty features.
+### 7.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#4-run-sample-implementation-on-actual-device)
+Note: With this guide you can learn the basics of how to run Android projects and some other nifty features.
 
-The most relevant section is [#4.2 Run API Demos sample on Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo#42-run-api-demos-sample-on-device), and the remaining sections help to familiarize with android and eclipse.
+The most relevant section is [#4.2 Run API Demos sample on Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#42-run-api-demos-sample-on-device), and the remaining sections help to familiarize with android and eclipse.
 
 ### 7.4 Run Client application on Device
 
@@ -761,4 +760,4 @@ Note: The IP Address that shows in the ipBox after starting the client is the cl
 
 To complete the Client/Server guide follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
-Once again, the source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guide%20-%20Networking/AndroidEclipseClient.zip).
+Once again, the source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guide%20-%20Networking/AndroidClient.zip).
