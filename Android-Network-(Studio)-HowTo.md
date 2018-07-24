@@ -20,8 +20,22 @@ The guide concludes with an Android Client that connects to a Java Server's TCP 
 
 ## 1 Set Up Android Project
 
-### 1.1 Create an Android Project
-Select File → New → Other → Android → Android Project and create the Android project, by entering the name "AndroidClient" in the box labeled Project Name and select SDK Version 2.3.3.
+### 1.0 Execute the Studio Application
+
+Once you can execute the Studio file, it will present a few options for you to select.
+
+![Execute Studio](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%203.59.52%20AM.png)
+
+### 1.1 Start a new Android Studio Project
+
+Select "Start a new Android Studio Project", and fill in details for the project:
+
+![Android Studio Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-24%20at%206.53.15%20AM.png)
+
+Once the details are filled in, you can then click "Next".
+
+### 1.2 Target Android Devices
+By default File → New → Other → Android → Android Project and create the Android project, by entering the name "AndroidClient" in the box labeled Project Name and select SDK Version 2.3.3.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-03%20at%204.31.27%20AM.png)
 
