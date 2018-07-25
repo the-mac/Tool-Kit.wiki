@@ -35,23 +35,29 @@ Select "Start a new Android Studio Project", and fill in details for the project
 Once the details are filled in, you can then click "Next".
 
 ### 1.2 Target Android Devices
-By default File → New → Other → Android → Android Project and create the Android project, by entering the name "AndroidClient" in the box labeled Project Name and select SDK Version 2.3.3.
+By default the "Phone and Tablet" will be selected, then select API 14: Android 4.0.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-03%20at%204.31.27%20AM.png)
 
-Click Next to move on to the Application Info dialog, and make needed changes.
+Click Next to move on to the "Add Activity to Mobile", and select "Add No Activity".
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.10.10%20PM.png)
 
-The Android Client launcher icon can be selected from the Clipart section:
+Note: Selecting Add no activity allows for a detailed Guide, and will provide an opportunity to create view components from scratch.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.10.29%20PM.png)
+Press "Finish", and this then creates your project.
 
-Press "Finish", and this then creates the following directory structure.
+### 1.4 Set Up NetworkClient Activity
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.12.06%20PM.png)
+To view the entire project structure, select "Project" at the top left of the IDE:
 
-### 1.2 Set Up NetworkClient Activity
+![Select Project Structure](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-24%20at%2011.05.35%20PM.png)
+
+This displays the following directory structure for your project.
+
+![Project Directory Structure](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-24%20at%2011.10.35%20PM.png)
+
+### 1.5 Set Up NetworkClient Activity
 
 Create class by the name "NetworkClient" by pasting the contents below onto the empty src folder:
 
@@ -72,7 +78,7 @@ Create class by the name "NetworkClient" by pasting the contents below onto the 
 
 Note: There will be an error with the line containing "setContentView(R.layout.main);", but this error will be fixed after the next step by letting the Android Plugin automatically generate the R.layout.main reference.
 
-### 1.3 Create the main.xml file (inside the layout folder)
+### 1.6 Create the main.xml file (inside the layout folder)
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateAndroidXMLFile.png)
 
