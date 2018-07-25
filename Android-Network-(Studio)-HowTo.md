@@ -105,19 +105,18 @@ android {
 Next, copy class by the name "NetworkClient" by pasting the contents below onto the "src/main/java" folder:
 
 ```java	
+import android.app.Activity;
+import android.os.Bundle;
 
-    import android.app.Activity;
-    import android.os.Bundle;
+public class NetworkClient extends Activity {
 
-    public class NetworkClient extends Activity {
-
-        /** Called when the activity is first created. */
-        @Override
-        public void onCreate(Bundle savedInstanceState) {
-            super.onCreate(savedInstanceState);
-            setContentView(R.layout.main);
-        }
+    /** Called when the activity is first created. */
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.main);
     }
+}
 
 ```
 
