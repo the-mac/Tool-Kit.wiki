@@ -57,11 +57,11 @@ This displays the following directory structure for your project.
 
 ![Project Directory Structure](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-24%20at%2011.10.35%20PM.png)
 
-### 1.5 Set Up NetworkClient Activity
+### 1.5 Set Up Android Client Starter Project
 
-First start by removing the contents of the "src/main/res" directory
+Android automatically sets up the project for you with image resources, string resources and references to those resources; but we will need to remove/update those files to make the guide easier to follow (for beginners). First, start by removing the contents of the "src/main/res" directory
 
-![Project Directory Structure](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2012.17.11%20AM.png)
+![Project Directory Resources](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2012.17.11%20AM.png)
 
 Next open the "AndroidManifest.xml" file and replace the contents with the following:
 ```xml
@@ -102,10 +102,9 @@ android {
 }
 ```
 
-Lastly, create class by the name "NetworkClient" by pasting the contents below into the "src/main/java" folder:
+Next, copy class by the name "NetworkClient" by pasting the contents below onto the "src/main/java" folder:
 
 ```java	
-    package us.the.mac.networking;
 
     import android.app.Activity;
     import android.os.Bundle;
@@ -121,6 +120,10 @@ Lastly, create class by the name "NetworkClient" by pasting the contents below i
     }
 
 ```
+
+Lastly, create class by the name "NetworkClient" by pasting the contents above into the java directory (or package) "us/the/mac/networking":
+
+![Paste Network Client](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2012.53.28%20AM.png)
 
 Note: There will be an error with the line containing "setContentView(R.layout.main);", but this error will be fixed after the next step by letting the IDE automatically generate the R.layout.main reference.
 
