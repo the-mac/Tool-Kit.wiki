@@ -41,13 +41,13 @@ By default the "Phone and Tablet" will be selected, then select API 14: Android 
 
 Click Next to move on to the "Add Activity to Mobile", and select "Add No Activity".
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-02%20at%2011.10.10%20PM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-24%20at%2011.21.22%20PM.png)
 
 Note: Selecting Add no activity allows for a detailed Guide, and will provide an opportunity to create view components from scratch.
 
 Press "Finish", and this then creates your project.
 
-### 1.4 Set Up NetworkClient Activity
+### 1.4 Display Project Structure
 
 To view the entire project structure, select "Project" at the top left of the IDE:
 
