@@ -35,9 +35,9 @@ Select "Start a new Android Studio Project", and fill in details for the project
 Once the details are filled in, you can then click "Next".
 
 ### 1.2 Target Android Devices
-By default the "Phone and Tablet" will be selected, then select API 14: Android 4.0.
+By default the "Phone and Tablet" will be selected, then select API 14: Android 4.0 (for now).
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-06-03%20at%204.31.27%20AM.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-24%20at%2010.54.13%20PM.png)
 
 Click Next to move on to the "Add Activity to Mobile", and select "Add No Activity".
 
