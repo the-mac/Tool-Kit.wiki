@@ -59,9 +59,25 @@ This displays the following directory structure for your project.
 
 ### 1.5 Set Up NetworkClient Activity
 
-Create class by the name "NetworkClient" by pasting the contents below onto the empty src folder:
+First start by removing the contents of the "src/main/res" directory
 
-	package us.the.mac.networking;
+![Project Directory Structure](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2012.17.11%20AM.png)
+
+Next open the "AndroidManifest.xml" file and replace the contents with the following:
+```xml
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="us.the.mac.networking">
+    <application
+        android:allowBackup="true" >
+
+    </application>
+</manifest>
+```
+
+Lastly, create class by the name "NetworkClient" by pasting the contents below into the "src/main/java" folder:
+
+```java	
+    package us.the.mac.networking;
 
     import android.app.Activity;
     import android.os.Bundle;
@@ -76,9 +92,11 @@ Create class by the name "NetworkClient" by pasting the contents below onto the 
         }
     }
 
-Note: There will be an error with the line containing "setContentView(R.layout.main);", but this error will be fixed after the next step by letting the Android Plugin automatically generate the R.layout.main reference.
+```
 
-### 1.6 Create the main.xml file (inside the layout folder)
+Note: There will be an error with the line containing "setContentView(R.layout.main);", but this error will be fixed after the next step by letting the IDE automatically generate the R.layout.main reference.
+
+### 1.6 Create the main.xml file (inside the res/layout folder)
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateAndroidXMLFile.png)
 
