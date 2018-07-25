@@ -130,7 +130,7 @@ Note: There will be an error with the line containing "setContentView(R.layout.m
 
 ### 1.6 Create the main.xml file (inside the res/layout folder)
 
-Note: We deleted the layout folder in section [1.5](), but we need to create a new one now. 
+Note: We deleted the layout folder in section [1.5](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#15-set-up-android-client-starter-project), but we need to create a new one now. 
 
 Start by right clicking on the res directory and selecting the "New" > "Directory" options:
 
@@ -140,23 +140,26 @@ Next, right click on the res/layout directory and select the "New" > "Layout res
 
 ![New Layout Resource](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%201.06.16%20AM.png)
 
-Select LinearLayout as the type of layout file to create, and name the file main.
+Keep LinearLayout as the type of layout file to create, and name the file main.
 
 ![Select Linear Layout](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%201.06.42%20AM.png)
 
-Click "OK" and this file will now be created in the "res/layout/" folder of the Android project.
+Click "OK" and this file will now be created in the "res/layout" folder of the Android project's app module.
 
 Note: While "res" contains structured values which are known to the Android platform (can be referenced using the generated R.layout.*) the directory "assets" can be used to store any kind of data. In Java you can access the assets folder data via the AssetsManager using the method getAssets().
 
 ## 2 Run the template project on an emulator
 
-### 2.1 Follow HowTo [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo)
+### 2.1 Follow HowTo [Build an Android Application (in Studio)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo)
 
-Note: With this guide you can learn the basics of how to work with Android projects and some of Eclipse's nifty features. 
+Note: With this guide you can learn the basics of how to work with Android projects and some of Studio's nifty features. 
 
-The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with Android projects in Eclipse.
+The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with Android projects in Studio.
 
-Once you have a working emulator, you can start the Android Application. First select your project, or right click on it, then select Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get a blank screen, but the application will run.
+Once you have a working emulator, you can start the Android Application. You can do this by selecting the play button on the top right of the IDE.
+
+![Run the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%201.18.56%20PM.png)
+
 
 ## 3 Set up the Front End (UI Configuration)
 
