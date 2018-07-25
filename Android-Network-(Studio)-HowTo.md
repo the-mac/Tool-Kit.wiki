@@ -59,7 +59,9 @@ This displays the following directory structure for your project.
 
 ### 1.5 Set Up Android Client Starter Project
 
-Android automatically sets up the project for you with image resources, string resources and references to those resources; but we will need to remove/update those files to make the guide easier to follow (for beginners). First, start by removing the contents of the "src/main/res" directory
+Note: Android automatically sets up the project for you with image resources, string resources and references to those resources; but we will need to remove/update those files to make the guide easier to follow (for beginners).
+
+First, start by removing the contents of the "src/main/res" directory
 
 ![Project Directory Resources](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2012.17.11%20AM.png)
 
@@ -102,7 +104,7 @@ android {
 }
 ```
 
-Next, copy class by the name "NetworkClient" by pasting the contents below onto the "src/main/java" folder:
+Next, copy the contents below:
 
 ```java	
 import android.app.Activity;
@@ -128,13 +130,21 @@ Note: There will be an error with the line containing "setContentView(R.layout.m
 
 ### 1.6 Create the main.xml file (inside the res/layout folder)
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateAndroidXMLFile.png)
+Note: We deleted the layout folder in section [1.5](), but we need to create a new one now. 
+
+Start by right clicking on the res directory and selecting the "New" > "Directory" options:
+
+![New Layout Directory](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%201.04.43%20AM.png)
+
+Next, right click on the res/layout directory and select the "New" > "Layout resource file" options:
+
+![New Layout Resource](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%201.06.16%20AM.png)
 
 Select LinearLayout as the type of layout file to create, and name the file main.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/CreateAndroidXMLFile2.png)
+![Select Linear Layout](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%201.06.42%20AM.png)
 
-This file is created in the "res/layout/" folder of the Android project.
+Click "OK" and this file will now be created in the "res/layout/" folder of the Android project.
 
 Note: While "res" contains structured values which are known to the Android platform (can be referenced using the generated R.layout.*) the directory "assets" can be used to store any kind of data. In Java you can access the assets folder data via the AssetsManager using the method getAssets().
 
