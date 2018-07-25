@@ -74,6 +74,34 @@ Next open the "AndroidManifest.xml" file and replace the contents with the follo
 </manifest>
 ```
 
+Next open the "app/build.gradle" file and replace the contents with the following:
+```groovy
+apply plugin: 'com.android.application'
+
+android {
+
+    compileSdkVersion 10
+
+    defaultConfig {
+
+        applicationId "us.the.mac.networking"
+        minSdkVersion 10
+        targetSdkVersion 10
+
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+```
+
 Lastly, create class by the name "NetworkClient" by pasting the contents below into the "src/main/java" folder:
 
 ```java	
