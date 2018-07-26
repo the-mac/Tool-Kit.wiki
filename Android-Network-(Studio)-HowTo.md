@@ -369,11 +369,11 @@ From now on I assume you are able to use the properties menu on the UI elements,
 ## 4 Run the Front End project on an emulator
 
 ### 4.1 Restart the Android Application
-The most relevant pre-requisite you will need here is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
+The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with Android projects in Studio.
 
-Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the following result:
+Once you have a working emulator, you can start the Android Application. You can do this by selecting the play button on the top right of the IDE.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_7.png)
+![Run the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%201.18.56%20PM.png)
 
 ## 5 Complete Front End (Control View States)
 
