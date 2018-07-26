@@ -210,7 +210,6 @@ Switch to the XML representation and validate the values.
 	<?xml version="1.0" encoding="utf-8"?>
 	<resources>
 	
-	    <string name="hello">Hello World, NetworkClient!</string>
 	    <string name="app_name">NetworkClient</string>
 	    <string name="connect_prompt">Start the client by pressing the connect button</string>
 	    <string name="send_prompt">Enter your message and press the send button</string>
