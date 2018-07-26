@@ -171,11 +171,11 @@ Note: We deleted the values folder in section [1.5](https://github.com/the-mac/T
 
 Start by right clicking on the res directory and selecting the "New" > "Directory" options:
 
-![New Values Directory](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2011.00.03%20PM.png)
+![New Values Directory](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2010.50.57%20PM.png)
 
 Next, right click on the res/values directory and select the "New" > "Values resource file" options:
 
-![New Values Resource](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2010.50.57%20PM.png)
+![New Values Resource](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2011.00.03%20PM.png)
 
 Name the file "strings".
 
