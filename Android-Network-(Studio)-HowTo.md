@@ -181,14 +181,13 @@ Name the file "strings", and then click "OK" and this file will now be created i
 
 ![Name File Strings](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2010.55.46%20PM.png)
 
-
 The file "res/values/strings.xml" will open and can be edited in raw text (as is) or with the "Translations Editor" that allows multiple languages for your app.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_6.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2011.59.55%20PM.png)
 
 Then enter "connect_prompt" as the name and "Start the client by pressing the connect button" as the value (for your new string).
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_1_7.png)
+![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-26%20at%2012.38.35%20AM.png)
 
 Now you can add the following "String" attributes to your string resources.
 
