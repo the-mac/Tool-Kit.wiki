@@ -177,11 +177,10 @@ Next, right click on the res/values directory and select the "New" > "Values res
 
 ![New Values Directory](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2010.50.57%20PM.png)
 
-Name the file "strings".
+Name the file "strings", and then click "OK" and this file will now be created in the "res/values" folder of the Android project's app module.
 
 ![Name File Strings](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2010.55.46%20PM.png)
 
-Click "OK" and this file will now be created in the "res/values" folder of the Android project's app module.
 
 Select the file "res/values/strings.xml" and once you have opened strings.xml you can press "Add" (which is on the Design tab that opens by default).
 
