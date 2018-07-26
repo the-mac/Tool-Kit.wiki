@@ -166,6 +166,23 @@ Once you have a working emulator, you can start the Android Application. You can
 ### 3.1 Open XML Values File
 Android allows you to create attributes for all types of resources such as strings, colors and more. These attributes can be used throughout your UI definitions via XML or in Java source code.
 
+
+Note: We deleted the layout folder in section [1.5](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#15-set-up-android-client-starter-project), but we need to create a new one now. 
+
+Start by right clicking on the res directory and selecting the "New" > "Directory" options:
+
+![New Layout Directory](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%201.04.43%20AM.png)
+
+Next, right click on the res/layout directory and select the "New" > "Layout resource file" options:
+
+![New Layout Resource](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%201.06.16%20AM.png)
+
+Keep LinearLayout as the type of layout file to create, and name the file main.
+
+![Select Linear Layout](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%201.06.42%20AM.png)
+
+Click "OK" and this file will now be created in the "res/values" folder of the Android project's app module.
+
 Select the file "res/values/strings.xml" and once you have opened strings.xml you can press "Add" (which is on the Design tab that opens by default).
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_3.png)
