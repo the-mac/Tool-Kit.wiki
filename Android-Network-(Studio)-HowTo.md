@@ -181,11 +181,12 @@ Name the file "strings", and then click "OK" and this file will now be created i
 
 ![Name File Strings](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2010.55.46%20PM.png)
 
-The file "res/values/strings.xml" will open and can be edited in raw text (as is) or with the "Translations Editor" that allows multiple languages for your app.
+The file "res/values/strings.xml" will open and can be edited in raw text (as is) or with the "Translations Editor" that allows multiple languages for your app. Within the "Translations Editor" you can click on the "+" sign on the top left, and then fill out the fields.
 
 ![Open Translations Editor](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-25%20at%2011.59.55%20PM.png)
 
-Within the "Translations Editor" you can click on the "+" sign on the top left, and then fill out the fields. Start by entering "connect_prompt" as the name and "Start the client by pressing the connect button" as the value (for your new string resources).
+
+Start by entering "connect_prompt" as the name and "Start the client by pressing the connect button" as the value (for your new string resources).
 
 ![New String Resource](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-26%20at%2012.38.35%20AM.png)
 
