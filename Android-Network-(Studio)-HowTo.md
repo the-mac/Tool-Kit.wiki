@@ -569,7 +569,7 @@ In the case of the onClick method in NetworkClient.java, if you use the main.xml
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_2.png)
 
 Here is main.xml file with the addition of the onClick property on the "connect" ToggleButton:
-	
+```xml
 	<?xml version="1.0" encoding="utf-8"?>
 	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
 	    android:layout_width="match_parent"
@@ -623,13 +623,14 @@ Here is main.xml file with the addition of the onClick property on the "connect"
 	            android:text="@string/send" />
 	    </LinearLayout>
 	   
-	    <TextView
-	        android:id="@+id/text"
-	        android:layout_width="fill_parent"
-	        android:layout_height="wrap_content"
-	        android:text="@string/connect_prompt" />
-	
-	</LinearLayout>
+    <TextView
+        android:id="@+id/text"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/connect_prompt" />
+
+</LinearLayout>
+```
 
 ### 5.5 Restart the Android Application
 The most relevant pre-requisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
