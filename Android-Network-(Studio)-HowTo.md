@@ -207,7 +207,7 @@ send	 | Send
 Note: String attributes can be translated and placed in the application, and by simply changing the region of the phone the language changes to to your prepared translations.
 
 Switch to the XML representation and validate the values.
-
+```xml
 	<?xml version="1.0" encoding="utf-8"?>
 	<resources>
 	
@@ -223,7 +223,7 @@ Switch to the XML representation and validate the values.
 	    <string name="send">Send</string>
 	
 	</resources>
-	
+```
 ### 3.2 Open XML Layout File
 The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
 
@@ -257,7 +257,7 @@ The result should look like the following:
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_1_2.png)
 
 Switch to the "main.xml" view and verify that your XML looks like the following.
-	
+```xml
 	<?xml version="1.0" encoding="utf-8"?>
 	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
 	    android:layout_width="match_parent"
@@ -305,7 +305,7 @@ Switch to the "main.xml" view and verify that your XML looks like the following.
 	        android:layout_height="wrap_content" />
 	
 	</LinearLayout>
-	
+```
 
 ### 3.4 Edit UI properties
 If you select a UI element you can change its properties via the properties view. Most of the properties can be changed via the right mouse menu. You can also edit properties of fields directly in XML. Typically you change properties directly in the XML file as this is much faster. But the right mouse functionality is nice if you are searching for a specific property.
