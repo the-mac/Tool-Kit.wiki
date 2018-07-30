@@ -846,7 +846,7 @@ When the user clicks the connect button it toggles between the enableConnection 
 ### 7.1 Android Application Network Permissions
 The following two lines need to be added to the Android Manifest (as children to the manifest tag) in order to acquire Wifi config states and any network (Wifi or otherwise).
 
-```xml
+```
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 ```
