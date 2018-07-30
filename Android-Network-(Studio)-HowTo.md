@@ -399,6 +399,7 @@ Once you have a working emulator, you can start the Android Application. You can
 
 Using the setUpAllViews method allows for the assignment of all the UI object references in one place. The UI objects can be mapped to the views that were drug onto the main.xml file (e.g., TextView, EditText, ToggleButton and more).
 	
+```java
 	package us.the.mac.networking;
 	
 	import android.app.Activity;
@@ -440,11 +441,13 @@ Using the setUpAllViews method allows for the assignment of all the UI object re
 	        setUpAllViews(R.layout.main);
 	    }
 	}
+```
 
 ### 5.2 Add Button listener to application (through Java code)
 
 The "implements OnClickListener", "connect.setOnClickListener" and "public void onClick" portions below allow for button interaction.
 
+```java
 	
 	package us.the.mac.networking;
 	
@@ -496,6 +499,7 @@ The "implements OnClickListener", "connect.setOnClickListener" and "public void 
 	        Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
 	    }
 	}
+```
 
 
 ### 5.3 Restart the Android Application
@@ -509,6 +513,7 @@ Select your project, right click on it, Run-As-> Android Application and be pati
 
 Here is where you can do the same as Section 5.2, but with one added line of code in the main.xml file and no reference to an OnClickListener in Java code.
 	
+```java
 	package us.the.mac.networking;
 	
 	import android.app.Activity;
@@ -557,6 +562,7 @@ Here is where you can do the same as Section 5.2, but with one added line of cod
 	        Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
 	    }
 	}
+```
 
 In the case of the onClick method in NetworkClient.java, if you use the main.xml file instead to reference the click you minimize the code from three added lines in NetworkClient to one added line in main.xml.
 
@@ -638,6 +644,7 @@ Again, the Android Application will allow you to click on the Connect Button and
 
 Adding the following two methods enhances your application, resulting in more control of app UI states (and cleaner code for beginner Android Developers to use).
 
+```java
      /** References all views that have text changes (e.g, text.setText("some text")).
      * @param view the id for the view to be changed
      * @param content the data to be sent to the view
@@ -669,7 +676,7 @@ Adding the following two methods enhances your application, resulting in more co
             case R.id.connect: connect.setChecked(value); break;
         }
      }
-     
+```
 
 To complete the UI design, you will need to ensure the msgBox EditText and send Button enabled properties are false. This allows the sending of a message when connected, but excludes errors of when not connected.
 
@@ -683,6 +690,7 @@ The following methods are to be added to the NetworkClient.java file to allow fo
 The WifiManager object retrieves the IP Address for the current Wifi connection.
 
 
+```java
     private String getLocalIpAddress() {
 
         WifiManager wifi = (WifiManager) getSystemService(Context.WIFI_SERVICE);
@@ -692,11 +700,13 @@ The WifiManager object retrieves the IP Address for the current Wifi connection.
 
         return Formatter.formatIpAddress(info.getIpAddress());
     }
+```
 	
 ### 6.2 Set up I/O Streams
 
 The Input and Output set up method needed to send data to the Server.
 
+```java
     private void setUpIOStreams() throws IOException
     {
         InetAddress addr = InetAddress.getByName(
@@ -711,11 +721,13 @@ The Input and Output set up method needed to send data to the Server.
             new InputStreamReader(
                 client.getInputStream()));
     }
+```
     
 ### 6.3 Enable the socket connection
 
 This serves as an on switch to the server connection. The methods setText and setValues are used here to set up the application's connected state.
 
+```java
 	private void enableConnection()
 	{
 	    try {
@@ -738,11 +750,13 @@ This serves as an on switch to the server connection. The methods setText and se
 	    }
 	   
 	}
+```
 	
 ### 6.4 Disable the socket connection
 
 This serves as an off switch to the server connection. The methods setText and setValues are used here to set up the application's disconnected state.
 	
+```java
 	private void disableConnection()
 	{
 	    if(client != null)
@@ -767,11 +781,13 @@ This serves as an off switch to the server connection. The methods setText and s
 	        setValues(R.id.connect,false);
 	    }
 	}
+```
 
 ### 6.5 Send the data over the Socket connection
 
 The DataOutputStream object (outToServer) sends messages. The BufferedReader object (inFromServer) reads in a line from the server connection. The methods setText and setValues are used here to set up the application's sending state, which resets to the disconnected state if the app is not able to send.
 	
+```java
 	private void sendDataOverConnection()
 	{
 	    String sentence = msgBox.getText().toString() + "\n";
@@ -796,6 +812,7 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 	    }
 	    setText(appendText, sentence);
 	}
+```
 
 
 ### 6.6 Set Up onClick State Management
@@ -805,6 +822,7 @@ The following method allows the user to manage the UI/Connection states for the 
 When the user clicks the connect button it toggles between the enableConnection and disableConnection methods, and when the user is able to send a message it calls to the sendDataOverConnection method.
 	
 
+```java
     public void onClick(View v)
     {
         switch(v.getId())
@@ -820,14 +838,17 @@ When the user clicks the connect button it toggles between the enableConnection 
                 break;
         }
     }
+```java
 
 ## 7 Run Client application with Wifi Server
 
 ### 7.1 Android Application Network Permissions
 The following two lines need to be added to the Android Manifest (as children to the manifest tag) in order to acquire Wifi config states and any network (Wifi or otherwise).
 
+```xml
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+```
 
 ### 7.2 Follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
 
