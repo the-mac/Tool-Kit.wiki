@@ -208,21 +208,19 @@ Note: String attributes can be translated and placed in the application, and by 
 
 Switch to the XML representation and validate the values.
 ```xml
-	<?xml version="1.0" encoding="utf-8"?>
-	<resources>
-	
-	    <string name="app_name">NetworkClient</string>
-	    <string name="connect_prompt">Start the client by pressing the connect button</string>
-	    <string name="send_prompt">Enter your message and press the send button</string>
-	    <string name="ip_address">IP Address</string>
-	    <string name="message_prompt">Say something...</string>
-	    <string name="device_ip">Device\'s IP Address: </string>
-	    <string name="server_ip">Server\'s IP Address: </string>
-	    <string name="connect">Connect</string>
-	    <string name="disconnect">Disconnect</string>
-	    <string name="send">Send</string>
-	
-	</resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">NetworkClient</string>
+	<string name="connect_prompt">Start the client by pressing the connect button</string>
+	<string name="send_prompt">Enter your message and press the send button</string>
+	<string name="ip_address">IP Address</string>
+	<string name="message_prompt">Say something...</string>
+	<string name="device_ip">Device\'s IP Address: </string>
+	<string name="server_ip">Server\'s IP Address: </string>
+	<string name="connect">Connect</string>
+	<string name="disconnect">Disconnect</string>
+	<string name="send">Send</string>	
+</resources>
 ```
 ### 3.2 Open XML Layout File
 The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
