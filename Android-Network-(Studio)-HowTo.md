@@ -257,6 +257,7 @@ The result should look like the following:
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_1_2.png)
 
 Switch to the "main.xml" view and verify that your XML looks like the following.
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -321,12 +322,12 @@ Now set the "send" string attribute to the second Button.
 
 From now on I assume you are able to use the properties menu on the UI elements, but you can also edit the XML file or modify the properties via right mouse click as well.
 
-
-	<?xml version="1.0" encoding="utf-8"?>
-	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-	    android:layout_width="match_parent"
-	    android:layout_height="match_parent"
-	    android:orientation="vertical" >
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
 	
 	    <LinearLayout
 	        android:id="@+id/linearLayout1"
@@ -374,13 +375,14 @@ From now on I assume you are able to use the properties menu on the UI elements,
 	            android:text="@string/send" />
 	    </LinearLayout>
 	   
-	    <TextView
-	        android:id="@+id/text"
-	        android:layout_width="fill_parent"
-	        android:layout_height="wrap_content"
-	        android:text="@string/connect_prompt" />
+    <TextView
+        android:id="@+id/text"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/connect_prompt" />
 	
-	</LinearLayout>
+</LinearLayout>
+```
 	
 ## 4 Run the Front End project on an emulator
 
