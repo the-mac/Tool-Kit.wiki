@@ -258,11 +258,11 @@ The result should look like the following:
 
 Switch to the "main.xml" view and verify that your XML looks like the following.
 ```xml
-	<?xml version="1.0" encoding="utf-8"?>
-	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-	    android:layout_width="match_parent"
-	    android:layout_height="match_parent"
-	    android:orientation="vertical" >
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
 	
 	    <LinearLayout
 	        android:id="@+id/linearLayout1"
@@ -298,13 +298,14 @@ Switch to the "main.xml" view and verify that your XML looks like the following.
 	            android:layout_width="fill_parent"
 	            android:layout_height="wrap_content"
 	            android:layout_weight="1" />
-	    </LinearLayout>
+    </LinearLayout>
 	    
-	    <TextView
-	        android:layout_width="fill_parent"
-	        android:layout_height="wrap_content" />
+    <TextView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/connect_prompt" />
 	
-	</LinearLayout>
+</LinearLayout>
 ```
 
 ### 3.4 Edit UI properties
