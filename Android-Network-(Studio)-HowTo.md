@@ -223,7 +223,11 @@ Switch to the XML representation and validate the values.
 </resources>
 ```
 ### 3.2 Open XML Layout File
-The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
+The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Project Explorer.
+
+The following shows a screenshot of the Palette view from which you can drag and drop new UI elements into your layout. Please note that the "Palette" view changes frequently so your view of it might be a bit different.
+
+![View Pallet](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-30%20at%2011.54.17%20PM.png)
 
 Add the first view (a TextView) to your LinearLayout from the “Palette” view. First, select “Text” and locate “TextView” in the “Palette” view. Drag this object onto the main Linear Layout (orange section) to create our first text field.
 
@@ -241,8 +245,6 @@ Now select the Palette “Layouts” section and drag 2 “Linear Layout (Horizo
 
 ### 3.3 Add Remaining UI Elements
 Select "res/layout/main.xml" and open the Android editor via a double-click. This editor allows you to create the UI via drag and drop or via the XML source code. You can switch between both representations via the tabs at the bottom of the editor. For changing the position and grouping elements you can use the outline view as well.
-
-The following shows a screenshot of the Palette view from which you can drag and drop new UI elements into your layout. Please note that the "Palette" view changes frequently so your view of it might be a bit different.
 
 ![View Pallet](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-30%20at%2011.54.17%20PM.png)
 
