@@ -263,40 +263,40 @@ Switch to the "main.xml" view and verify that your XML looks like the following.
     android:layout_height="match_parent"
     android:orientation="vertical" >
 
-	    <LinearLayout
-	        android:id="@+id/linearLayout1"
-	        android:layout_width="match_parent"
-	        android:layout_height="wrap_content"
-	        android:orientation="horizontal" >
+    <LinearLayout
+        android:id="@+id/linearLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
 
-	        <EditText
-	            android:layout_width="fill_parent"
-	            android:layout_height="wrap_content"
-	            android:layout_weight="1" >
+        <EditText
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" >
 
-	            <requestFocus />
-	        </EditText>
+            <requestFocus />
+        </EditText>
 
-	        <ToggleButton
-	            android:layout_width="fill_parent"
-	            android:layout_height="match_parent"
-	            android:layout_weight="1" />
-	    </LinearLayout>
+        <ToggleButton
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+    </LinearLayout>
 
-	    <LinearLayout
-	        android:id="@+id/linearLayout2"
-	        android:layout_width="match_parent"
-	        android:layout_height="wrap_content" >
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" >
 
-	        <EditText
-	            android:layout_width="fill_parent"
-	            android:layout_height="wrap_content"
-	            android:layout_weight="1" />
+        <EditText
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
 
-	        <Button
-	            android:layout_width="fill_parent"
-	            android:layout_height="wrap_content"
-	            android:layout_weight="1" />
+        <Button
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
     </LinearLayout>
 
     <TextView
@@ -327,51 +327,51 @@ From now on I assume you are able to use the properties menu on the UI elements,
     android:layout_height="match_parent"
     android:orientation="vertical" >
 
-	    <LinearLayout
-	        android:id="@+id/linearLayout1"
-	        android:layout_width="match_parent"
-	        android:layout_height="wrap_content"
-	        android:orientation="horizontal" >
+    <LinearLayout
+        android:id="@+id/linearLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
 
-	        <EditText
-	            android:id="@+id/ipBox"
-	            android:layout_width="fill_parent"
-	            android:layout_height="wrap_content"
-	            android:layout_weight="1"
-	            android:hint="@string/ip_address" >
+        <EditText
+            android:id="@+id/ipBox"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/ip_address" >
 
-	            <requestFocus />
-	        </EditText>
+            <requestFocus />
+        </EditText>
 
-	        <ToggleButton
-	            android:id="@+id/connect"
-	            android:layout_width="fill_parent"
-	            android:layout_height="match_parent"
-	            android:layout_weight="1"
-	            android:textOn="@string/disconnected"
-	            android:textOff="@string/connected" />
-	    </LinearLayout>
+        <ToggleButton
+            android:id="@+id/connect"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textOn="@string/disconnected"
+            android:textOff="@string/connected" />
+    </LinearLayout>
 
-	    <LinearLayout
-	        android:id="@+id/linearLayout2"
-	        android:layout_width="match_parent"
-	        android:layout_height="wrap_content" >
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" >
 
-	        <EditText
-	            android:id="@+id/msgBox"
-	            android:layout_width="fill_parent"
-	            android:layout_height="wrap_content"
-	            android:enabled="false"
-	            android:layout_weight="1" />
+        <EditText
+            android:id="@+id/msgBox"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:layout_weight="1" />
 
-	        <Button
-	            android:id="@+id/send"
-	            android:layout_width="fill_parent"
-	            android:layout_height="wrap_content"
-	            android:enabled="false"
-	            android:layout_weight="1"
-	            android:text="@string/send" />
-	    </LinearLayout>
+        <Button
+            android:id="@+id/send"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:layout_weight="1"
+            android:text="@string/send" />
+    </LinearLayout>
 
     <TextView
         android:id="@+id/text"
