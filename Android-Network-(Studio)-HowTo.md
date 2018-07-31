@@ -522,7 +522,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 import android.widget.ToggleButton;
 
-public class NetworkClient extends Activity{
+public class NetworkClient extends Activity {
 
     // Used to reference UI elements of main.xml
     private TextView text;
@@ -554,7 +554,6 @@ public class NetworkClient extends Activity{
     }
 
     /** Manages all button clicks from the screen */
-    @Override
     public void onClick(View v) {
         Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
     }
