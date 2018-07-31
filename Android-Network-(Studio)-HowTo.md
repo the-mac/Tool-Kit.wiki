@@ -225,11 +225,11 @@ Switch to the XML representation and validate the values.
 ### 3.2 Open XML Layout File
 The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
 
-Add the first view (a TextView) to your LinearLayout from the “Palette” view. First, select Text Fields and locate “Text” in the “Palette” view. Drag this object onto the main Linear Layout (orange section) to create our first text field.
+Add the first view (a TextView) to your LinearLayout from the “Palette” view. First, select “Text” and locate “TextView” in the “Palette” view. Drag this object onto the main Linear Layout (orange section) to create our first text field.
 
 ![Drag Text View](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-26%20at%201.19.18%20AM.png)
 
-In the Graphical Layout for main.xml, right-click on the TextView object then select Edit on the context menu to change the text to the connect_prompt string resource.
+In the Design View for main.xml, click on the TextView object then select Edit on the side menu to change the text property to the "connect_prompt" string resource.
 
 ![Select String For Text View](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-26%20at%207.22.08%20AM.png)
 
@@ -246,15 +246,15 @@ The following shows a screenshot of the Palette view from which you can drag and
 
 ![View Pallet](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-30%20at%2011.54.17%20PM.png)
 
-From the “Palette” view, select Text Fields and locate “Text”. Drag this onto the first Linear Layout (orange section) to create a text input field. Next, from the “Palette” view, select Form Widgets and locate “Toggle Button”. Drag this onto the same Linear Layout (first orange section) to create a toggle button. Then, Right click on the Toggle button and select LayoutHeight and choose the Match Parent option.
+From the “Palette” view, select the "Text" option and locate “TextView”. Drag this onto the first Linear Layout (orange section) to create a text input field. Next, from the “Palette” view, select Form Widgets and locate “Toggle Button”. Drag this onto the same Linear Layout (first orange section) to create a toggle button. Then, Right click on the Toggle button and select LayoutHeight and choose the Match Parent option.
 
-Now click on the “Palette” view, select Text Fields and locate “Text”. Drag this onto the second Linear Layout (orange section) to create a text input field. Next, from the “Palette” view, select Form Widgets and locate “Button”. Drag this onto the same Linear Layout (second orange section) to create a button.
+Now click on the “Palette” view, select the "Text" option and locate “TextView”. Drag this onto the second Linear Layout (orange section) to create a text input field. Next, from the “Palette” view, select Form Widgets and locate “Button”. Drag this onto the same Linear Layout (second orange section) to create a button.
 
 The result should look like the following:
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_1_2.png)
 
-Switch to the "Text" view and verify that your XML looks like the following.
+Switch to the "Text" tab (on the bottom) and verify that your XML looks like the following.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
