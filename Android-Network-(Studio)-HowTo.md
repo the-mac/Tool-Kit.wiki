@@ -106,7 +106,7 @@ android {
 
 Next, copy the contents below:
 
-```java	
+```java
 import android.app.Activity;
 import android.os.Bundle;
 
@@ -130,7 +130,7 @@ Note: There will be an error with the line containing "setContentView(R.layout.m
 
 ### 1.6 Create the main.xml file (inside the res/layout folder)
 
-Note: We deleted the layout folder in section [1.5](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#15-set-up-android-client-starter-project), but we need to create a new one now. 
+Note: We deleted the layout folder in section [1.5](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#15-set-up-android-client-starter-project), but we need to create a new one now.
 
 Start by right clicking on the res directory and selecting the "New" > "Directory" options:
 
@@ -152,7 +152,7 @@ Note: While "res" contains structured values which are known to the Android plat
 
 ### 2.1 Follow HowTo [Build an Android Application (in Studio)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo)
 
-Note: With this guide you can learn the basics of how to work with Android projects and some of Studio's nifty features. 
+Note: With this guide you can learn the basics of how to work with Android projects and some of Studio's nifty features.
 
 The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with Android projects in Studio.
 
@@ -167,7 +167,7 @@ Once you have a working emulator, you can start the Android Application. You can
 Android allows you to create attributes for all types of resources such as strings, colors and more. These attributes can be used throughout your UI definitions via XML or in Java source code.
 
 
-Note: We deleted the values folder in section [1.5](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#15-set-up-android-client-starter-project), but we need to create a new one now. 
+Note: We deleted the values folder in section [1.5](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#15-set-up-android-client-starter-project), but we need to create a new one now.
 
 Start by right clicking on the res directory and selecting the "New" > "Directory" options:
 
@@ -219,13 +219,13 @@ Switch to the XML representation and validate the values.
 	<string name="server_ip">Server\'s IP Address: </string>
 	<string name="connect">Connect</string>
 	<string name="disconnect">Disconnect</string>
-	<string name="send">Send</string>	
+	<string name="send">Send</string>
 </resources>
 ```
 ### 3.2 Open XML Layout File
 The Android SDK allows you to define certain artifacts, e.g. strings and UI components, in two ways. One is via a rich editor and the other is directly via XML. The following description uses the rich UI but for validation purposes also lists the XML. You can switch between them by clicking on the tabs on the lower part of the editor. Open "res/layout/main.xml" in the Package Explorer.
 
-Add the first view (a TextView) to your LinearLayout from the “Palette” view. First, select Text Fields and locate “Plain Text” in the “Palette” view. Drag this object onto the main Linear Layout (orange section) to create our first text field.
+Add the first view (a TextView) to your LinearLayout from the “Palette” view. First, select Text Fields and locate “Text” in the “Palette” view. Drag this object onto the main Linear Layout (orange section) to create our first text field.
 
 ![Drag Text View](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-26%20at%201.19.18%20AM.png)
 
@@ -244,11 +244,11 @@ Select "res/layout/main.xml" and open the Android editor via a double-click. Thi
 
 The following shows a screenshot of the Palette view from which you can drag and drop new UI elements into your layout. Please note that the "Palette" view changes frequently so your view of it might be a bit different.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_1.png)
+![View Pallet](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-30%20at%2011.54.17%20PM.png)
 
-From the “Palette” view, select Text Fields and locate “Plain Text”. Drag this onto the first Linear Layout (orange section) to create a text input field. Next, from the “Palette” view, select Form Widgets and locate “Toggle Button”. Drag this onto the same Linear Layout (first orange section) to create a toggle button. Then, Right click on the Toggle button and select LayoutHeight and choose the Match Parent option.
+From the “Palette” view, select Text Fields and locate “Text”. Drag this onto the first Linear Layout (orange section) to create a text input field. Next, from the “Palette” view, select Form Widgets and locate “Toggle Button”. Drag this onto the same Linear Layout (first orange section) to create a toggle button. Then, Right click on the Toggle button and select LayoutHeight and choose the Match Parent option.
 
-Now click on the “Palette” view, select Text Fields and locate “Plain Text”. Drag this onto the second Linear Layout (orange section) to create a text input field. Next, from the “Palette” view, select Form Widgets and locate “Button”. Drag this onto the same Linear Layout (second orange section) to create a button.
+Now click on the “Palette” view, select Text Fields and locate “Text”. Drag this onto the second Linear Layout (orange section) to create a text input field. Next, from the “Palette” view, select Form Widgets and locate “Button”. Drag this onto the same Linear Layout (second orange section) to create a button.
 
 The result should look like the following:
 
@@ -262,48 +262,48 @@ Switch to the "main.xml" view and verify that your XML looks like the following.
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical" >
-	
+
 	    <LinearLayout
 	        android:id="@+id/linearLayout1"
 	        android:layout_width="match_parent"
 	        android:layout_height="wrap_content"
 	        android:orientation="horizontal" >
-	
+
 	        <EditText
 	            android:layout_width="fill_parent"
 	            android:layout_height="wrap_content"
 	            android:layout_weight="1" >
-	
+
 	            <requestFocus />
 	        </EditText>
-	
+
 	        <ToggleButton
 	            android:layout_width="fill_parent"
 	            android:layout_height="match_parent"
 	            android:layout_weight="1" />
 	    </LinearLayout>
-	
+
 	    <LinearLayout
 	        android:id="@+id/linearLayout2"
 	        android:layout_width="match_parent"
 	        android:layout_height="wrap_content" >
-	
+
 	        <EditText
 	            android:layout_width="fill_parent"
 	            android:layout_height="wrap_content"
 	            android:layout_weight="1" />
-	
+
 	        <Button
 	            android:layout_width="fill_parent"
 	            android:layout_height="wrap_content"
 	            android:layout_weight="1" />
     </LinearLayout>
-	    
+
     <TextView
         android:layout_width="fill_parent"
         android:layout_height="wrap_content"
         android:text="@string/connect_prompt" />
-	
+
 </LinearLayout>
 ```
 
@@ -326,23 +326,23 @@ From now on I assume you are able to use the properties menu on the UI elements,
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical" >
-	
+
 	    <LinearLayout
 	        android:id="@+id/linearLayout1"
 	        android:layout_width="match_parent"
 	        android:layout_height="wrap_content"
 	        android:orientation="horizontal" >
-	
+
 	        <EditText
 	            android:id="@+id/ipBox"
 	            android:layout_width="fill_parent"
 	            android:layout_height="wrap_content"
 	            android:layout_weight="1"
 	            android:hint="@string/ip_address" >
-	
+
 	            <requestFocus />
 	        </EditText>
-	
+
 	        <ToggleButton
 	            android:id="@+id/connect"
 	            android:layout_width="fill_parent"
@@ -351,19 +351,19 @@ From now on I assume you are able to use the properties menu on the UI elements,
 	            android:textOn="@string/disconnected"
 	            android:textOff="@string/connected" />
 	    </LinearLayout>
-	
+
 	    <LinearLayout
 	        android:id="@+id/linearLayout2"
 	        android:layout_width="match_parent"
 	        android:layout_height="wrap_content" >
-	
+
 	        <EditText
 	            android:id="@+id/msgBox"
 	            android:layout_width="fill_parent"
 	            android:layout_height="wrap_content"
 	            android:enabled="false"
 	            android:layout_weight="1" />
-	
+
 	        <Button
 	            android:id="@+id/send"
 	            android:layout_width="fill_parent"
@@ -372,16 +372,16 @@ From now on I assume you are able to use the properties menu on the UI elements,
 	            android:layout_weight="1"
 	            android:text="@string/send" />
 	    </LinearLayout>
-	   
+
     <TextView
         android:id="@+id/text"
         android:layout_width="fill_parent"
         android:layout_height="wrap_content"
         android:text="@string/connect_prompt" />
-	
+
 </LinearLayout>
 ```
-	
+
 ## 4 Run the Front End project on an emulator
 
 ### 4.1 Restart the Android Application
@@ -396,49 +396,49 @@ Once you have a working emulator, you can start the Android Application. You can
 ### 5.1 Set up all views for the application
 
 Using the setUpAllViews method allows for the assignment of all the UI object references in one place. The UI objects can be mapped to the views that were drug onto the main.xml file (e.g., TextView, EditText, ToggleButton and more).
-	
+
 ```java
-	package us.the.mac.networking;
-	
-	import android.app.Activity;
-	import android.os.Bundle;
-	import android.view.View;
-	import android.widget.Button;
-	import android.widget.EditText;
-	import android.widget.TextView;
-	import android.widget.Toast;
-	import android.widget.ToggleButton;
-	
-	public class NetworkClient extends Activity {
-	   
-	    // Used to reference UI elements of main.xml
-	    private TextView text;
-	    private EditText msgBox;
-	    private EditText ipBox;
-	    private ToggleButton connect;
-	    private Button send;
-	   
-	    /** Creates all UI Elements and reference them locally.*/
-	    private void setUpAllViews(int layout)
-	    {
-	        // layout serves as the reference id for main.xml
-	        setContentView(layout);
-	       
-	        text = (TextView) findViewById(R.id.text);
-	        msgBox = (EditText) findViewById(R.id.msgBox);
-	        ipBox =  (EditText) findViewById(R.id.ipBox);
-	       
-	        connect = (ToggleButton) findViewById(R.id.connect);
-	        send = (Button) findViewById(R.id.send);	       
-	    }
-	   
-	    /** Called when the activity is first created. */
-	    @Override
-	    public void onCreate(Bundle savedInstanceState) {
-	        super.onCreate(savedInstanceState);
-	        setUpAllViews(R.layout.main);
-	    }
-	}
+package us.the.mac.networking;
+
+import android.app.Activity;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.TextView;
+import android.widget.Toast;
+import android.widget.ToggleButton;
+
+public class NetworkClient extends Activity {
+
+    // Used to reference UI elements of main.xml
+    private TextView text;
+    private EditText msgBox;
+    private EditText ipBox;
+    private ToggleButton connect;
+    private Button send;
+
+    /** Creates all UI Elements and reference them locally.*/
+    private void setUpAllViews(int layout)
+    {
+        // layout serves as the reference id for main.xml
+        setContentView(layout);
+
+        text = (TextView) findViewById(R.id.text);
+        msgBox = (EditText) findViewById(R.id.msgBox);
+        ipBox =  (EditText) findViewById(R.id.ipBox);
+
+        connect = (ToggleButton) findViewById(R.id.connect);
+        send = (Button) findViewById(R.id.send);
+    }
+
+    /** Called when the activity is first created. */
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setUpAllViews(R.layout.main);
+    }
+}
 ```
 
 ### 5.2 Add Button listener to application (through Java code)
@@ -446,120 +446,119 @@ Using the setUpAllViews method allows for the assignment of all the UI object re
 The "implements OnClickListener", "connect.setOnClickListener" and "public void onClick" portions below allow for button interaction.
 
 ```java
-	
-	package us.the.mac.networking;
-	
-	import android.app.Activity;
-	import android.os.Bundle;
-	import android.view.View;
-	import android.view.View.OnClickListener;
-	import android.widget.Button;
-	import android.widget.EditText;
-	import android.widget.TextView;
-	import android.widget.Toast;
-	import android.widget.ToggleButton;
-	
-	public class NetworkClient extends Activity implements View.OnClickListener {
-	   
-	    // Used to reference UI elements of main.xml
-	    private TextView text;
-	    private EditText msgBox;
-	    private EditText ipBox;
-	    private ToggleButton connect;
-	    private Button send;
-	   
-	    /** Creates all UI Elements and reference them locally.*/
-	    private void setUpAllViews(int layout)
-	    {
-	        // layout serves as the reference id for main.xml
-	        setContentView(layout);
-	       
-	        text = (TextView) findViewById(R.id.text);
-	        msgBox = (EditText) findViewById(R.id.msgBox);
-	        ipBox =  (EditText) findViewById(R.id.ipBox);
-	       
-	        connect = (ToggleButton) findViewById(R.id.connect);
-	        send = (Button) findViewById(R.id.send);
-	       
-	        connect.setOnClickListener(this);
-	    }
-	   
-	    /** Called when the activity is first created. */
-	    @Override
-	    public void onCreate(Bundle savedInstanceState) {
-	        super.onCreate(savedInstanceState);
-	        setUpAllViews(R.layout.main);
-	    }
-	
-	    /** Manages all button clicks from the screen */
-	    @Override
-	    public void onClick(View v) {
-	        Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
-	    }
-	}
+package us.the.mac.networking;
+
+import android.app.Activity;
+import android.os.Bundle;
+import android.view.View;
+import android.view.View.OnClickListener;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.TextView;
+import android.widget.Toast;
+import android.widget.ToggleButton;
+
+public class NetworkClient extends Activity implements View.OnClickListener {
+
+    // Used to reference UI elements of main.xml
+    private TextView text;
+    private EditText msgBox;
+    private EditText ipBox;
+    private ToggleButton connect;
+    private Button send;
+
+    /** Creates all UI Elements and reference them locally.*/
+    private void setUpAllViews(int layout)
+    {
+        // layout serves as the reference id for main.xml
+        setContentView(layout);
+
+        text = (TextView) findViewById(R.id.text);
+        msgBox = (EditText) findViewById(R.id.msgBox);
+        ipBox =  (EditText) findViewById(R.id.ipBox);
+
+        connect = (ToggleButton) findViewById(R.id.connect);
+        send = (Button) findViewById(R.id.send);
+
+        connect.setOnClickListener(this);
+    }
+
+    /** Called when the activity is first created. */
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setUpAllViews(R.layout.main);
+    }
+
+    /** Manages all button clicks from the screen */
+    @Override
+    public void onClick(View v) {
+        Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
+    }
+}
 ```
 
-
 ### 5.3 Restart the Android Application
-The most relevant pre-requisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
-Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. With the new changes you can now input anythting you like into the ipBox EditText. The Android Application will now allow you to click on the Connect Button and show the contents of the ipBox as a Toast (Pop-Up). You should get the result in following image:
+The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with Android projects in Studio.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_1.png)
+Once you have a working emulator, you can start the Android Application. You can do this by selecting the play button on the top right of the IDE.
+
+![Run the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%201.18.56%20PM.png)
 
 ### 5.4 Add Button listener to application (through xml code)
 
 Here is where you can do the same as Section 5.2, but with one added line of code in the main.xml file and no reference to an OnClickListener in Java code.
-	
+
 ```java
-	package us.the.mac.networking;
-	
-	import android.app.Activity;
-	import android.os.Bundle;
-	import android.view.View;
-	import android.widget.Button;
-	import android.widget.EditText;
-	import android.widget.TextView;
-	import android.widget.Toast;
-	import android.widget.ToggleButton;
-	
-	public class NetworkClient extends Activity{
-	   
-	    // Used to reference UI elements of main.xml
-	    private TextView text;
-	    private EditText msgBox;
-	    private EditText ipBox;
-	    private ToggleButton connect;
-	    private Button send;
-	   
-	    /** Creates all UI Elements and reference them locally.*/
-	    private void setUpAllViews(int layout)
-	    {
-	        // layout serves as the reference id for main.xml
-	        setContentView(layout);
-	       
-	        text = (TextView) findViewById(R.id.text);
-	        msgBox = (EditText) findViewById(R.id.msgBox);
-	        ipBox =  (EditText) findViewById(R.id.ipBox);
-	       
-	        connect = (ToggleButton) findViewById(R.id.connect);
-	        send = (Button) findViewById(R.id.send);
-	       
-	    }
-	   
-	    /** Called when the activity is first created. */
-	    @Override
-	    public void onCreate(Bundle savedInstanceState) {
-	        super.onCreate(savedInstanceState);
-	        setUpAllViews(R.layout.main);
-	    }
-	
-	    /** Manages all button clicks from the screen */
-	    @Override
-	    public void onClick(View v) {
-	        Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
-	    }
-	}
+package us.the.mac.networking;
+
+import android.app.Activity;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.TextView;
+import android.widget.Toast;
+import android.widget.ToggleButton;
+
+public class NetworkClient extends Activity{
+
+    // Used to reference UI elements of main.xml
+    private TextView text;
+    private EditText msgBox;
+    private EditText ipBox;
+    private ToggleButton connect;
+    private Button send;
+
+    /** Creates all UI Elements and reference them locally.*/
+    private void setUpAllViews(int layout)
+    {
+        // layout serves as the reference id for main.xml
+        setContentView(layout);
+
+        text = (TextView) findViewById(R.id.text);
+        msgBox = (EditText) findViewById(R.id.msgBox);
+        ipBox =  (EditText) findViewById(R.id.ipBox);
+
+        connect = (ToggleButton) findViewById(R.id.connect);
+        send = (Button) findViewById(R.id.send);
+
+    }
+
+    /** Called when the activity is first created. */
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setUpAllViews(R.layout.main);
+    }
+
+    /** Manages all button clicks from the screen */
+    @Override
+    public void onClick(View v) {
+        Toast.makeText(this, ipBox.getText(), Toast.LENGTH_LONG).show();
+    }
+}
 ```
 
 In the case of the onClick method in NetworkClient.java, if you use the main.xml file instead to reference the click you minimize the code from three added lines in NetworkClient to one added line in main.xml.
@@ -573,54 +572,54 @@ Here is main.xml file with the addition of the onClick property on the "connect"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical" >
-	
-	    <LinearLayout
-	        android:id="@+id/linearLayout1"
-	        android:layout_width="match_parent"
-	        android:layout_height="wrap_content"
-	        android:orientation="horizontal" >
-	
-	        <EditText
-	            android:id="@+id/ipBox"
-	            android:layout_width="fill_parent"
-	            android:layout_height="wrap_content"
-	            android:layout_weight="1"
-	            android:hint="@string/ip_address" >
-	
-	            <requestFocus />
-	        </EditText>
-	
-	        <ToggleButton
-	            android:id="@+id/connect"
-	            android:onClick="onClick"
-	            android:layout_width="fill_parent"
-	            android:layout_height="match_parent"
-	            android:layout_weight="1"
-	            android:textOn="@string/disconnected"
-	            android:textOff="@string/connected" />
-	    </LinearLayout>
-	
-	    <LinearLayout
-	        android:id="@+id/linearLayout2"
-	        android:layout_width="match_parent"
-	        android:layout_height="wrap_content" >
-	
-	        <EditText
-	            android:id="@+id/msgBox"
-	            android:layout_width="fill_parent"
-	            android:layout_height="wrap_content"
-	            android:enabled="false"
-	            android:layout_weight="1" />
-	
-	        <Button
-	            android:id="@+id/send"
-	            android:layout_width="fill_parent"
-	            android:layout_height="wrap_content"
-	            android:enabled="false"
-	            android:layout_weight="1"
-	            android:text="@string/send" />
-	    </LinearLayout>
-	   
+
+    <LinearLayout
+        android:id="@+id/linearLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
+
+        <EditText
+            android:id="@+id/ipBox"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/ip_address" >
+
+            <requestFocus />
+        </EditText>
+
+        <ToggleButton
+            android:id="@+id/connect"
+            android:onClick="onClick"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textOn="@string/disconnected"
+            android:textOff="@string/connected" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" >
+
+        <EditText
+            android:id="@+id/msgBox"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/send"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:layout_weight="1"
+            android:text="@string/send" />
+    </LinearLayout>
+
     <TextView
         android:id="@+id/text"
         android:layout_width="fill_parent"
@@ -630,12 +629,15 @@ Here is main.xml file with the addition of the onClick property on the "connect"
 </LinearLayout>
 ```
 
+
 ### 5.5 Restart the Android Application
-The most relevant pre-requisite is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with android projects in eclipse.
 
-Select your project, right click on it, Run-As-> Android Application and be patient, because the emulator starts up very slowly. You should get the result in the following image:
+The most relevant section is [#3 Run sample implementation on Emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#3-run-sample-implementation-on-emulator), and the remaining sections help to familiarize with Android projects in Studio.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_3_1.png)
+Once you have a working emulator, you can start the Android Application. You can do this by selecting the play button on the top right of the IDE.
+
+![Run the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%201.18.56%20PM.png)
+
 
 Again, the Android Application will allow you to click on the Connect Button and show the IP Address entered with a Toast (Pop-Up).
 
@@ -644,37 +646,37 @@ Again, the Android Application will allow you to click on the Connect Button and
 Adding the following two methods enhances your application, resulting in more control of app UI states (and cleaner code for beginner Android Developers to use).
 
 ```java
-     /** References all views that have text changes (e.g, text.setText("some text")).
-     * @param view the id for the view to be changed
-     * @param content the data to be sent to the view
-     **/
-     private void setText(int view, String content)
-     {
-         switch(view)
-        {
-            case R.id.ipBox: ipBox.setText(content); break;
-            case R.id.msgBox: msgBox.setText(content); break;
-            case R.id.text: text.setText(content+"\n\n"); break;
-            case appendText: text.append(content+"\n\n"); break;
-            case msgBoxHint: msgBox.setHint(content); break;
-        }
-     }
-    
-     /**
-     * References all views that have boolean changes (e.g, ipBox.setEnabled(true)).
-     * @param view the id for the view to be changed
-     * @param value the boolean value to be sent to the view
-     **/
-     private void setValues(int view, boolean value)
-     {
-        switch(view)
-        {
-            case R.id.ipBox: ipBox.setEnabled(value); break;
-            case R.id.msgBox: msgBox.setEnabled(value); break;
-            case R.id.send: send.setEnabled(value); break;
-            case R.id.connect: connect.setChecked(value); break;
-        }
-     }
+ /** References all views that have text changes (e.g, text.setText("some text")).
+ * @param view the id for the view to be changed
+ * @param content the data to be sent to the view
+ **/
+ private void setText(int view, String content)
+ {
+     switch(view)
+    {
+        case R.id.ipBox: ipBox.setText(content); break;
+        case R.id.msgBox: msgBox.setText(content); break;
+        case R.id.text: text.setText(content+"\n\n"); break;
+        case appendText: text.append(content+"\n\n"); break;
+        case msgBoxHint: msgBox.setHint(content); break;
+    }
+ }
+
+ /**
+ * References all views that have boolean changes (e.g, ipBox.setEnabled(true)).
+ * @param view the id for the view to be changed
+ * @param value the boolean value to be sent to the view
+ **/
+ private void setValues(int view, boolean value)
+ {
+    switch(view)
+    {
+        case R.id.ipBox: ipBox.setEnabled(value); break;
+        case R.id.msgBox: msgBox.setEnabled(value); break;
+        case R.id.send: send.setEnabled(value); break;
+        case R.id.connect: connect.setChecked(value); break;
+    }
+ }
 ```
 
 To complete the UI design, you will need to ensure the msgBox EditText and send Button enabled properties are false. This allows the sending of a message when connected, but excludes errors of when not connected.
@@ -690,127 +692,127 @@ The WifiManager object retrieves the IP Address for the current Wifi connection.
 
 
 ```java
-    private String getLocalIpAddress() {
+private String getLocalIpAddress() {
 
-        WifiManager wifi = (WifiManager) getSystemService(Context.WIFI_SERVICE);
+    WifiManager wifi = (WifiManager) getSystemService(Context.WIFI_SERVICE);
 
-        // Get WiFi status
-        WifiInfo info = wifi.getConnectionInfo();
+    // Get WiFi status
+    WifiInfo info = wifi.getConnectionInfo();
 
-        return Formatter.formatIpAddress(info.getIpAddress());
-    }
+    return Formatter.formatIpAddress(info.getIpAddress());
+}
 ```
-	
+
 ### 6.2 Set up I/O Streams
 
 The Input and Output set up method needed to send data to the Server.
 
 ```java
-    private void setUpIOStreams() throws IOException
-    {
-        InetAddress addr = InetAddress.getByName(
-            ipBox.getText().toString());
-   
-        client = new Socket(addr, 8888);
+private void setUpIOStreams() throws IOException
+{
+    InetAddress addr = InetAddress.getByName(
+        ipBox.getText().toString());
 
-        outToServer = new DataOutputStream(
-            client.getOutputStream());
-       
-        inFromServer = new BufferedReader(
-            new InputStreamReader(
-                client.getInputStream()));
-    }
+    client = new Socket(addr, 8888);
+
+    outToServer = new DataOutputStream(
+        client.getOutputStream());
+
+    inFromServer = new BufferedReader(
+        new InputStreamReader(
+            client.getInputStream()));
+}
 ```
-    
+
 ### 6.3 Enable the socket connection
 
 This serves as an on switch to the server connection. The methods setText and setValues are used here to set up the application's connected state.
 
 ```java
-	private void enableConnection()
-	{
-	    try {
-	        setUpIOStreams();
-	        String ip = client.getInetAddress().toString();
-	       
-	        setText(R.id.text,"Device's IP Address: " + ipAddress);
-	        setText(appendText,"Server's IP Address: " + ip.substring(1));
-	        setText(msgBoxHint, "Say something...");
-	        setText(appendText, "Enter your message then press the send button");
-	       
-	        setValues(R.id.connect,true);
-	        setValues(R.id.send,true);
-	        setValues(R.id.ipBox,false);
-	        setValues(R.id.msgBox,true);
-	    } catch (IOException e) {
-	
-	        setValues(R.id.connect,false);
-	        Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
-	    }
-	   
-	}
+private void enableConnection()
+{
+    try {
+        setUpIOStreams();
+        String ip = client.getInetAddress().toString();
+
+        setText(R.id.text,"Device's IP Address: " + ipAddress);
+        setText(appendText,"Server's IP Address: " + ip.substring(1));
+        setText(msgBoxHint, "Say something...");
+        setText(appendText, "Enter your message then press the send button");
+
+        setValues(R.id.connect,true);
+        setValues(R.id.send,true);
+        setValues(R.id.ipBox,false);
+        setValues(R.id.msgBox,true);
+    } catch (IOException e) {
+
+        setValues(R.id.connect,false);
+        Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
+    }
+
+}
 ```
-	
+
 ### 6.4 Disable the socket connection
 
 This serves as an off switch to the server connection. The methods setText and setValues are used here to set up the application's disconnected state.
-	
+
 ```java
-	private void disableConnection()
-	{
-	    if(client != null)
-	    {
-	        try {
-	            client.close();
-	        } catch (IOException e) {
-	            Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
-	        }
-	       
-	        setText(R.id.text,"Press the connect button to start the client");
-	        setText(R.id.msgBox,"");
-	        setText(msgBoxHint,"");
-	       
-	        setValues(R.id.connect,false);
-	        setValues(R.id.ipBox,true);
-	        setValues(R.id.msgBox,false);
-	        setValues(R.id.send,false);
-	    }   
-	    else
-	    {
-	        setValues(R.id.connect,false);
-	    }
-	}
+private void disableConnection()
+{
+    if(client != null)
+    {
+        try {
+            client.close();
+        } catch (IOException e) {
+            Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
+        }
+
+        setText(R.id.text,"Press the connect button to start the client");
+        setText(R.id.msgBox,"");
+        setText(msgBoxHint,"");
+
+        setValues(R.id.connect,false);
+        setValues(R.id.ipBox,true);
+        setValues(R.id.msgBox,false);
+        setValues(R.id.send,false);
+    }
+    else
+    {
+        setValues(R.id.connect,false);
+    }
+}
 ```
 
 ### 6.5 Send the data over the Socket connection
 
 The DataOutputStream object (outToServer) sends messages. The BufferedReader object (inFromServer) reads in a line from the server connection. The methods setText and setValues are used here to set up the application's sending state, which resets to the disconnected state if the app is not able to send.
-	
+
 ```java
-	private void sendDataOverConnection()
-	{
-	    String sentence = msgBox.getText().toString() + "\n";
-	    setText(R.id.msgBox, "");
-	    try {
-	        if(client.isClosed()) setUpIOStreams();
-	       
-	        outToServer.writeBytes(sentence);
-	        String modifiedSentence = inFromServer.readLine();
-	
-	        sentence = ("OUT TO SERVER: " + sentence);
-	        sentence += "\n" +("IN FROM SERVER: " + modifiedSentence);
-	        client.close();
-	
-	    } catch (IOException e) {
-	        Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
-	
-	        setValues(R.id.ipBox,true);
-	        setValues(R.id.connect,false);
-	        setValues(R.id.send,false);
-	        setValues(R.id.msgBox,false);
-	    }
-	    setText(appendText, sentence);
-	}
+private void sendDataOverConnection()
+{
+    String sentence = msgBox.getText().toString() + "\n";
+    setText(R.id.msgBox, "");
+    try {
+        if(client.isClosed()) setUpIOStreams();
+
+        outToServer.writeBytes(sentence);
+        String modifiedSentence = inFromServer.readLine();
+
+        sentence = ("OUT TO SERVER: " + sentence);
+        sentence += "\n" +("IN FROM SERVER: " + modifiedSentence);
+        client.close();
+
+    } catch (IOException e) {
+        Toast.makeText(this, e.toString(), Toast.LENGTH_LONG).show();
+
+        setValues(R.id.ipBox,true);
+        setValues(R.id.connect,false);
+        setValues(R.id.send,false);
+        setValues(R.id.msgBox,false);
+    }
+    setText(appendText, sentence);
+}
 ```
 
 
@@ -819,24 +821,24 @@ The DataOutputStream object (outToServer) sends messages. The BufferedReader obj
 The following method allows the user to manage the UI/Connection states for the NetworkClient.
 
 When the user clicks the connect button it toggles between the enableConnection and disableConnection methods, and when the user is able to send a message it calls to the sendDataOverConnection method.
-	
+
 
 ```java
-    public void onClick(View v)
+public void onClick(View v)
+{
+    switch(v.getId())
     {
-        switch(v.getId())
-        {
-            case R.id.connect:
-                if(connect.isChecked())
-                    enableConnection();
-                else
-                    disableConnection();
-                break;
-            case R.id.send:
-                sendDataOverConnection();
-                break;
-        }
+        case R.id.connect:
+            if(connect.isChecked())
+                enableConnection();
+            else
+                disableConnection();
+            break;
+        case R.id.send:
+            sendDataOverConnection();
+            break;
     }
+}
 ```
 
 ## 7 Run Client application with Wifi Server
@@ -845,8 +847,8 @@ When the user clicks the connect button it toggles between the enableConnection 
 The following two lines need to be added to the Android Manifest (as children to the manifest tag) in order to acquire Wifi config states and any network (Wifi or otherwise).
 
 ```xml
-    <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 ```
 
 ### 7.2 Follow HowTo [Build a Java Server Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-Server-(Eclipse)---HowTo)
@@ -858,18 +860,12 @@ Note: With this guide you can learn the basics of how to run Java TCP Server pro
 * Retrieves the socket's input/output streams and opens a reader/writer on them.
 * Communicates using the I/O Streams via client by reading/writing from/to socket.
 
-### 7.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#4-run-sample-implementation-on-actual-device)
+### 7.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#4-run-sample-implementation-on-actual-device)
 Note: With this guide you can learn the basics of how to run Android projects and some other nifty features.
 
-The most relevant section is [#4.2 Run API Demos sample on Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)--HowTo#42-run-api-demos-sample-on-device), and the remaining sections help to familiarize with android and eclipse.
+The most relevant section is [#4.2 Run API Demos sample on Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#42-run-api-demos-sample-on-device), and the remaining sections help to familiarize with Android projects in Studio.
 
-### 7.4 Run Client application on Device
-
-The Client App is ready for a device, so we can go to the "Run" Menu (or right click in Package Explorer) to run the application.
-
-![Run Client App](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202015-05-28%20at%207.49.13%20PM.png)
-
-Now Right Click project for "Context Menu" -> "Run As" -> "Android Application"
+Once you have a working device, you can start the Android Application. You can do this by selecting the play button on the top right of the IDE.
 
 The Client Application running on the device will look as follows:
 
