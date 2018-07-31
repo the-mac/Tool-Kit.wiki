@@ -867,6 +867,8 @@ The most relevant section is [#4.2 Run API Demos sample on Device](https://githu
 
 Once you have a working device, you can start the Android Application. You can do this by selecting the play button on the top right of the IDE.
 
+![Run the Emulator](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%201.18.56%20PM.png)
+
 The Client Application running on the device will look as follows:
 
 ![Run Client application on Device](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screenshot_2015-06-03-05-26-41.png)
