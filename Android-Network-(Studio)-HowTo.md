@@ -254,7 +254,7 @@ The result should look like the following:
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_1_2.png)
 
-Switch to the "main.xml" view and verify that your XML looks like the following.
+Switch to the "Text" view and verify that your XML looks like the following.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -312,7 +312,7 @@ If you select a UI element you can change its properties via the properties view
 
 We will change the initial text for the ToggleButton to the connected string.xml connect resource. Right click on the ToggleButton view and select the Edit Text option, then set textOff as the connect string resource. Then set textOn as the disconnect string resource. We have now set the ToggleButton states to connect and disconnect when clicking the toggle button.
 
-Now use the right mouse click on the first EditText object to assign the "ip_address" string attribute to its "Edit Hint" property. After clicking the view you will be presented with the string resource options, select the ip_address resources through the context menu.
+Now click on the first EditText object to assign the "ip_address" string attribute to its "Edit Hint" property. After clicking the options button on the right, you will be presented with the string resource options, select the ip_address resources through the context menu.
 
 ![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_6.png)
 
