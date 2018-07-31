@@ -348,8 +348,8 @@ From now on I assume you are able to use the properties menu on the UI elements,
             android:layout_width="fill_parent"
             android:layout_height="match_parent"
             android:layout_weight="1"
-            android:textOn="@string/disconnected"
-            android:textOff="@string/connected" />
+            android:textOn="@string/disconnect"
+            android:textOff="@string/connect" />
     </LinearLayout>
 
     <LinearLayout
@@ -594,8 +594,8 @@ Here is main.xml file with the addition of the onClick property on the "connect"
             android:layout_width="fill_parent"
             android:layout_height="match_parent"
             android:layout_weight="1"
-            android:textOn="@string/disconnected"
-            android:textOff="@string/connected" />
+            android:textOn="@string/disconnect"
+            android:textOff="@string/connect" />
     </LinearLayout>
 
     <LinearLayout
