@@ -863,7 +863,7 @@ Note: With this guide you can learn the basics of how to run Java TCP Server pro
 ### 7.3 Follow HowTo [Run sample implementation on Actual Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#4-run-sample-implementation-on-actual-device)
 Note: With this guide you can learn the basics of how to run Android projects and some other nifty features.
 
-The most relevant section is [#4.2 Run API Demos sample on Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#42-run-api-demos-sample-on-device), and the remaining sections help to familiarize with Android projects in Studio.
+The most relevant section is [#4.2 Run API Demos sample on Device](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo#4-run-sample-implementation-on-actual-device), and the remaining sections help to familiarize with Android projects in Studio.
 
 Once you have a working device, you can start the Android Application. You can do this by selecting the play button on the top right of the IDE.
 
