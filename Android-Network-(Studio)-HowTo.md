@@ -1,4 +1,4 @@
-## This MAC Guide describes how to run an Android Network application using the Studio IDE.
+## This MAC Guide describes how to run a basic Android Network application using the Studio IDE.
 This guide teaches progressively about the different components of an Android project, and the different components of an Android User Experience (UX). The version of android used in this guide is 2.3.3 - Level 10 (Gingerbread to simplify Network calls). The Server that the Android Client application will connect to will be written in plain Java.
 
 Prerequisites for this guide are HowTo:
