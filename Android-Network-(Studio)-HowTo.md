@@ -309,7 +309,7 @@ Switch to the "Text" tab (on the bottom) and verify that your XML looks like the
 ```
 
 ### 3.4 Edit UI properties
-If you select a UI element you can change its properties via the properties view. Most of the properties can be changed via the right mouse menu. You can also edit properties of fields directly in XML. Typically you change properties directly in the XML file as this is much faster. But the right mouse functionality is nice if you are searching for a specific property.
+If you select a UI element you can change its properties via the properties view. All of the properties can be changed via the side menu, and search is accessible from the top of side menu. You can also edit properties of fields directly in XML. Typically you change properties directly in the XML file as this is much faster; But the search functionality is nice if you are looking for a specific property.
 
 We will change the initial text for the ToggleButton to the connected string.xml connect resource. Right click on the ToggleButton view and select the Edit Text option, then set textOff as the connect string resource. Then set textOn as the disconnect string resource. We have now set the ToggleButton states to connect and disconnect when clicking the toggle button.
 
