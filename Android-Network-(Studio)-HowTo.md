@@ -6,13 +6,13 @@ Prerequisites for this guide are HowTo:
 * [Build an Android Application (in Studio)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo)
 
 In this guide, you will be covering the following topics:
-* [Set Up Android Project](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#1-set-up-android-project)
-* [Run the template project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#2-run-the-template-project-on-an-emulator)
-* [Set up the Front End (UI Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#3-set-up-the-front-end-ui-configuration)
-* [Run the Front End project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#4-run-the-front-end-project-on-an-emulator)
-* [Complete Front End (Control View States)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#5-complete-front-end-control-view-states)
-* [Complete Back End (Network Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#6-complete-back-end-network-configuration)
-* [Run Client application with Wifi Server](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)--HowTo#7-run-client-application-with-wifi-server)
+* [Set Up Android Project](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#1-set-up-android-project)
+* [Run the template project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#2-run-the-template-project-on-an-emulator)
+* [Set up the Front End (UI Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#3-set-up-the-front-end-ui-configuration)
+* [Run the Front End project on an emulator](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#4-run-the-front-end-project-on-an-emulator)
+* [Complete Front End (Control View States)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#5-complete-front-end-control-view-states)
+* [Complete Back End (Network Configuration)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#6-complete-back-end-network-configuration)
+* [Run Client application with Wifi Server](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo#7-run-client-application-with-wifi-server)
 
 The source code for this project can be found [here](https://github.com/the-mac/Tool-Kit/raw/master/MAC%20Guide%20-%20Networking/AndroidClient.zip).
 
