@@ -152,9 +152,9 @@ Note: While "res" contains structured values which are known to the Android plat
 
 ### 2.0 Insert Activity Reference
 
-To run the "NetworkClient", you need to have a global reference to it in your Android Manifest file.
+To run the "NetworkClient", you need to have a global reference to it in your Android Manifest file. Let do that by using the suggested option (from ALT + Enter in Studio):
 
-![Insert Activity Reference](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%203.59.52%20AM.png)
+![Insert Activity Reference](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-08-01%20at%207.27.43%20PM.png)
 
 Once you complete the insertion, your manifest file should look as follows:
 
