@@ -315,7 +315,7 @@ If you select a UI element you can change its properties via the properties side
 
 Alternatively, you can also edit properties of fields directly in XML. Typically you change properties directly in the XML file as this is much faster; But the search functionality is nice if you are looking for a specific property.
 
-Let's start by clicking on the first EditText object to assign the "ip_address" string attribute to its "Edit Hint" property. After clicking the options button on the right, you will be presented with the string resource options, select the ip_address resources through the dialog.
+Let's start by clicking on the first EditText object to assign the "ip_address" string attribute to its "hint" property. After clicking the options button on the right, you will be presented with the string resource options, select the ip_address resources through the dialog.
 
 ![Select IP Address](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-31%20at%2012.28.23%20AM.png)
 
