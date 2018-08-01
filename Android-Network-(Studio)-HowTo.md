@@ -327,7 +327,7 @@ We will also need to change the text properties for the ToggleButton to the conn
 
 Now set the "send" string attribute to the second Button.
 
-From now on this guide assumes you are able to use the properties menu on the UI elements, but you can also edit the XML file.
+From now on this guide assumes you are able to use the properties side menu on the UI elements, but you can also edit the XML file.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
