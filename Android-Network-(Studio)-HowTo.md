@@ -323,7 +323,7 @@ After clicking the options button on the right, you will be presented with the s
 
 ![Update IP Address](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-31%20at%2012.29.49%20AM.png)
 
-We will also change the initial text for the ToggleButton to the connected string.xml resource. Click on the ToggleButton view and search for the "text" options, then set textOff as the "connect" string resource. Then set textOn as the "disconnect" string resource. We have now set the ToggleButton states to "Connect" and "Disconnect" when clicking the toggle button.
+We will also need to change the initial text for the ToggleButton to the connected string.xml resource. Click on the ToggleButton view and search for the "text" options, then set textOff as the "connect" string resource. Then set textOn as the "disconnect" string resource. We have now set the ToggleButton states to "Connect" and "Disconnect" when clicking the toggle button.
 
 Now set the "send" string attribute to the second Button.
 
