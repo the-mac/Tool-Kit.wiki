@@ -319,7 +319,7 @@ Let's start by clicking on the first EditText object to assign the "ip_address" 
 
 ![Select IP Address](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-31%20at%2012.28.23%20AM.png)
 
-After clicking the options button on the right, you will be presented with the string resource options, select the ip_address resources through the dialog.
+After clicking the options button on the right, you will be presented with the string resource options. Next, select the ip_address resource through the dialog and click "OK".
 
 ![Update IP Address](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-31%20at%2012.29.49%20AM.png)
 
