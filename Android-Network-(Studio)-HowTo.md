@@ -311,6 +311,8 @@ Switch to the "Text" tab (on the bottom) and verify that your XML looks like the
 ### 3.4 Edit UI properties
 If you select a UI element you can change its properties via the properties side menu. Even though all of the properties can be viewed/changed via the side menu, the search is also accessible from the top of the side menu.
 
+![Property Search](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-08-01%20at%203.58.44%20AM.png)
+
 Alternatively, you can also edit properties of fields directly in XML. Typically you change properties directly in the XML file as this is much faster; But the search functionality is nice if you are looking for a specific property.
 
 Let's start by clicking on the first EditText object to assign the "ip_address" string attribute to its "Edit Hint" property. After clicking the options button on the right, you will be presented with the string resource options, select the ip_address resources through the dialog.
