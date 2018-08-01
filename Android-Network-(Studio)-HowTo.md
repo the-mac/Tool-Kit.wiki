@@ -150,6 +150,29 @@ Note: While "res" contains structured values which are known to the Android plat
 
 ## 2 Run the template project on an emulator
 
+### 2.0 Insert Activity Reference
+
+To run the "NetworkClient", you need to have a global reference to it in your Android Manifest file.
+
+![Insert Activity Reference](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-16%20at%203.59.52%20AM.png)
+
+Once you complete the insertion, your manifest file should look as follows:
+
+```xml
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="us.the.mac.networking">
+    <application
+        android:allowBackup="true" >
+        <activity android:name=".NetworkClient" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
+```
+
 ### 2.1 Follow HowTo [Build an Android Application (in Studio)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo)
 
 Note: With this guide you can learn the basics of how to work with Android projects and some of Studio's nifty features.
