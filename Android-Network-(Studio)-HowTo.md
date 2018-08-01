@@ -321,7 +321,7 @@ Now click on the first EditText object to assign the "ip_address" string attribu
 
 Now set the "send" string attribute to the second Button.
 
-From now on I assume you are able to use the properties menu on the UI elements, but you can also edit the XML file or modify the properties via right mouse click as well.
+From now on this guide assumes you are able to use the properties menu on the UI elements, but you can also edit the XML file.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
