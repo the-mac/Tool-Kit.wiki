@@ -309,15 +309,15 @@ Switch to the "Text" tab (on the bottom) and verify that your XML looks like the
 ```
 
 ### 3.4 Edit UI properties
-If you select a UI element you can change its properties via the properties view. All of the properties can be changed via the side menu, and search is accessible from the top of side menu. You can also edit properties of fields directly in XML. Typically you change properties directly in the XML file as this is much faster; But the search functionality is nice if you are looking for a specific property.
+If you select a UI element you can change its properties via the properties side menu. Even though all of the properties can be viewed/changed via the side menu, the search is also accessible from the top of the side menu. You can also edit properties of fields directly in XML. Typically you change properties directly in the XML file as this is much faster; But the search functionality is nice if you are looking for a specific property.
 
-We will change the initial text for the ToggleButton to the connected string.xml connect resource. Right click on the ToggleButton view and select the Edit Text option, then set textOff as the connect string resource. Then set textOn as the disconnect string resource. We have now set the ToggleButton states to connect and disconnect when clicking the toggle button.
-
-Now click on the first EditText object to assign the "ip_address" string attribute to its "Edit Hint" property. After clicking the options button on the right, you will be presented with the string resource options, select the ip_address resources through the context menu.
+Let's start by clicking on the first EditText object to assign the "ip_address" string attribute to its "Edit Hint" property. After clicking the options button on the right, you will be presented with the string resource options, select the ip_address resources through the dialog.
 
 ![Select IP Address](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-31%20at%2012.28.23%20AM.png)
 
 ![Update IP Address](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-31%20at%2012.29.49%20AM.png)
+
+We will also change the initial text for the ToggleButton to the connected string.xml resource. Click on the ToggleButton view and search for the "text" options, then set textOff as the "connect" string resource. Then set textOn as the "disconnect" string resource. We have now set the ToggleButton states to "Connect" and "Disconnect" when clicking the toggle button.
 
 Now set the "send" string attribute to the second Button.
 
