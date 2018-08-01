@@ -702,6 +702,9 @@ The WifiManager object retrieves the IP Address for the current Wifi connection.
 ```java
 private String getLocalIpAddress() {
 
+    StrictMode.ThreadPolicy policy = new StrictMode.ThreadPolicy.Builder().permitAll().build();
+    StrictMode.setThreadPolicy(policy);
+
     WifiManager wifi = (WifiManager) getSystemService(Context.WIFI_SERVICE);
 
     // Get WiFi status
