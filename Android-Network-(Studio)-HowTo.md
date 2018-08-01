@@ -315,7 +315,9 @@ We will change the initial text for the ToggleButton to the connected string.xml
 
 Now click on the first EditText object to assign the "ip_address" string attribute to its "Edit Hint" property. After clicking the options button on the right, you will be presented with the string resource options, select the ip_address resources through the context menu.
 
-![Create an Android Project](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/shot_2_6.png)
+![Select IP Address](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-31%20at%2012.28.23%20AM.png)
+
+![Update IP Address](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-07-31%20at%2012.29.49%20AM.png)
 
 Now set the "send" string attribute to the second Button.
 
