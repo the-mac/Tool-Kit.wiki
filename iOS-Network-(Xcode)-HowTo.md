@@ -1,4 +1,4 @@
-## This MAC Guide describes how to run an iOS Network application using the Xcode IDE.
+## This MAC Guide describes how to run a basic iOS Network application using the Xcode IDE.
 The version of iOS used in this guide is 7 (Runs on iPhone 4s, 5 and 6). The Server that the iOS Client application will connect to will be written in plain Java.
 
 Prerequisites for this guide are HowTo:
