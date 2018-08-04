@@ -28,7 +28,7 @@ Here you will find mid-level guides such as How-To:
 
 ### JSON Web Service Client
 * Build a PHP JSON API (in Eclipse)
-* Build an Android JSON API Client (in Eclipse)
+* Build an Android JSON API Client (in Studio)
 * Build an iOS (Swift) JSON API Client (in Xcode)
 
 Tool-Kit Advanced How To Guides
