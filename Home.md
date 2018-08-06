@@ -13,6 +13,7 @@ Here you will find beginner guides such as How-To:
 * [Build an Android Application (in Android Studio)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo)
 * [Build an Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo)
 * [Build an iOS (Objective-C) Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
+* Build an iOS (Swift) Application (in Xcode)
 * [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
 
 
@@ -24,7 +25,7 @@ Here you will find mid-level guides such as How-To:
 * [Build an Android Network Application (in Android Studio)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Studio)-HowTo)
 * [Build an Android Network Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-Network-(Eclipse)--HowTo)
 * [Build an iOS (Objective-C) Network Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-Network-(Xcode)-HowTo)
-* [Build an iOS (Swift) Network Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-Swift-Network-(Xcode)-HowTo)
+* Build an iOS (Swift) Network Application (in Xcode)
 
 ### JSON Web Service Client
 * Build a PHP JSON API (in Eclipse)
