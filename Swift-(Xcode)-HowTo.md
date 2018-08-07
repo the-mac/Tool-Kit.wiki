@@ -68,9 +68,6 @@ yardArea = (yardWidth * yardLength)
 print("The area of the yard is \(yardArea)\n")
 ```
 
-See more on the main method in the [Mac Developer Library](https://developer.apple.com/library/mac/documentation/General/Conceptual/MOSXAppProgrammingGuide/CoreAppDesign/CoreAppDesign.html) and the [iOS Developer Library](https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/TheAppLifeCycle/TheAppLifeCycle.html).
-
-
 ### 2.3 Paste the source code
 
 Highlighting the source code inside of main.swift
