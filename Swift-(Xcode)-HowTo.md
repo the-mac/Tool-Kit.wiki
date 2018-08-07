@@ -98,9 +98,9 @@ You should get the following result:
 ### 3.1 Edit the Source Code
 
 Add the following changes to the pasted source code and you will get an output showing a new Yard Area.
-
-       double yardLength = 10.0, yardWidth = 10.0, yardArea = 0.0;
-			
+```swift
+var yardLength = 10.0, yardWidth = 10.0, yardArea = 0.0;
+```			
 ### 3.2 Run the edited source code
 
 Go to the "Product" Menu, and select Run (or press the Run "&#x25b6;" Button at the top of Xcode) to run the application
