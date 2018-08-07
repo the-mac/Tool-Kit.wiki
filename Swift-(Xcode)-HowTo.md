@@ -73,7 +73,7 @@ See more on the main method in the [Mac Developer Library](https://developer.app
 
 ### 2.3 Paste the source code
 
-Highlighting the source code inside of main.m
+Highlighting the source code inside of main.swift
 
 ![Highlight Default Source](https://raw.githubusercontent.com/the-mac/Tool-Kit/master/MAC%20Guides%20-%20Wiki%20Resources/images/Screen%20Shot%202018-08-07%20at%207.18.26%20PM.png)
 
