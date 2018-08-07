@@ -93,7 +93,7 @@ You should get the following result:
        This program creates a yard to a specific size...
        The area of the yard is 0.0
 
-## 3 Edit pasted source in main.swift and run (As an Swift Developer)
+## 3 Edit pasted source in main.swift and run (as Swift Developer)
 
 ### 3.1 Edit the Source Code
 
