@@ -1,4 +1,4 @@
-### This MAC Guide describes how to create your first Objective-C application using an Xcode 6.1.1+ IDE.
+### This MAC Guide describes how to create your first Swift application using an Xcode 6.1.1+ IDE.
 
 In this MAC Guide, you will be covering the following topics:
 * [Download, Install and Open Xcode 6.1.1+ (on an Apple Operating System)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#1-download-install-and-open-an-xcode-611-version)
