@@ -53,25 +53,20 @@ In this case we're going to choose the OSX Application, "Command Line Tool" proj
 ### 2.2 Copy source code
 
 Highlight the source code below and copy it (CMD + C or Right Click)
+```swift
+import Foundation
 
-	#import <Foundation/Foundation.h>
-	
-	int main(int argc, const char * argv[]) {
-	    @autoreleasepool {
-	        
-	        NSLog(@"This program creates a yard to a specific size...\n");
-	        
-	        // create (length, width & area) variables for the yard and house
-	        double yardLength = 0.0, yardWidth = 0.0, yardArea = 0.0;
-	        
-	        // yardArea and houseArea calculations will be made here
-	        yardArea = (yardWidth * yardLength);
-	        
-	        // formatting for theses values will be output here
-	        NSLog(@"The area of the yard is %f\n", yardArea);
-	    }
-	    return 0;
-	}
+print("This program creates a yard to a specific size...\n")
+
+// create (length, width & area) variables for the yard and house
+var yardLength = 0.0, yardWidth = 0.0, yardArea = 0.0
+
+// yardArea and houseArea calculations will be made here
+yardArea = (yardWidth * yardLength)
+
+// formatting for theses values will be output here
+print("The area of the yard is \(yardArea)\n")
+```
 
 See more on the main method in the [Mac Developer Library](https://developer.apple.com/library/mac/documentation/General/Conceptual/MOSXAppProgrammingGuide/CoreAppDesign/CoreAppDesign.html) and the [iOS Developer Library](https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/TheAppLifeCycle/TheAppLifeCycle.html).
 
