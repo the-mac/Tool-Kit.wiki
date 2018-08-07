@@ -56,7 +56,7 @@ Highlight the source code below and copy it (CMD + C or Right Click)
 ```swift
 import Foundation
 
-print("This program creates a yard to a specific size...\n")
+print("This program creates a yard to a specific size...")
 
 // create (length, width & area) variables for the yard and house
 var yardLength = 0.0, yardWidth = 0.0, yardArea = 0.0
