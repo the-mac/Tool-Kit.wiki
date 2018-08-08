@@ -21,10 +21,10 @@ The guide concludes with an iOS Swift Client that connects to a Java Server's TC
 
 ## 1 Set Up iOS Project
 
-### 1.1 Follow HowTo [Build an Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo)
+### 1.1 Follow HowTo [Build an Swift Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Swift-(Xcode)-HowTo)
 Note: With this guide you can learn the basics of how to work with Xcode projects and some of its nifty features. 
 
-The most relevant section is [#1 Download, Install and Open an Xcode 6.1.1+ Version](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo#1-download-install-and-open-an-xcode-611-version), and the remaining sections help to familiarize with Xcode.
+The most relevant section is [#1 Download, Install and Open an Xcode 6.1.1+ Version](https://github.com/the-mac/Tool-Kit/wiki/Swift-(Xcode)-HowTo#1-download-install-and-open-an-xcode-611-version), and the remaining sections help to familiarize with Xcode.
 
 ### 1.2 Create an iOS Project
 
