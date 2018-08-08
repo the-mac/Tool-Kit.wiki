@@ -11,7 +11,7 @@ Here you will find beginner guides such as How-To:
 * [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---HowTo)
 * [Build an Android Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Eclipse)--HowTo)
 * [Build an Android Application (in Android Studio)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo)
-* Build a Swift Application (in Xcode)
+* [Build a Swift Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Swift-(Xcode)-HowTo)
 * [Build an Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo)
 * [Build an iOS (Objective-C) Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 * Build an iOS (Swift) Application (in Xcode)
