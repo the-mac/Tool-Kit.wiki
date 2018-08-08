@@ -2,7 +2,7 @@
 The version of iOS used in this guide is 7 (Runs on iPhone 4s, 5 and 6). The Server that the iOS Swift Client application will connect to will be written in plain Java.
 
 Prerequisites for this guide are HowTo:
-* [Build a Objective-C Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Objective-C-(Xcode)-HowTo)
+* [Build a Swift Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Swift-(Xcode)-HowTo)
 * [Build an iOS Application (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/iOS-(Xcode)-HowTo)
 * [Design in Interface Builder (in Xcode)](https://github.com/the-mac/Tool-Kit/wiki/Interface-Builder-%28Xcode%29-HowTo)
 
