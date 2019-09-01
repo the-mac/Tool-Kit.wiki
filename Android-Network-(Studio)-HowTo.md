@@ -2,7 +2,7 @@
 This guide teaches progressively about the different components of an Android project, and the different components of an Android User Experience (UX). The version of android used in this guide is 2.3.3 - Level 10 (Gingerbread to simplify Network calls). The Server that the Android Client application will connect to will be written in plain Java.
 
 Prerequisites for this guide are HowTo:
-* [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---How-To)
+* [Build a Java Application (in Eclipse)](https://github.com/the-mac/Tool-Kit/wiki/Java-(Eclipse)---HowTo)
 * [Build an Android Application (in Studio)](https://github.com/the-mac/Tool-Kit/wiki/Android-(Studio)-HowTo)
 
 In this guide, you will be covering the following topics:
