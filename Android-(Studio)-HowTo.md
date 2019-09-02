@@ -106,7 +106,7 @@ defaultConfig {
         minSdkVersion 10
 
         // Specifies the API level used to test the app.
-        targetSdkVersion 10.
+        targetSdkVersion 10
 
         testApplicationId "com.example.android.apis.tests"
         testInstrumentationRunner "android.test.InstrumentationTestRunner"
