@@ -755,6 +755,8 @@ private void setUpIOStreams() throws IOException
     inFromServer = new BufferedReader(
         new InputStreamReader(
             client.getInputStream()));
+
+    ipAddress = getLocalIpAddress();
 }
 ```
 
